@@ -944,3 +944,14 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 |---|---|---|---|
 | Kusina Katha UI Theme (`kusina_katha_theme.tres`) & Audio (`ui_tap.wav`, `register_chime.wav`) | `res://assets/ui/`, `res://assets/audio/` | `Business_Management_UI.tscn` (9-tab dashboard) | Integrated & Active |
 | Existing Phase 1 Kitchen Appliances (Fridge, Stove, Rice Cooker, Capiz Lamps, Glass Display) | `res://scenes/restaurant/Karinderya_Main.tscn` | Linked to `ElectricityManager`, `LPGManager`, and `MaintenanceManager` | Integrated & Active |
+
+
+---
+
+## Phase 8 Asset Integrations (Furniture Catalog, Interior/Exterior Customization & Expansions)
+
+| Asset Pack / Resource | Location | Phase 8 Target Scene / System | Status |
+|---|---|---|---|
+| KayKit Restaurant Bits Furniture (`table_round_A/B`, `table_round_A_decorated`, `table_round_A_small`, `chair_A/B`, `chair_stool`, `kitchencabinet`, `menu`) | `res://assets/furniture/kaykit/`, `res://assets/kitchen/kaykit/` | `furniture_catalog.json` via `RestaurantBuilding` & `Build_Mode_UI.tscn` | Integrated & Active |
+| Quaternius Sushi Restaurant Props (`Environment_Table`, `Environment_Bench`, `Environment_Sofa`, `Environment_CanFridge`, `Environment_Counter_Straight`, `Decoration_Plant1/2`, `Decoration_Bamboo`, `Decoration_Carpet`, `Decoration_Painting`, `Decoration_Light`, `Decoration_WallLight`, `Decoration_Sign`) | `res://assets/furniture/quaternius_sushi/`, `res://assets/restaurant/quaternius_sushi/` | `furniture_catalog.json` via `RestaurantBuilding` & `Build_Mode_UI.tscn` | Integrated & Active |
+| ambientCG & Karinderya PBR Materials (`mat_wood049`, `mat_wood091a`, `mat_concrete047a`, `mat_tiles101`, `mat_tiles139`, `mat_plaster001`, `mat_stainless_tray`, `mat_exterior_terracotta`) | `res://assets/materials/ambientcg/`, `res://assets/materials/karinderya/` | `interior_materials.json` live floor/wall/counter/exterior customization | Integrated & Active |

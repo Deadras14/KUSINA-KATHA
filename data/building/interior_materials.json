@@ -1,0 +1,112 @@
+{
+  "floors": [
+    {
+      "id": "floor_ceramic_classic",
+      "name": "Classic Karinderya Ceramic Tiles",
+      "material_path": "res://assets/materials/karinderya/mat_karinderya_floor_tiles.tres",
+      "price_centavos": 0
+    },
+    {
+      "id": "floor_warm_wood",
+      "name": "Warm Narra Wood Planks",
+      "material_path": "res://assets/materials/ambientcg/mat_wood049.tres",
+      "price_centavos": 120000
+    },
+    {
+      "id": "floor_polished_concrete",
+      "name": "Modern Industrial Concrete",
+      "material_path": "res://assets/materials/ambientcg/mat_concrete047a.tres",
+      "price_centavos": 95000
+    },
+    {
+      "id": "floor_modern_tiles",
+      "name": "Bright Café Pattern Tiles",
+      "material_path": "res://assets/materials/ambientcg/mat_tiles101.tres",
+      "price_centavos": 145000
+    },
+    {
+      "id": "floor_rich_oak",
+      "name": "Rich Hardwood Flooring",
+      "material_path": "res://assets/materials/ambientcg/mat_wood091a.tres",
+      "price_centavos": 160000
+    }
+  ],
+  "walls": [
+    {
+      "id": "wall_warm_cream",
+      "name": "Warm Cream Plaster",
+      "material_path": "res://assets/materials/karinderya/mat_karinderya_wall_warm.tres",
+      "price_centavos": 0
+    },
+    {
+      "id": "wall_bright_plaster",
+      "name": "Clean Minimalist Plaster",
+      "material_path": "res://assets/materials/ambientcg/mat_plaster001.tres",
+      "price_centavos": 85000
+    },
+    {
+      "id": "wall_wood_panel",
+      "name": "Cozy Wood Accent Panels",
+      "material_path": "res://assets/materials/ambientcg/mat_wood049.tres",
+      "price_centavos": 135000
+    },
+    {
+      "id": "wall_blue_tiles",
+      "name": "Heritage Filipino Tile Wall",
+      "material_path": "res://assets/materials/karinderya/mat_kitchen_wall_tiles.tres",
+      "price_centavos": 140000
+    },
+    {
+      "id": "wall_terracotta",
+      "name": "Warm Terracotta Interior",
+      "material_path": "res://assets/materials/karinderya/mat_exterior_terracotta.tres",
+      "price_centavos": 110000
+    }
+  ],
+  "counters": [
+    {
+      "id": "counter_narra",
+      "name": "Classic Narra Serving Counter",
+      "material_path": "res://assets/materials/karinderya/mat_narra_counter_wood.tres",
+      "price_centavos": 0
+    },
+    {
+      "id": "counter_stainless",
+      "name": "Commercial Stainless Counter",
+      "material_path": "res://assets/materials/karinderya/mat_stainless_tray.tres",
+      "price_centavos": 150000
+    },
+    {
+      "id": "counter_light_wood",
+      "name": "Light Oak Modern Counter",
+      "material_path": "res://assets/materials/ambientcg/mat_wood049.tres",
+      "price_centavos": 115000
+    },
+    {
+      "id": "counter_tiled",
+      "name": "Mosaic Tiled Turo-Turo Counter",
+      "material_path": "res://assets/materials/ambientcg/mat_tiles139.tres",
+      "price_centavos": 125000
+    }
+  ],
+  "exteriors": [
+    {
+      "id": "ext_terracotta",
+      "name": "Classic Terracotta Storefront",
+      "material_path": "res://assets/materials/karinderya/mat_exterior_terracotta.tres",
+      "price_centavos": 0
+    },
+    {
+      "id": "ext_cream_plaster",
+      "name": "Warm Cream Storefront",
+      "material_path": "res://assets/materials/karinderya/mat_karinderya_wall_warm.tres",
+      "price_centavos": 95000
+    },
+    {
+      "id": "ext_wood_bistro",
+      "name": "Timber Neighborhood Bistro",
+      "material_path": "res://assets/materials/ambientcg/mat_wood091a.tres",
+      "price_centavos": 140000
+    }
+  ]
+}

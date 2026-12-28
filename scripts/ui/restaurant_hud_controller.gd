@@ -21,6 +21,7 @@ var _register_ui: CashRegisterUI = null
 var _receipt_ui: ReceiptUI = null
 var _accounting_ui: DailyAccountingUI = null
 var _business_ui: BusinessManagementUI = null
+var _build_ui: BuildModeUI = null
 
 
 func _ready() -> void:
@@ -67,6 +68,7 @@ func _bind_modals_and_storage_interactables() -> void:
 		_receipt_ui = hud_layer.get_node_or_null("Receipt_UI") as ReceiptUI
 		_accounting_ui = hud_layer.get_node_or_null("Daily_Accounting_UI") as DailyAccountingUI
 		_business_ui = hud_layer.get_node_or_null("Business_Management_UI") as BusinessManagementUI
+		_build_ui = hud_layer.get_node_or_null("Build_Mode_UI") as BuildModeUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
@@ -89,6 +91,8 @@ func _bind_modals_and_storage_interactables() -> void:
 		_accounting_ui.accounting_closed.connect(func() -> void: _set_player_controls(true))
 	if _business_ui != null:
 		_business_ui.business_closed.connect(func() -> void: _set_player_controls(true))
+	if _build_ui != null:
+		_build_ui.build_mode_closed.connect(func() -> void: _set_player_controls(true))
 
 	# Connect physical Refrigerator, Dry Storage Shelf, Gas Stove, Food Display, Dining Table & Cash Register!
 	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
@@ -177,6 +181,13 @@ func open_business_modal(tab_name: String = "Overview") -> void:
 		_set_player_controls(false)
 
 
+func open_build_mode_modal(tab_name: String = "Furniture Catalog") -> void:
+	close_all_modals()
+	if _build_ui != null:
+		_build_ui.open_build_mode(tab_name)
+		_set_player_controls(false)
+
+
 func close_all_modals() -> void:
 	if _market_ui != null:
 		_market_ui.visible = false
@@ -194,6 +205,8 @@ func close_all_modals() -> void:
 		_accounting_ui.visible = false
 	if _business_ui != null:
 		_business_ui.visible = false
+	if _build_ui != null:
+		_build_ui.visible = false
 	_set_player_controls(true)
 
 

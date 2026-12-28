@@ -1,0 +1,54 @@
+{
+  "expansions": [
+    {
+      "id": "expansion_dining",
+      "name": "Expansion A — Extended Dining Hall",
+      "price_centavos": 500000,
+      "unlock_stage": 1,
+      "extra_capacity": 4,
+      "extra_storage_slots": 0,
+      "comfort_bonus": 8,
+      "description": "Expands the dining floor space for additional wooden tables, chairs, and +4 customer capacity."
+    },
+    {
+      "id": "expansion_kitchen",
+      "name": "Expansion B — Commercial Kitchen Wing",
+      "price_centavos": 650000,
+      "unlock_stage": 1,
+      "extra_capacity": 0,
+      "extra_storage_slots": 10,
+      "comfort_bonus": 5,
+      "description": "Adds extra kitchen prep area, +10 kitchen station slots, and smoother cooking workflow."
+    },
+    {
+      "id": "expansion_storage",
+      "name": "Expansion C — Walk-In Pantry & Storage Room",
+      "price_centavos": 480000,
+      "unlock_stage": 1,
+      "extra_capacity": 0,
+      "extra_storage_slots": 25,
+      "comfort_bonus": 3,
+      "description": "Unlocks +25 additional dry & cold ingredient storage capacity."
+    },
+    {
+      "id": "expansion_comfort",
+      "name": "Expansion D — Cozy Customer Comfort Lounge",
+      "price_centavos": 550000,
+      "unlock_stage": 1,
+      "extra_capacity": 2,
+      "extra_storage_slots": 0,
+      "comfort_bonus": 15,
+      "description": "Upgrades dining ambiance, ceiling lighting, and adds +2 lounge seating capacity."
+    },
+    {
+      "id": "expansion_exterior",
+      "name": "Expansion E — Al-Fresco Sidewalk Patio",
+      "price_centavos": 450000,
+      "unlock_stage": 1,
+      "extra_capacity": 2,
+      "extra_storage_slots": 0,
+      "comfort_bonus": 10,
+      "description": "Unlocks outdoor sidewalk seating, potted plants, and additional signboard placement."
+    }
+  ]
+}

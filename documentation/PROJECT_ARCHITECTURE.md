@@ -92,3 +92,10 @@ res://
 ## Phase 7 Operating Expenses & Business Finance Architecture
 - **Autoload Added:** `BusinessFinance` (`res://scripts/economy/business_finance_manager.gd`) connecting Phase 4 cooking (LPG, Water, COGS), Phase 5 takeaway orders (Packaging supplies), and Phase 6 revenue ledger into Daily/Weekly/Monthly Profit & Loss.
 - **Save Schema:** Upgraded to `SAVE_VERSION = 6` in `res://scripts/save/save_manager.gd`.
+
+
+---
+
+## Phase 8 Building, Customization & Expansion Architecture
+- **Autoload Added:** `RestaurantBuilding` (`res://scripts/building/restaurant_building_manager.gd`) dynamically spawning furniture + `CustomerSeat`s, applying live PBR overrides, and syncing expansions/upgrades with `InventoryManager`, `CookingManager`, `DiningTableManager`, `CustomerSpawner`, and `BusinessFinance`.
+- **Save Schema:** Upgraded to `SAVE_VERSION = 7` in `res://scripts/save/save_manager.gd`.

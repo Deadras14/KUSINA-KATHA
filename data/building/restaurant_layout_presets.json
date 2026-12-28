@@ -1,0 +1,49 @@
+{
+  "presets": [
+    {
+      "id": "traditional_karinderya",
+      "name": "Traditional Filipino Karinderya",
+      "floor_id": "floor_ceramic_classic",
+      "wall_id": "wall_warm_cream",
+      "counter_id": "counter_narra",
+      "exterior_id": "ext_terracotta",
+      "description": "Warm cream walls, classic ceramic floor tiles, and narra wooden counter."
+    },
+    {
+      "id": "modern_minimalist",
+      "name": "Modern Minimalist Karinderya",
+      "floor_id": "floor_polished_concrete",
+      "wall_id": "wall_bright_plaster",
+      "counter_id": "counter_stainless",
+      "exterior_id": "ext_cream_plaster",
+      "description": "Clean plaster walls, industrial concrete floors, and stainless steel counter."
+    },
+    {
+      "id": "cozy_neighborhood",
+      "name": "Cozy Neighborhood Eatery",
+      "floor_id": "floor_warm_wood",
+      "wall_id": "wall_wood_panel",
+      "counter_id": "counter_light_wood",
+      "exterior_id": "ext_wood_bistro",
+      "description": "Warm hardwood planks, timber wall accents, and welcoming bistro exterior."
+    },
+    {
+      "id": "family_dining",
+      "name": "Family Dining Setup",
+      "floor_id": "floor_modern_tiles",
+      "wall_id": "wall_blue_tiles",
+      "counter_id": "counter_tiled",
+      "exterior_id": "ext_terracotta",
+      "description": "Heritage Filipino tiles and spacious bright dining ambiance."
+    },
+    {
+      "id": "compact_takeaway",
+      "name": "Compact Takeaway Express",
+      "floor_id": "floor_ceramic_classic",
+      "wall_id": "wall_terracotta",
+      "counter_id": "counter_stainless",
+      "exterior_id": "ext_cream_plaster",
+      "description": "Streamlined terracotta & stainless counter optimized for fast takeaway pickup."
+    }
+  ]
+}

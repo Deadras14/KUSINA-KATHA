@@ -51,3 +51,10 @@
 ## Phase 7 — Restaurant Operating Expenses, Utilities, Profit & Loss and Business Management (COMPLETED)
 - Implemented `BusinessFinance` autoload orchestrating `ElectricityManager`, `WaterManager`, `LPGManager`, `RentManager`, `EmployeePayrollManager`, `MaintenanceManager`, and `ProfitLossManager`.
 - Built unified 9-tab `Business_Management_UI.tscn` connected to `BtnUpgrade` in `Restaurant_HUD` and Save v6.
+
+
+---
+
+## Phase 8 — Restaurant Expansion, Interior Customization, Furniture Placement & Building Upgrades (COMPLETED)
+- Implemented `RestaurantBuilding` autoload, `FurnitureCatalogManager` (24 items, 5 expansions, 17 PBR finishes, 5 upgrades, 5 presets), and `FurniturePlacementController` (grid snap, rotation, collision/zone validation, Undo/Redo).
+- Built `Build_Mode_UI.tscn` and `Restaurant_Expansion_Controller.tscn`, integrated with Phases 3/4/5/7 and Save v7.

@@ -1,0 +1,54 @@
+{
+  "upgrades": [
+    {
+      "id": "upgrade_stove_pro",
+      "name": "6-Burner Commercial LPG Stove",
+      "price_centavos": 420000,
+      "category": "kitchen",
+      "extra_burners": 2,
+      "extra_storage_slots": 0,
+      "appliance_link": "",
+      "description": "Adds 2 additional high-efficiency burners to the Phase 4 Gas Stove."
+    },
+    {
+      "id": "upgrade_fridge_pro",
+      "name": "Inverter Commercial Refrigerator",
+      "price_centavos": 450000,
+      "category": "storage",
+      "extra_burners": 0,
+      "extra_storage_slots": 20,
+      "appliance_link": "refrigerator",
+      "description": "Adds +20 Refrigerator storage slots and upgrades Phase 7 Fridge to 95W Inverter efficiency."
+    },
+    {
+      "id": "upgrade_prep_station",
+      "name": "Dual Stainless Prep Station",
+      "price_centavos": 310000,
+      "category": "kitchen",
+      "extra_burners": 0,
+      "extra_storage_slots": 8,
+      "appliance_link": "",
+      "description": "Expands kitchen prep capacity by +8 slots for faster meal staging."
+    },
+    {
+      "id": "upgrade_rice_cooker_xl",
+      "name": "XL Commercial Rice Cooker",
+      "price_centavos": 240000,
+      "category": "kitchen",
+      "extra_burners": 0,
+      "extra_storage_slots": 0,
+      "appliance_link": "rice_cooker",
+      "description": "Upgrades Phase 7 Rice Cooker to 280W insulated mode for high-volume rice service."
+    },
+    {
+      "id": "upgrade_dry_storage_rack",
+      "name": "Industrial Dry Pantry Shelving",
+      "price_centavos": 290000,
+      "category": "storage",
+      "extra_burners": 0,
+      "extra_storage_slots": 25,
+      "appliance_link": "",
+      "description": "Adds +25 Dry Storage capacity for bulk rice, oil, and seasonings."
+    }
+  ]
+}

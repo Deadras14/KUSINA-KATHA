@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene load_steps=12 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/restaurant/Karinderya_Main.tscn" id="1_world"]
 [ext_resource type="PackedScene" path="res://scenes/ui/Restaurant_HUD.tscn" id="2_hud"]
@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" path="res://scenes/ui/economy/Receipt_UI.tscn" id="8_rec"]
 [ext_resource type="PackedScene" path="res://scenes/ui/economy/Daily_Accounting_UI.tscn" id="9_acct"]
 [ext_resource type="PackedScene" path="res://scenes/ui/business/Business_Management_UI.tscn" id="10_biz"]
+[ext_resource type="PackedScene" path="res://scenes/ui/building/Build_Mode_UI.tscn" id="11_build"]
 
 [node name="Main" type="Node"]
 
@@ -41,4 +42,7 @@ visible = false
 visible = false
 
 [node name="Business_Management_UI" parent="HUDLayer" instance=ExtResource("10_biz")]
+visible = false
+
+[node name="Build_Mode_UI" parent="HUDLayer" instance=ExtResource("11_build")]
 visible = false

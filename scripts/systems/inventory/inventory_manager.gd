@@ -18,6 +18,7 @@ const STORAGE_CONFIG: Dictionary = {
 
 var ingredient_db: Dictionary = {} # StringName -> IngredientData
 var slots: Array[InventorySlot] = []
+var bonus_storage_capacity: Dictionary = {} # StringName -> int (from Phase 8 Upgrades & Expansions)
 var sim_hours_elapsed: float = 0.0
 var total_spoiled_waste_centavos: int = 0
 var usage_history: Array[Dictionary] = []
@@ -67,7 +68,7 @@ func get_storage_used_slots(storage_id: StringName) -> int:
 
 func get_storage_capacity(storage_id: StringName) -> int:
 	var cfg: Dictionary = STORAGE_CONFIG.get(storage_id, {})
-	return int(cfg.get("capacity", 30))
+	return int(cfg.get("capacity", 30)) + int(bonus_storage_capacity.get(storage_id, 0))
 
 
 func add_purchased_stock(ingredient_id: StringName, add_qty_base: int, unit_cost_centavos: int, preferred_storage: StringName = &"") -> bool:

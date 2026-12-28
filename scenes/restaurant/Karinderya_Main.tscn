@@ -1,8 +1,9 @@
-[gd_scene load_steps=122 format=3]
+[gd_scene load_steps=123 format=3]
 
 [ext_resource type="Script" path="res://scripts/gameplay/time_of_day_lighting.gd" id="script_tod"]
 [ext_resource type="PackedScene" path="res://scenes/customers/Customer_Manager.tscn" id="scn_customer_mgr"]
 [ext_resource type="PackedScene" path="res://scenes/economy/Cash_Register.tscn" id="scn_cash_register"]
+[ext_resource type="PackedScene" path="res://scenes/building/Restaurant_Expansion_Controller.tscn" id="scn_build_ctrl"]
 [ext_resource type="Script" path="res://scripts/cooking/cooking_station_controller.gd" id="script_station"]
 [ext_resource type="PackedScene" path="res://scenes/restaurant/Restaurant_Camera.tscn" id="scn_camera"]
 [ext_resource type="PackedScene" path="res://scenes/characters/Player_Camera.tscn" id="scn_player_cam"]
@@ -934,3 +935,5 @@ shape = SubResource("IntShape_Pickup")
 
 [node name="Cash_Register" parent="." instance=ExtResource("scn_cash_register")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.08, 1.00, 0.22)
+
+[node name="Restaurant_Expansion_Controller" parent="." instance=ExtResource("scn_build_ctrl")]

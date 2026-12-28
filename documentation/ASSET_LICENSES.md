@@ -28,3 +28,10 @@ All third-party 3D models, 2D icons, and PBR textures currently in KUSINA KATHA 
 
 ## Phase 7 Assets & Licenses
 - All Phase 7 JSON economy configurations, GDScript financial systems, and `Business_Management_UI.tscn` are original project-authored assets (zero third-party licensing encumbrances).
+
+
+---
+
+## Phase 8 Assets & Licenses
+- **Furniture & Decor Models:** 100% reused from existing verified CC0 packs in `res://assets/` (**KayKit Restaurant Bits — CC0**, **Quaternius Sushi Restaurant Kit — CC0**).
+- **Interior/Exterior Materials:** Reused from existing verified **ambientCG — CC0** PBR materials and project-authored Karinderya `.tres` materials. Zero duplicate downloads.

@@ -1,0 +1,168 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/build_mode_ui.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="Style_bg"]
+bg_color = Color(0.08, 0.05, 0.03, 0.42)
+
+[sub_resource type="StyleBoxFlat" id="Style_card"]
+bg_color = Color(0.99, 0.96, 0.90, 0.97)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.55, 0.30, 0.14, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+
+[sub_resource type="StyleBoxFlat" id="Style_body"]
+bg_color = Color(0.95, 0.90, 0.81, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.80, 0.66, 0.48, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+
+[node name="Build_Mode_UI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_bg")
+
+[node name="MainCard" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -315.0
+offset_right = 590.0
+offset_bottom = 315.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderRow" type="HBoxContainer" parent="MainCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="MainCard/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.42, 0.18, 0.08, 1)
+theme_override_font_sizes/font_size = 22
+text = "KUSINA KATHA — BUILD MODE & EXPANSIONS"
+
+[node name="LblHeaderStats" type="Label" parent="MainCard/VBox/HeaderRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 15
+text = "Funds: ₱2,500.00 | Seats: 4"
+
+[node name="BtnClose" type="Button" parent="MainCard/VBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 40)
+layout_mode = 2
+text = "Close"
+
+[node name="TabBar" type="HBoxContainer" parent="MainCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BodyPanel" type="PanelContainer" parent="MainCard/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("Style_body")
+
+[node name="Scroll" type="ScrollContainer" parent="MainCard/VBox/BodyPanel"]
+layout_mode = 2
+
+[node name="ContentBox" type="VBoxContainer" parent="MainCard/VBox/BodyPanel/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="LblFeedback" type="Label" parent="MainCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 14
+text = "Select furniture to preview, rotate, or confirm placement."
+
+[node name="ControlsRow" type="HBoxContainer" parent="MainCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BtnRotateL" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 44)
+layout_mode = 2
+text = "Rotate Left"
+
+[node name="BtnRotateR" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 44)
+layout_mode = 2
+text = "Rotate Right"
+
+[node name="BtnUndo" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 44)
+layout_mode = 2
+text = "Undo"
+
+[node name="BtnRedo" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 44)
+layout_mode = 2
+text = "Redo"
+
+[node name="BtnCancel" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(110, 44)
+layout_mode = 2
+text = "Cancel"
+
+[node name="BtnConfirm" type="Button" parent="MainCard/VBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Confirm Placement"

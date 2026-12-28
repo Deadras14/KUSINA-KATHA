@@ -3,7 +3,7 @@ extends Node
 ## atomic write-then-rename persistence, and automatic `.bak` fallback recovery.
 ## Core gameplay requires zero network connectivity; optional cloud sync hooks can wrap `export_bundle()`.
 
-const SAVE_VERSION: int = 6
+const SAVE_VERSION: int = 7
 const SAVE_DIR: String = "user://saves"
 const INTEGRITY_SALT: String = "kusina_katha_buhay_karinderya_v1"
 
@@ -58,6 +58,8 @@ func save_slot(slot_index: int = active_slot) -> bool:
 		current_state["payments"] = PaymentProcessor.serialize_state()
 	if BusinessFinance != null:
 		current_state["business_finance"] = BusinessFinance.serialize_state()
+	if RestaurantBuilding != null:
+		current_state["building"] = RestaurantBuilding.serialize_state()
 
 	var payload_json: String = JSON.stringify(current_state, "", true)
 	var normalized_payload: Variant = JSON.parse_string(payload_json)
@@ -118,6 +120,8 @@ func load_slot(slot_index: int = active_slot) -> bool:
 		PaymentProcessor.deserialize_state(current_state["payments"])
 	if BusinessFinance != null and current_state.has("business_finance") and current_state["business_finance"] is Dictionary:
 		BusinessFinance.deserialize_state(current_state["business_finance"])
+	if RestaurantBuilding != null and current_state.has("building") and current_state["building"] is Dictionary:
+		RestaurantBuilding.deserialize_state(current_state["building"])
 	EventBus.save_loaded.emit(active_slot, int(current_state.get("save_version", SAVE_VERSION)))
 	return true
 
