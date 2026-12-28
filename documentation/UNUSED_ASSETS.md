@@ -43,3 +43,9 @@ To keep mobile APK/IPA bundle sizes lean and prevent duplicate GPU imports in Go
 ## Phase 3 Missing Custom 3D Ingredient Models Note
 - All 71 Filipino ingredients have valid 2D icons and 3D model references mapped to compatible CC0 models from Kenney Food Kit, KayKit Restaurant Bits, Quaternius Sushi Kit, and Quaternius Ultimate Food Pack.
 - Specialty regional Filipino ingredients without bespoke CC0 meshes (e.g., *Malunggay leaves*, *Kangkong*, *Sayote*, *Ampalaya*, *Atsuete*, *Bagoong Alamang*, *Dinorado/Glutinous Rice sacks*) currently reuse the closest compatible botanical/jar/bag models and are logged for bespoke Phase 5+ art polish.
+
+---
+
+## Phase 4 Culinary Visual & Animation Honesty Notes
+- **Cooking Animations:** Rigged Quaternius characters play native `Chop_Loop`, `Pan_Loop`, and `Assembly_Loop` animations; static Mint anime player models use procedural interaction motion + knife/vessel tween animations until humanoid skeletons are added.
+- **Dish Visuals:** All 20 recipes map to distinct compatible CC0 3D models (`food_stew`, `bowl-soup`, `bowl-broth`, `turkey`, `egg-cooked`, `Food_Gyoza`, `Food_Ramen`, `salad`, `pan-stew`, `rice-ball`, `Steak_burned.fbx`). Bespoke hero meshes for regional dishes like *Pinakbet*, *Ginisang Ampalaya*, and *Paksiw na Bangus* remain slated for future art polish.

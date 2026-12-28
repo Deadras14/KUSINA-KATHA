@@ -1,0 +1,27 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/cooking/cooking_station.gd" id="1_st"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Gas_Stove.tscn" id="2_stove"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Cooking_Pot.tscn" id="3_pot"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Frying_Pan.tscn" id="4_pan"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Cutting_Board.tscn" id="5_cb"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Plate_Station.tscn" id="6_pl"]
+
+[node name="Cooking_Station" type="Node3D"]
+script = ExtResource("1_st")
+station_name = "Karinderya Cooking Station"
+station_role = &"cooking_hub"
+
+[node name="Gas_Stove" parent="." instance=ExtResource("2_stove")]
+
+[node name="Cooking_Pot" parent="." instance=ExtResource("3_pot")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -0.34, 1.03, -0.18)
+
+[node name="Frying_Pan" parent="." instance=ExtResource("4_pan")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0.34, 1.03, 0.22)
+
+[node name="Cutting_Board" parent="." instance=ExtResource("5_cb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.96, 0.0)
+
+[node name="Plate_Station" parent="." instance=ExtResource("6_pl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.96, 0.0)

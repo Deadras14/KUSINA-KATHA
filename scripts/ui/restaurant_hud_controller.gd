@@ -15,6 +15,7 @@ extends Control
 
 var _market_ui: SupplierMarketUI = null
 var _inventory_ui: InventoryUI = null
+var _cooking_ui: CookingUI = null
 
 
 func _ready() -> void:
@@ -51,14 +52,17 @@ func _bind_modals_and_storage_interactables() -> void:
 	if hud_layer != null:
 		_market_ui = hud_layer.get_node_or_null("Supplier_Market") as SupplierMarketUI
 		_inventory_ui = hud_layer.get_node_or_null("Inventory_UI") as InventoryUI
+		_cooking_ui = hud_layer.get_node_or_null("Cooking_UI") as CookingUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
 	if _inventory_ui != null:
 		_inventory_ui.inventory_closed.connect(func() -> void: _set_player_controls(true))
 		_inventory_ui.open_market_requested.connect(func() -> void: open_market_modal(&"wet_market"))
+	if _cooking_ui != null:
+		_cooking_ui.cooking_closed.connect(func() -> void: _set_player_controls(true))
 
-	# Connect physical Refrigerator and Dry Storage Shelf interactables directly to Inventory_UI!
+	# Connect physical Refrigerator, Dry Storage Shelf, and Gas Stove interactables!
 	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
 		if node is Interactable:
 			var inter: Interactable = node as Interactable
@@ -69,6 +73,10 @@ func _bind_modals_and_storage_interactables() -> void:
 			elif inter.category == Interactable.Category.STORAGE_SHELF:
 				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
 					open_inventory_modal(&"DRY_STORAGE")
+				)
+			elif inter.category == Interactable.Category.STOVE:
+				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
+					open_cooking_modal("chicken_adobo")
 				)
 
 
@@ -88,11 +96,23 @@ func open_inventory_modal(storage_tab: StringName = &"ALL") -> void:
 		_set_player_controls(false)
 
 
+func open_cooking_modal(recipe_id: String = "chicken_adobo") -> void:
+	if _market_ui != null:
+		_market_ui.visible = false
+	if _inventory_ui != null:
+		_inventory_ui.visible = false
+	if _cooking_ui != null:
+		_cooking_ui.open_cooking(recipe_id)
+		_set_player_controls(false)
+
+
 func close_all_modals() -> void:
 	if _market_ui != null:
 		_market_ui.visible = false
 	if _inventory_ui != null:
 		_inventory_ui.visible = false
+	if _cooking_ui != null:
+		_cooking_ui.visible = false
 	_set_player_controls(true)
 
 

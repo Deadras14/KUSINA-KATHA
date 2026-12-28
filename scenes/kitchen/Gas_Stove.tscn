@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/cooking/stove_controller.gd" id="1_stove"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/stove_multi_decorated.gltf" id="2_mdl"]
+[ext_resource type="PackedScene" path="res://scenes/kitchen/Stove_Burner.tscn" id="3_burner"]
+
+[node name="Gas_Stove" type="Node3D"]
+script = ExtResource("1_stove")
+
+[node name="StoveModel" parent="." instance=ExtResource("2_mdl")]
+
+[node name="Burner_1" parent="." instance=ExtResource("3_burner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 1.02, -0.18)
+
+[node name="Burner_2" parent="." instance=ExtResource("3_burner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 1.02, -0.18)
+burner_index = 1
+
+[node name="Burner_3" parent="." instance=ExtResource("3_burner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 1.02, 0.24)
+burner_index = 2
+
+[node name="Burner_4" parent="." instance=ExtResource("3_burner")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34, 1.02, 0.24)
+burner_index = 3

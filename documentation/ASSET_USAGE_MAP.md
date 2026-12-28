@@ -899,3 +899,14 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 | Supplier Market (4 Suppliers) | `supplier_market_manager.gd`, `supplier_market_ui.gd`, `Supplier_Market.tscn` | `Main.tscn` (HUD `Market` button + `Buy More`) | Active |
 | 20 Reusable 3D Ingredient Prefabs | `res://scenes/food/ingredients/*.tscn` (Kenney, KayKit, Quaternius models) | Cooking prep & 3D ingredient showcase | Active |
 | Save System v2 | `save_manager.gd` (cash, inventory batches, freshness, transactions) | `SaveManager` autoload | Active |
+
+---
+
+## Phase 4 Cooking Simulation, Kitchen Scenes & Visual Effects Integrations
+
+| System / Scene | Assets & Scripts Used | Target Integration | Status |
+|---|---|---|---|
+| 10 Reusable Kitchen Scenes | KayKit `stove_multi_decorated`, `pot_A`, `lid_A`, `pan_A`, `kitchencounter_sink_backsplash`; Kenney `frying-pan`, `cutting-board`, `cooking-knife-chopping`, `plate`; Quaternius `Environment_CuttingTable` | `res://scenes/kitchen/*.tscn` | Active |
+| 3D Chopped & Cooked Food States | `food_ingredient_carrot_chopped`, `tomato-slice`, `food_ingredient_onion_chopped`, `food_ingredient_potato_chopped`, `food_ingredient_lettuce_chopped`, `food_ingredient_steak_pieces`, `Steak_burned.fbx`, `food_stew`, `bowl-soup`, `turkey`, `Food_Gyoza`, `rice-ball` | `ChoppingController`, `FoodStateManager`, `PlatingController` | Active |
+| Mobile Cooking VFX | `CPUParticles3D` Steam, Boiling, Frying Sizzle, Overheat Smoke + Glowing LPG Burner Flame Torus | `Cooking_Pot`, `Frying_Pan`, `Wok`, `Stove_Burner` | Active |
+| Mobile Cooking UI | `res://scenes/ui/Cooking_UI.tscn` (`cooking_ui.gd`) | `Main.tscn` (wired to `Interactable_GasStove`) | Active |

@@ -99,3 +99,12 @@
 - **Ingredient Database:** `res://data/ingredients/filipino_ingredients_db.json` (**71 authentic Filipino karinderya ingredients** across 7 categories: Rice & Grains 11, Meat 11, Seafood 6, Vegetables 18, Eggs & Dairy 6, Cooking & Seasonings 14, Beverages 5).
 - **Reusable 3D Ingredient Prefabs (20):** `res://scenes/food/ingredients/{rice,chicken,pork,beef,tilapia,shrimp,squid,tomato,onion,garlic,potato,carrot,cabbage,eggplant,bell_pepper,calamansi,chili,egg,cooking_oil,soy_sauce}.tscn` using distinct imported Kenney, KayKit, and Quaternius models.
 - **Systems Integrated:** `InventoryManager` & `SupplierMarketManager` autoloads, `Supplier_Market.tscn`, `Inventory_UI.tscn`, `SaveManager` v2 persistence, and direct physical storage wiring to `Interactable_Refrigerator` (`REFRIGERATOR`) and `Interactable_StorageShelf` (`DRY_STORAGE`).
+
+---
+
+## Phase 4 Update — Complete Filipino Cooking Simulation & 20 Playable Recipes
+
+- **20 Authentic Filipino Recipes:** `res://data/recipes/filipino_recipes_v2.json` (2 Rice, 4 Chicken, 5 Pork, 4 Vegetables, 5 Specialties) — all 20 fully playable end-to-end through `CookingManager` and consuming real Phase 3 `InventoryManager` stock.
+- **14 Modular Cooking Scripts:** `res://scripts/gameplay/cooking/` (`cooking_manager.gd`, `cooking_station.gd`, `stove_controller.gd`, `burner_controller.gd`, `pan_controller.gd`, `pot_controller.gd`, `ingredient_preparation.gd`, `chopping_controller.gd`, `cooking_temperature.gd`, `cooking_timer.gd`, `cooking_quality.gd`, `plating_controller.gd`, `recipe_validator.gd`, `food_state_manager.gd`).
+- **10 Reusable Kitchen Scenes:** `res://scenes/kitchen/{Cooking_Station,Gas_Stove,Stove_Burner,Wok,Frying_Pan,Cooking_Pot,Cutting_Board,Kitchen_Sink,Ingredient_Preparation_Table,Plate_Station}.tscn` + mobile `res://scenes/ui/Cooking_UI.tscn`.
+- **Save System v3:** Persists LPG Gasul tank grams, unlocked recipes, completed dishes, and best quality scores per recipe.

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/cooking/burner_controller.gd" id="1_burner"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_flame"]
+albedo_color = Color(0.22, 0.65, 1.0, 0.92)
+emission_enabled = true
+emission = Color(0.28, 0.72, 1.0, 1.0)
+emission_energy_multiplier = 3.2
+transparency = 1
+
+[sub_resource type="TorusMesh" id="Mesh_flame"]
+inner_radius = 0.06
+outer_radius = 0.11
+
+[node name="Stove_Burner" type="Node3D"]
+script = ExtResource("1_burner")
+
+[node name="FlameVisual" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("Mesh_flame")
+surface_material_override/0 = SubResource("Mat_flame")
+
+[node name="FlameLight" type="OmniLight3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+light_color = Color(0.45, 0.78, 1.0, 1.0)
+light_energy = 0.8
+omni_range = 1.4

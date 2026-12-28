@@ -1,0 +1,1061 @@
+{
+  "steamed_white_rice": {
+    "recipe_id": "steamed_white_rice",
+    "recipe_name": "Steamed White Rice (Sinaing na Kanin)",
+    "category": "rice",
+    "vessel": "RICE_COOKER",
+    "cooking_method": "boil",
+    "target_heat": 3,
+    "cook_duration_sec": 12.0,
+    "servings": 8,
+    "selling_price_centavos": 1500,
+    "unlock_stage": 1,
+    "requires_rice_on_plate": false,
+    "plated_model_path": "res://assets/food/kenney/rice-ball.glb",
+    "icon_path": "res://assets/icons/food/rice-ball.png",
+    "ingredients": [
+      {
+        "ingredient_id": "regular_rice",
+        "qty_base": 500,
+        "prep": "WASHED"
+      },
+      {
+        "ingredient_id": "bottled_water",
+        "qty_base": 1,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "COVER",
+      "BOIL",
+      "PLATE"
+    ]
+  },
+  "garlic_rice": {
+    "recipe_id": "garlic_rice",
+    "recipe_name": "Garlic Fried Rice (Sinangag)",
+    "category": "rice",
+    "vessel": "WOK",
+    "cooking_method": "fry",
+    "target_heat": 4,
+    "cook_duration_sec": 10.0,
+    "servings": 6,
+    "selling_price_centavos": 2500,
+    "unlock_stage": 1,
+    "requires_rice_on_plate": false,
+    "plated_model_path": "res://assets/food/kenney/rice-ball.glb",
+    "icon_path": "res://assets/icons/food/rice-ball.png",
+    "ingredients": [
+      {
+        "ingredient_id": "regular_rice",
+        "qty_base": 400,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "garlic",
+        "qty_base": 40,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "salt",
+        "qty_base": 8,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "CHOP",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_INGREDIENT",
+      "FRY",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "chicken_adobo": {
+    "recipe_id": "chicken_adobo",
+    "recipe_name": "Chicken Adobo (Adobong Manok)",
+    "category": "chicken",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 18.0,
+    "servings": 6,
+    "selling_price_centavos": 7500,
+    "unlock_stage": 1,
+    "requires_rice_on_plate": true,
+    "has_onion_variant": true,
+    "plated_model_path": "res://assets/food/kaykit/food_stew.gltf",
+    "icon_path": "res://assets/icons/food/pot-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_thigh",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "garlic",
+        "qty_base": 30,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "onion",
+        "qty_base": 60,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "soy_sauce",
+        "qty_base": 60,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "qty_base": 45,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "bay_leaves",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "black_pepper",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_AROMATICS",
+      "ADD_INGREDIENT",
+      "FRY",
+      "POUR_SAUCE",
+      "ADD_SEASONING",
+      "COVER",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "fried_chicken": {
+    "recipe_id": "fried_chicken",
+    "recipe_name": "Pinoy Fried Chicken (Pritong Manok)",
+    "category": "chicken",
+    "vessel": "FRYING_PAN",
+    "cooking_method": "fry",
+    "target_heat": 4,
+    "cook_duration_sec": 15.0,
+    "servings": 6,
+    "selling_price_centavos": 7500,
+    "unlock_stage": 2,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/turkey.glb",
+    "icon_path": "res://assets/icons/food/turkey.png",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_leg",
+        "qty_base": 500,
+        "prep": "SEASONED"
+      },
+      {
+        "ingredient_id": "all_purpose_flour",
+        "qty_base": 100,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 250,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "salt",
+        "qty_base": 10,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "black_pepper",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "PREP_MEAT",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_INGREDIENT",
+      "FRY",
+      "FLIP",
+      "PLATE"
+    ]
+  },
+  "tinolang_manok": {
+    "recipe_id": "tinolang_manok",
+    "recipe_name": "Tinolang Manok",
+    "category": "chicken",
+    "vessel": "POT",
+    "cooking_method": "boil",
+    "target_heat": 3,
+    "cook_duration_sec": 16.0,
+    "servings": 6,
+    "selling_price_centavos": 7500,
+    "unlock_stage": 3,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/bowl-broth.glb",
+    "icon_path": "res://assets/icons/food/bowl-broth.png",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_thigh",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "ginger",
+        "qty_base": 35,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "sayote",
+        "qty_base": 250,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "malunggay_leaves",
+        "qty_base": 50,
+        "prep": "WASHED"
+      },
+      {
+        "ingredient_id": "fish_sauce",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "BOIL",
+      "SIMMER",
+      "PLATE"
+    ]
+  },
+  "chicken_afritada": {
+    "recipe_id": "chicken_afritada",
+    "recipe_name": "Chicken Afritada",
+    "category": "chicken",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 18.0,
+    "servings": 6,
+    "selling_price_centavos": 8000,
+    "unlock_stage": 4,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/pan-stew.glb",
+    "icon_path": "res://assets/icons/food/pan-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_breast",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "potato",
+        "qty_base": 200,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 150,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "bell_pepper",
+        "qty_base": 80,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "qty_base": 200,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "pork_adobo": {
+    "recipe_id": "pork_adobo",
+    "recipe_name": "Pork Adobo (Adobong Baboy)",
+    "category": "pork",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 20.0,
+    "servings": 6,
+    "selling_price_centavos": 8500,
+    "unlock_stage": 2,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kaykit/food_stew.gltf",
+    "icon_path": "res://assets/icons/food/pot-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_belly",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "garlic",
+        "qty_base": 35,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "soy_sauce",
+        "qty_base": 60,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "qty_base": 50,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "bay_leaves",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "black_pepper",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "COVER",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "sinigang_na_baboy": {
+    "recipe_id": "sinigang_na_baboy",
+    "recipe_name": "Sinigang na Baboy",
+    "category": "pork",
+    "vessel": "POT",
+    "cooking_method": "boil",
+    "target_heat": 3,
+    "cook_duration_sec": 20.0,
+    "servings": 6,
+    "selling_price_centavos": 9000,
+    "unlock_stage": 3,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/bowl-soup.glb",
+    "icon_path": "res://assets/icons/food/bowl-soup.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_belly",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "tomato",
+        "qty_base": 150,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "onion",
+        "qty_base": 100,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "kangkong",
+        "qty_base": 150,
+        "prep": "WASHED"
+      },
+      {
+        "ingredient_id": "fish_sauce",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "BOIL",
+      "SIMMER",
+      "PLATE"
+    ]
+  },
+  "pork_menudo": {
+    "recipe_id": "pork_menudo",
+    "recipe_name": "Pork Menudo",
+    "category": "pork",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 18.0,
+    "servings": 6,
+    "selling_price_centavos": 8500,
+    "unlock_stage": 4,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kaykit/stew_bowl.gltf",
+    "icon_path": "res://assets/icons/food/pan-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_shoulder",
+        "qty_base": 500,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "potato",
+        "qty_base": 200,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 150,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "qty_base": 200,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "soy_sauce",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "pork_sisig": {
+    "recipe_id": "pork_sisig",
+    "recipe_name": "Sizzling Pork Sisig",
+    "category": "pork",
+    "vessel": "FRYING_PAN",
+    "cooking_method": "fry",
+    "target_heat": 5,
+    "cook_duration_sec": 14.0,
+    "servings": 5,
+    "selling_price_centavos": 9500,
+    "unlock_stage": 6,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/plate-sauerkraut.glb",
+    "icon_path": "res://assets/icons/food/plate-sauerkraut.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_belly",
+        "qty_base": 500,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "onion",
+        "qty_base": 120,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "chili",
+        "qty_base": 25,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "calamansi",
+        "qty_base": 50,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "chicken_eggs",
+        "qty_base": 1,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "FRY",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "pork_sinigang_vegetables": {
+    "recipe_id": "pork_sinigang_vegetables",
+    "recipe_name": "Pork Ribs Sinigang with Mixed Vegetables",
+    "category": "pork",
+    "vessel": "POT",
+    "cooking_method": "boil",
+    "target_heat": 3,
+    "cook_duration_sec": 22.0,
+    "servings": 6,
+    "selling_price_centavos": 9500,
+    "unlock_stage": 5,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/bowl-soup.glb",
+    "icon_path": "res://assets/icons/food/bowl-soup.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_ribs",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "qty_base": 150,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "string_beans",
+        "qty_base": 150,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "kangkong",
+        "qty_base": 150,
+        "prep": "WASHED"
+      },
+      {
+        "ingredient_id": "tomato",
+        "qty_base": 120,
+        "prep": "CHOPPED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "BOIL",
+      "SIMMER",
+      "PLATE"
+    ]
+  },
+  "tortang_talong": {
+    "recipe_id": "tortang_talong",
+    "recipe_name": "Tortang Talong",
+    "category": "vegetables",
+    "vessel": "FRYING_PAN",
+    "cooking_method": "fry",
+    "target_heat": 3,
+    "cook_duration_sec": 12.0,
+    "servings": 4,
+    "selling_price_centavos": 5500,
+    "unlock_stage": 1,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/egg-cooked.glb",
+    "icon_path": "res://assets/icons/food/egg-cooked.png",
+    "ingredients": [
+      {
+        "ingredient_id": "eggplant",
+        "qty_base": 300,
+        "prep": "PEELED"
+      },
+      {
+        "ingredient_id": "chicken_eggs",
+        "qty_base": 3,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 60,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "salt",
+        "qty_base": 5,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "MEASURE",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_INGREDIENT",
+      "FRY",
+      "FLIP",
+      "PLATE"
+    ]
+  },
+  "ginisang_ampalaya": {
+    "recipe_id": "ginisang_ampalaya",
+    "recipe_name": "Ginisang Ampalaya with Egg",
+    "category": "vegetables",
+    "vessel": "WOK",
+    "cooking_method": "fry",
+    "target_heat": 3,
+    "cook_duration_sec": 12.0,
+    "servings": 5,
+    "selling_price_centavos": 6000,
+    "unlock_stage": 4,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/salad.glb",
+    "icon_path": "res://assets/icons/food/salad.png",
+    "ingredients": [
+      {
+        "ingredient_id": "bitter_gourd",
+        "qty_base": 350,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "tomato",
+        "qty_base": 120,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "onion",
+        "qty_base": 80,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "chicken_eggs",
+        "qty_base": 2,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 30,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_INGREDIENT",
+      "FRY",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "pinakbet": {
+    "recipe_id": "pinakbet",
+    "recipe_name": "Pinakbet",
+    "category": "vegetables",
+    "vessel": "WOK",
+    "cooking_method": "simmer",
+    "target_heat": 3,
+    "cook_duration_sec": 16.0,
+    "servings": 6,
+    "selling_price_centavos": 7000,
+    "unlock_stage": 5,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/pan-stew.glb",
+    "icon_path": "res://assets/icons/food/salad.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_belly",
+        "qty_base": 200,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "qty_base": 200,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "string_beans",
+        "qty_base": 150,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "bitter_gourd",
+        "qty_base": 150,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "shrimp_paste",
+        "qty_base": 50,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "chopsuey": {
+    "recipe_id": "chopsuey",
+    "recipe_name": "Karinderya Chopsuey",
+    "category": "vegetables",
+    "vessel": "WOK",
+    "cooking_method": "fry",
+    "target_heat": 4,
+    "cook_duration_sec": 14.0,
+    "servings": 6,
+    "selling_price_centavos": 7000,
+    "unlock_stage": 5,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kenney/salad.glb",
+    "icon_path": "res://assets/icons/food/salad.png",
+    "ingredients": [
+      {
+        "ingredient_id": "chicken_breast",
+        "qty_base": 250,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "cabbage",
+        "qty_base": 250,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 150,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "bell_pepper",
+        "qty_base": 80,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "oyster_sauce",
+        "qty_base": 45,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "FRY",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "beef_caldereta": {
+    "recipe_id": "beef_caldereta",
+    "recipe_name": "Beef Caldereta",
+    "category": "specialties",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 24.0,
+    "servings": 6,
+    "selling_price_centavos": 11500,
+    "unlock_stage": 9,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kaykit/stew_bowl.gltf",
+    "icon_path": "res://assets/icons/food/pot-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "beef_cubes",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "potato",
+        "qty_base": 200,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 150,
+        "prep": "DICED"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "qty_base": 250,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cheese",
+        "qty_base": 80,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "COVER",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "bicol_express": {
+    "recipe_id": "bicol_express",
+    "recipe_name": "Bicol Express",
+    "category": "specialties",
+    "vessel": "WOK",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 18.0,
+    "servings": 6,
+    "selling_price_centavos": 8500,
+    "unlock_stage": 6,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/kaykit/food_dinner.gltf",
+    "icon_path": "res://assets/icons/food/pot-stew.png",
+    "ingredients": [
+      {
+        "ingredient_id": "pork_belly",
+        "qty_base": 500,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "coconut_milk",
+        "qty_base": 400,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "chili",
+        "qty_base": 50,
+        "prep": "CHOPPED"
+      },
+      {
+        "ingredient_id": "shrimp_paste",
+        "qty_base": 40,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "garlic",
+        "qty_base": 30,
+        "prep": "MINCED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "SIMMER",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "lumpiang_shanghai": {
+    "recipe_id": "lumpiang_shanghai",
+    "recipe_name": "Lumpiang Shanghai",
+    "category": "specialties",
+    "vessel": "FRYING_PAN",
+    "cooking_method": "fry",
+    "target_heat": 4,
+    "cook_duration_sec": 14.0,
+    "servings": 8,
+    "selling_price_centavos": 6500,
+    "unlock_stage": 2,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/food/quaternius_sushi/Food_Gyoza.gltf",
+    "icon_path": "res://assets/icons/food/dim-sum.png",
+    "ingredients": [
+      {
+        "ingredient_id": "ground_pork",
+        "qty_base": 400,
+        "prep": "SEASONED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 120,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "onion",
+        "qty_base": 100,
+        "prep": "MINCED"
+      },
+      {
+        "ingredient_id": "chicken_eggs",
+        "qty_base": 1,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "cooking_oil",
+        "qty_base": 250,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "POUR_LIQUID",
+      "ADD_INGREDIENT",
+      "FRY",
+      "FLIP",
+      "PLATE"
+    ]
+  },
+  "pancit_bihon": {
+    "recipe_id": "pancit_bihon",
+    "recipe_name": "Pancit Bihon Guisado",
+    "category": "specialties",
+    "vessel": "WOK",
+    "cooking_method": "fry",
+    "target_heat": 4,
+    "cook_duration_sec": 15.0,
+    "servings": 6,
+    "selling_price_centavos": 6500,
+    "unlock_stage": 3,
+    "requires_rice_on_plate": false,
+    "plated_model_path": "res://assets/food/quaternius_sushi/Food_Ramen.gltf",
+    "icon_path": "res://assets/icons/food/chinese.png",
+    "ingredients": [
+      {
+        "ingredient_id": "bihon",
+        "qty_base": 350,
+        "prep": "WASHED"
+      },
+      {
+        "ingredient_id": "chicken_breast",
+        "qty_base": 250,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "cabbage",
+        "qty_base": 200,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "carrot",
+        "qty_base": 120,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "soy_sauce",
+        "qty_base": 60,
+        "prep": "MEASURED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "FRY",
+      "STIR",
+      "PLATE"
+    ]
+  },
+  "paksiw_na_bangus": {
+    "recipe_id": "paksiw_na_bangus",
+    "recipe_name": "Paksiw na Bangus",
+    "category": "specialties",
+    "vessel": "POT",
+    "cooking_method": "simmer",
+    "target_heat": 2,
+    "cook_duration_sec": 16.0,
+    "servings": 5,
+    "selling_price_centavos": 8000,
+    "unlock_stage": 4,
+    "requires_rice_on_plate": true,
+    "plated_model_path": "res://assets/ingredients/quaternius_sushi/FoodIngredient_Mackerel.gltf",
+    "icon_path": "res://assets/icons/ingredients/fish.png",
+    "ingredients": [
+      {
+        "ingredient_id": "bangus",
+        "qty_base": 500,
+        "prep": "PORTIONED"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "qty_base": 120,
+        "prep": "MEASURED"
+      },
+      {
+        "ingredient_id": "ginger",
+        "qty_base": 35,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "qty_base": 150,
+        "prep": "SLICED"
+      },
+      {
+        "ingredient_id": "chili",
+        "qty_base": 20,
+        "prep": "WASHED"
+      }
+    ],
+    "sequence": [
+      "WASH",
+      "CHOP",
+      "PREP_MEAT",
+      "PLACE_VESSEL",
+      "ADD_INGREDIENT",
+      "POUR_LIQUID",
+      "COVER",
+      "SIMMER",
+      "PLATE"
+    ]
+  }
+}
