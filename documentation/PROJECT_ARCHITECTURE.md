@@ -78,3 +78,10 @@ res://
 - **Renderer:** Godot 4.8 Mobile Forward renderer (`renderer/rendering_method="mobile"`).
 - **Textures:** ETC2/ASTC VRAM compression enabled (`import_etc2_astc=true`); shared single-atlas URI remapping for KayKit and Kenney packs; parallax heightmaps disabled on mobile PBR materials.
 - **Shadows & AA:** `2048px` directional/positional shadow atlases with soft filter quality 2, `2x MSAA` (low-cost on tile-based mobile GPUs), and runtime `GameConfig.apply_mobile_quality_tier()` scaling.
+
+
+---
+
+## Phase 6 Payment & Accounting Architecture
+- **Autoload Added:** `PaymentProcessor` (`res://scripts/economy/payment_processor.gd`) orchestrating `CurrencyManager`, `ChangeCalculator`, `CashDrawerController`, `TransactionManager`, `ReceiptManager`, and `DailyAccountingManager`.
+- **Save Schema:** Upgraded to `SAVE_VERSION = 5` in `res://scripts/save/save_manager.gd`, persisting physical cash drawer denomination counts, transaction ledger, receipts, and daily accounting safely across restarts.

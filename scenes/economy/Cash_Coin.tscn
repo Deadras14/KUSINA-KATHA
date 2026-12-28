@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="CylinderMesh" id="Mesh_coin"]
+top_radius = 0.015
+bottom_radius = 0.015
+height = 0.004
+radial_segments = 16
+
+[sub_resource type="StandardMaterial3D" id="Mat_coin"]
+albedo_color = Color(0.84, 0.72, 0.28, 1)
+metallic = 0.75
+roughness = 0.28
+
+[node name="Cash_Coin" type="Node3D"]
+
+[node name="CoinMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh_coin")
+surface_material_override/0 = SubResource("Mat_coin")

@@ -1,0 +1,102 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/cash_register.gd" id="1_reg"]
+[ext_resource type="PackedScene" path="res://scenes/economy/Cash_Drawer.tscn" id="2_drawer"]
+[ext_resource type="Script" path="res://scripts/gameplay/interaction/interactable.gd" id="3_inter"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_stainless_tray.tres" id="4_metal"]
+
+[sub_resource type="BoxMesh" id="Mesh_base"]
+size = Vector3(0.46, 0.10, 0.38)
+
+[sub_resource type="StandardMaterial3D" id="Mat_body"]
+albedo_color = Color(0.24, 0.21, 0.19, 1)
+metallic = 0.25
+roughness = 0.42
+
+[sub_resource type="BoxMesh" id="Mesh_upper"]
+size = Vector3(0.42, 0.14, 0.26)
+
+[sub_resource type="BoxMesh" id="Mesh_keypad"]
+size = Vector3(0.24, 0.03, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="Mat_keys"]
+albedo_color = Color(0.92, 0.88, 0.80, 1)
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="Mesh_disp_box"]
+size = Vector3(0.26, 0.09, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="Mat_screen"]
+albedo_color = Color(0.05, 0.18, 0.12, 1)
+emission_enabled = true
+emission = Color(0.12, 0.65, 0.36, 1)
+emission_energy_multiplier = 0.45
+
+[sub_resource type="BoxMesh" id="Mesh_printer"]
+size = Vector3(0.11, 0.09, 0.12)
+
+[sub_resource type="BoxMesh" id="Mesh_paper"]
+size = Vector3(0.068, 0.11, 0.004)
+
+[sub_resource type="StandardMaterial3D" id="Mat_paper"]
+albedo_color = Color(0.98, 0.97, 0.94, 1)
+roughness = 0.9
+
+[sub_resource type="SphereShape3D" id="Shape_int"]
+radius = 1.15
+
+[node name="Cash_Register" type="Node3D"]
+script = ExtResource("1_reg")
+
+[node name="BaseChassis" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("Mesh_base")
+surface_material_override/0 = SubResource("Mat_body")
+
+[node name="Cash_Drawer" parent="." instance=ExtResource("2_drawer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+
+[node name="UpperBody" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17, -0.05)
+mesh = SubResource("Mesh_upper")
+surface_material_override/0 = SubResource("Mat_body")
+
+[node name="KeypadPlate" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.920505, 0.390731, 0, -0.390731, 0.920505, 0.05, 0.24, 0.01)
+mesh = SubResource("Mesh_keypad")
+surface_material_override/0 = SubResource("Mat_keys")
+
+[node name="DisplayHousing" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.30, -0.11)
+mesh = SubResource("Mesh_disp_box")
+surface_material_override/0 = SubResource("Mat_screen")
+
+[node name="DigitalPriceLabel" type="Label3D" parent="DisplayHousing"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.032)
+pixel_size = 0.0022
+modulate = Color(0.55, 1, 0.72, 1)
+text = "₱0.00"
+font_size = 24
+outline_size = 4
+
+[node name="ReceiptPrinter" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0.27, -0.06)
+mesh = SubResource("Mesh_printer")
+surface_material_override/0 = ExtResource("4_metal")
+
+[node name="ReceiptPaper" type="MeshInstance3D" parent="ReceiptPrinter"]
+transform = Transform3D(1, 0, 0, 0, 0.965926, -0.258819, 0, 0.258819, 0.965926, 0, 0.065, 0)
+mesh = SubResource("Mesh_paper")
+surface_material_override/0 = SubResource("Mat_paper")
+
+[node name="Interactable_CashRegister" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+script = ExtResource("3_inter")
+interactable_id = &"cash_register"
+display_name = "Cash Register"
+prompt_verb = "Open"
+category = 8
+target_visual_path = NodePath("..")
+
+[node name="Shape" type="CollisionShape3D" parent="Interactable_CashRegister"]
+shape = SubResource("Shape_int")

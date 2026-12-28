@@ -1,0 +1,31 @@
+{
+  "payment_methods": [
+    {
+      "id": "cash",
+      "display_name": "Philippine Peso Cash",
+      "short_label": "CASH",
+      "adds_to_drawer": true,
+      "requires_change": true,
+      "is_simulated_digital": false,
+      "description": "Physical Philippine Peso bills and coins with manual change calculation."
+    },
+    {
+      "id": "simulated_qr",
+      "display_name": "Karinderya QR Pay (Simulated)",
+      "short_label": "QR PAY",
+      "adds_to_drawer": false,
+      "requires_change": false,
+      "is_simulated_digital": true,
+      "description": "Offline in-game QR payment simulation. Credits restaurant revenue without modifying the cash drawer."
+    },
+    {
+      "id": "simulated_wallet",
+      "display_name": "Katha E-Wallet (Simulated)",
+      "short_label": "E-WALLET",
+      "adds_to_drawer": false,
+      "requires_change": false,
+      "is_simulated_digital": true,
+      "description": "Offline in-game digital wallet simulation. Credits restaurant revenue without modifying the cash drawer."
+    }
+  ]
+}

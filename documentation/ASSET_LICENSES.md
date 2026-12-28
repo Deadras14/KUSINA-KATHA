@@ -15,3 +15,10 @@ All third-party 3D models, 2D icons, and PBR textures currently in KUSINA KATHA 
 ## License Compliance Notes
 - Original `License.txt` files remain intact inside their corresponding preserved archives in `res://assets/_archives/`.
 - No copyrighted reference art or third-party proprietary characters were copied into the project.
+
+
+---
+
+## Phase 6 Original Assets & Licenses
+- **3D Cash Register, Cash Drawer, Bill & Coin Prefabs (`res://scenes/economy/*.tscn`):** Original procedural Godot 4.8 meshes and materials created for KUSINA KATHA (Project-owned, zero third-party copyright encumbrances).
+- **Simulated QR Pay & Katha E-Wallet UI:** Original fictional in-game UI only; no real GCash, Maya, bank logos, or live payment APIs used.

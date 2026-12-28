@@ -17,6 +17,9 @@ var _market_ui: SupplierMarketUI = null
 var _inventory_ui: InventoryUI = null
 var _cooking_ui: CookingUI = null
 var _dialogue_ui: CustomerDialogueUI = null
+var _register_ui: CashRegisterUI = null
+var _receipt_ui: ReceiptUI = null
+var _accounting_ui: DailyAccountingUI = null
 
 
 func _ready() -> void:
@@ -57,6 +60,9 @@ func _bind_modals_and_storage_interactables() -> void:
 		_inventory_ui = hud_layer.get_node_or_null("Inventory_UI") as InventoryUI
 		_cooking_ui = hud_layer.get_node_or_null("Cooking_UI") as CookingUI
 		_dialogue_ui = hud_layer.get_node_or_null("Customer_Dialogue") as CustomerDialogueUI
+		_register_ui = hud_layer.get_node_or_null("Cash_Register_UI") as CashRegisterUI
+		_receipt_ui = hud_layer.get_node_or_null("Receipt_UI") as ReceiptUI
+		_accounting_ui = hud_layer.get_node_or_null("Daily_Accounting_UI") as DailyAccountingUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
@@ -68,8 +74,17 @@ func _bind_modals_and_storage_interactables() -> void:
 	if _dialogue_ui != null:
 		_dialogue_ui.dialogue_closed.connect(func() -> void: _set_player_controls(true))
 		_dialogue_ui.cook_order_requested.connect(func(rid: String) -> void: open_cooking_modal(rid))
+	if _register_ui != null:
+		_register_ui.register_closed.connect(func() -> void: _set_player_controls(true))
+		_register_ui.open_receipt_requested.connect(func(rec: Dictionary) -> void:
+			if _receipt_ui != null:
+				_receipt_ui.show_receipt(rec)
+		)
+		_register_ui.open_accounting_requested.connect(func() -> void: open_accounting_modal())
+	if _accounting_ui != null:
+		_accounting_ui.accounting_closed.connect(func() -> void: _set_player_controls(true))
 
-	# Connect physical Refrigerator, Dry Storage Shelf, Gas Stove, Food Display & Dining Table interactables!
+	# Connect physical Refrigerator, Dry Storage Shelf, Gas Stove, Food Display, Dining Table & Cash Register!
 	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
 		if node is Interactable:
 			var inter: Interactable = node as Interactable
@@ -88,6 +103,10 @@ func _bind_modals_and_storage_interactables() -> void:
 			elif inter.category == Interactable.Category.FOOD_DISPLAY or inter.category == Interactable.Category.DINING_TABLE:
 				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
 					open_dialogue_modal()
+				)
+			elif inter.category == Interactable.Category.CASH_REGISTER:
+				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
+					open_cash_register_modal()
 				)
 
 
@@ -131,6 +150,20 @@ func open_dialogue_modal(agent: CustomerAIAgent = null) -> void:
 		_set_player_controls(false)
 
 
+func open_cash_register_modal(order: CustomerOrder = null) -> void:
+	close_all_modals()
+	if _register_ui != null:
+		_register_ui.open_register(order)
+		_set_player_controls(false)
+
+
+func open_accounting_modal() -> void:
+	close_all_modals()
+	if _accounting_ui != null:
+		_accounting_ui.open_accounting()
+		_set_player_controls(false)
+
+
 func close_all_modals() -> void:
 	if _market_ui != null:
 		_market_ui.visible = false
@@ -140,6 +173,12 @@ func close_all_modals() -> void:
 		_cooking_ui.visible = false
 	if _dialogue_ui != null:
 		_dialogue_ui.visible = false
+	if _register_ui != null:
+		_register_ui.visible = false
+	if _receipt_ui != null:
+		_receipt_ui.visible = false
+	if _accounting_ui != null:
+		_accounting_ui.visible = false
 	_set_player_controls(true)
 
 

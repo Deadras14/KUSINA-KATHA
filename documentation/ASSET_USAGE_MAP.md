@@ -923,3 +923,14 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 | Served Meal 3D Props (`plate.glb`, `bowl.glb`, `food_dish_*.glb`) | `res://assets/kitchen/kenney/` & `res://assets/food/` | Mounted on `Customer_Base/ServedMealMount` and `Customer_Seat/TableMealMount` during Receiving & Eating | Integrated & Active |
 | Glass Food Display (`Food_Display_Cabinet.tscn`) | `res://scenes/restaurant/Food_Display_Cabinet.tscn` | Connected to `OrderManager.display_menu_stock` & `Interactable_FoodDisplay` -> `Customer_Dialogue.tscn` | Integrated & Active |
 | Kusina Katha UI Theme (`kusina_katha_theme.tres`) & UI Tap Audio | `res://assets/ui/`, `res://assets/audio/` | `Customer_Dialogue.tscn` (`CustomerDialogueUI`) | Integrated & Active |
+
+
+---
+
+## Phase 6 Asset Integrations (Cash Register & Philippine Peso Economy)
+
+| Asset / Resource | Location | Phase 6 Target Scene / System | Status |
+|---|---|---|---|
+| Custom Procedural 3D Cash Register, Sliding Drawer, Bill & Coin Meshes | `res://scenes/economy/Cash_Register.tscn`, `Cash_Drawer.tscn`, `Cash_Bill.tscn`, `Cash_Coin.tscn` | `Karinderya_Main.tscn` serving counter (`Interactable_CashRegister`) | Integrated & Active |
+| Stainless Material (`mat_stainless_tray.tres`) & UI Theme (`kusina_katha_theme.tres`) | `res://assets/materials/karinderya/`, `res://assets/ui/` | `Cash_Register.tscn`, `Cash_Register_UI.tscn`, `Receipt_UI.tscn`, `Daily_Accounting_UI.tscn` | Integrated & Active |
+| Register Chime & UI Tap SFX (`register_chime.wav`, `ui_tap.wav`) | `res://assets/audio/sfx/`, `res://assets/audio/ui/` | `PaymentProcessor`, `CashRegisterUI`, `DailyAccountingUI` | Integrated & Active |

@@ -1,0 +1,347 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/cash_register_ui.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="Style_bg"]
+bg_color = Color(0.08, 0.05, 0.03, 0.62)
+
+[sub_resource type="StyleBoxFlat" id="Style_card"]
+bg_color = Color(0.99, 0.96, 0.90, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.55, 0.30, 0.14, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+content_margin_left = 18.0
+content_margin_top = 16.0
+content_margin_right = 18.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="Style_panel"]
+bg_color = Color(0.95, 0.90, 0.81, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.80, 0.66, 0.48, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+
+[node name="Cash_Register_UI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_bg")
+
+[node name="MainCard" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -590.0
+offset_top = -325.0
+offset_right = 590.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_card")
+
+[node name="RootVBox" type="VBoxContainer" parent="MainCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="HBoxContainer" parent="MainCard/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="MainCard/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.42, 0.18, 0.08, 1)
+theme_override_font_sizes/font_size = 24
+text = "KUSINA KATHA — PHILIPPINE PESO CASH REGISTER"
+
+[node name="LblDrawerTotal" type="Label" parent="MainCard/RootVBox/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 18
+text = "Cash Drawer (Kaha): ₱6,720.00"
+
+[node name="BtnDifficulty" type="Button" parent="MainCard/RootVBox/TopBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+text = "Mode: Beginner"
+
+[node name="LblLowChange" type="Label" parent="MainCard/RootVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.18, 0.12, 1)
+theme_override_font_sizes/font_size = 14
+text = "Low Change Warning"
+
+[node name="Columns" type="HBoxContainer" parent="MainCard/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="LeftOrderPanel" type="PanelContainer" parent="MainCard/RootVBox/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.88
+theme_override_styles/panel = SubResource("Style_panel")
+
+[node name="VBox" type="VBoxContainer" parent="MainCard/RootVBox/Columns/LeftOrderPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="Label" parent="MainCard/RootVBox/Columns/LeftOrderPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.46, 0.22, 0.08, 1)
+theme_override_font_sizes/font_size = 17
+text = "1. CUSTOMER ORDER"
+
+[node name="LblCustomerInfo" type="Label" parent="MainCard/RootVBox/Columns/LeftOrderPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.16, 0.10, 1)
+theme_override_font_sizes/font_size = 16
+text = "Suki • ORD-00001"
+
+[node name="LblOrderItems" type="Label" parent="MainCard/RootVBox/Columns/LeftOrderPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.22, 0.16, 0.12, 1)
+theme_override_font_sizes/font_size = 15
+text = "1x Chicken Adobo — ₱85.00"
+autowrap_mode = 3
+
+[node name="LblOrderTotals" type="Label" parent="MainCard/RootVBox/Columns/LeftOrderPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.42, 0.20, 1)
+theme_override_font_sizes/font_size = 17
+text = "TOTAL DUE: ₱120.00"
+
+[node name="CenterPaymentPanel" type="PanelContainer" parent="MainCard/RootVBox/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.92
+theme_override_styles/panel = SubResource("Style_panel")
+
+[node name="VBox" type="VBoxContainer" parent="MainCard/RootVBox/Columns/CenterPaymentPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.46, 0.22, 0.08, 1)
+theme_override_font_sizes/font_size = 17
+text = "2. PAYMENT RECEIVED"
+
+[node name="MethodRow" type="HBoxContainer" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BtnMethodCash" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox/MethodRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cash (₱)"
+
+[node name="BtnMethodQR" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox/MethodRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "QR Pay"
+
+[node name="BtnMethodWallet" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox/MethodRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "E-Wallet"
+
+[node name="LblAmountDue" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32, 0.20, 0.10, 1)
+theme_override_font_sizes/font_size = 18
+text = "Amount Due: ₱120.00"
+
+[node name="LblAmountReceived" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.44, 0.24, 1)
+theme_override_font_sizes/font_size = 20
+text = "Received: ₱500.00"
+
+[node name="LblTenderBreakdown" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.30, 0.22, 0.16, 1)
+theme_override_font_sizes/font_size = 15
+text = "Tendered: 1x ₱500"
+autowrap_mode = 3
+
+[node name="DigitalSimBox" type="PanelContainer" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LblDigitalStatus" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox/DigitalSimBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.40, 0.26, 1)
+theme_override_font_sizes/font_size = 14
+text = "[SIMULATED QR CODE]"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="BtnHint" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+text = "Auto-Suggest Change (Beginner Hint)"
+
+[node name="RightChangePanel" type="PanelContainer" parent="MainCard/RootVBox/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.35
+theme_override_styles/panel = SubResource("Style_panel")
+
+[node name="VBox" type="VBoxContainer" parent="MainCard/RootVBox/Columns/RightChangePanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderRow" type="HBoxContainer" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox"]
+layout_mode = 2
+
+[node name="Header" type="Label" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.46, 0.22, 0.08, 1)
+theme_override_font_sizes/font_size = 17
+text = "3. SELECT CHANGE (SUKLI)"
+
+[node name="BtnClearChange" type="Button" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 36)
+layout_mode = 2
+text = "Clear"
+
+[node name="LblRequiredChange" type="Label" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.20, 0.08, 1)
+theme_override_font_sizes/font_size = 17
+text = "Required Change: ₱380.00"
+
+[node name="StatusRow" type="HBoxContainer" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox"]
+layout_mode = 2
+
+[node name="LblSelectedChange" type="Label" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox/StatusRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 16
+text = "Selected Change: ₱0.00"
+
+[node name="LblRemainingChange" type="Label" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox/StatusRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.70, 0.26, 0.12, 1)
+theme_override_font_sizes/font_size = 16
+text = "Remaining: ₱380.00"
+
+[node name="DenomGrid" type="GridContainer" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 3
+
+[node name="LblSelectedList" type="Label" parent="MainCard/RootVBox/Columns/RightChangePanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.20, 0.14, 1)
+theme_override_font_sizes/font_size = 14
+text = "Selected Bills/Coins: None"
+autowrap_mode = 3
+
+[node name="LblFeedback" type="Label" parent="MainCard/RootVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 15
+text = "Select exact bills and coins to return change, then press Confirm Payment."
+
+[node name="BottomBar" type="HBoxContainer" parent="MainCard/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnCancel" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+text = "Cancel"
+
+[node name="BtnAccounting" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+text = "Daily Accounting"
+
+[node name="BtnConfirm" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Confirm Payment"
+
+[node name="BtnReceipt" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 48)
+layout_mode = 2
+text = "View Receipt"
+
+[node name="BtnClose" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 48)
+layout_mode = 2
+text = "Close"

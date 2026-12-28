@@ -36,3 +36,11 @@
 
 ### Phase 3: Arc 2 Expansion (Stages 151–300) & Commercial Release Polish
 - Multi-station expanded "Pangarap na Kainan" dining hall, rush-hour fiesta events, full localization polish (Tagalog / English toggle), Android/iOS store packaging, accessibility QA, and optional cloud backup adapter.
+
+
+---
+
+## Phase 6 — Philippine Peso Cash Register, Customer Payments, Change Calculation & Financial Transactions (COMPLETED)
+- Implemented `CurrencyManager`, `ChangeCalculator`, `CashDrawerController`, `TransactionManager`, `ReceiptManager`, `DailyAccountingManager`, and `PaymentProcessor` autoload.
+- Built 3D `Cash_Register.tscn`, `Cash_Drawer.tscn`, `Cash_Bill.tscn`, `Cash_Coin.tscn` and placed on the Karinderya serving counter with `Interactable.Category.CASH_REGISTER`.
+- Built `Cash_Register_UI.tscn`, `Receipt_UI.tscn`, and `Daily_Accounting_UI.tscn` integrated with Phase 5 orders and Save v5.

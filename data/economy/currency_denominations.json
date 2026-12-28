@@ -1,0 +1,107 @@
+{
+  "currency_code": "PHP",
+  "symbol": "₱",
+  "centavos_per_peso": 100,
+  "denominations": [
+    {
+      "id": "bill_1000",
+      "label": "₱1,000",
+      "value_centavos": 100000,
+      "kind": "bill",
+      "color_hex": "#2B6CB0",
+      "accent_hex": "#BEE3F8",
+      "starting_qty": 2,
+      "low_threshold": 0
+    },
+    {
+      "id": "bill_500",
+      "label": "₱500",
+      "value_centavos": 50000,
+      "kind": "bill",
+      "color_hex": "#D69E2E",
+      "accent_hex": "#FEFCBF",
+      "starting_qty": 3,
+      "low_threshold": 1
+    },
+    {
+      "id": "bill_200",
+      "label": "₱200",
+      "value_centavos": 20000,
+      "kind": "bill",
+      "color_hex": "#2F855A",
+      "accent_hex": "#C6F6D5",
+      "starting_qty": 5,
+      "low_threshold": 2
+    },
+    {
+      "id": "bill_100",
+      "label": "₱100",
+      "value_centavos": 10000,
+      "kind": "bill",
+      "color_hex": "#6B46C1",
+      "accent_hex": "#E9D8FD",
+      "starting_qty": 10,
+      "low_threshold": 3
+    },
+    {
+      "id": "bill_50",
+      "label": "₱50",
+      "value_centavos": 5000,
+      "kind": "bill",
+      "color_hex": "#C53030",
+      "accent_hex": "#FED7D7",
+      "starting_qty": 10,
+      "low_threshold": 3
+    },
+    {
+      "id": "bill_20",
+      "label": "₱20 Bill",
+      "value_centavos": 2000,
+      "kind": "bill",
+      "color_hex": "#DD6B20",
+      "accent_hex": "#FEEBC8",
+      "starting_qty": 10,
+      "low_threshold": 4
+    },
+    {
+      "id": "coin_20",
+      "label": "₱20 Coin",
+      "value_centavos": 2000,
+      "kind": "coin",
+      "color_hex": "#B7791F",
+      "accent_hex": "#E2E8F0",
+      "starting_qty": 10,
+      "low_threshold": 4
+    },
+    {
+      "id": "coin_10",
+      "label": "₱10",
+      "value_centavos": 1000,
+      "kind": "coin",
+      "color_hex": "#A0AEC0",
+      "accent_hex": "#EDF2F7",
+      "starting_qty": 20,
+      "low_threshold": 5
+    },
+    {
+      "id": "coin_5",
+      "label": "₱5",
+      "value_centavos": 500,
+      "kind": "coin",
+      "color_hex": "#CBD5E0",
+      "accent_hex": "#F7FAFC",
+      "starting_qty": 20,
+      "low_threshold": 5
+    },
+    {
+      "id": "coin_1",
+      "label": "₱1",
+      "value_centavos": 100,
+      "kind": "coin",
+      "color_hex": "#E2E8F0",
+      "accent_hex": "#FFFFFF",
+      "starting_qty": 20,
+      "low_threshold": 5
+    }
+  ]
+}

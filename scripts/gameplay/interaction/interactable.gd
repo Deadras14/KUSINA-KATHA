@@ -14,6 +14,7 @@ enum Category {
 	ENTRANCE_DOOR = 5,
 	STORAGE_SHELF = 6,
 	PICKUP_LIGHTWEIGHT = 7,
+	CASH_REGISTER = 8,
 }
 
 @export var interactable_id: StringName = &""
@@ -103,6 +104,9 @@ func trigger_interact(actor: Node3D) -> Dictionary:
 		Category.STORAGE_SHELF:
 			AudioManager.play_ui_tap()
 			detail = "Storage Shelf inspected — Dry goods, spices, and plastic prep bins stocked."
+		Category.CASH_REGISTER:
+			AudioManager.play_cue(&"register_chime", &"SFX")
+			detail = "Cash Register opened — Ready to process Philippine Peso payments & change."
 		_:
 			AudioManager.play_ui_tap()
 			if detail.is_empty():

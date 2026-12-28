@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="BoxMesh" id="Mesh_bill"]
+size = Vector3(0.145, 0.004, 0.064)
+
+[sub_resource type="StandardMaterial3D" id="Mat_bill"]
+albedo_color = Color(0.18, 0.45, 0.72, 1)
+roughness = 0.78
+
+[node name="Cash_Bill" type="Node3D"]
+
+[node name="BillMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh_bill")
+surface_material_override/0 = SubResource("Mat_bill")

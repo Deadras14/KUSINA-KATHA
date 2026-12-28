@@ -34,6 +34,7 @@ InventoryManager="*res://scripts/systems/inventory/inventory_manager.gd"
 SupplierMarketManager="*res://scripts/systems/market/supplier_market_manager.gd"
 CookingManager="*res://scripts/gameplay/cooking/cooking_manager.gd"
 OrderManager="*res://scripts/customers/order_manager.gd"
+PaymentProcessor="*res://scripts/economy/payment_processor.gd"
 ProgressionManager="*res://scripts/managers/progression_manager.gd"
 UIRouter="*res://scripts/managers/ui_router.gd"
 
