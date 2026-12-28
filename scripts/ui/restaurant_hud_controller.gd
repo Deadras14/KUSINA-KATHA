@@ -22,6 +22,8 @@ var _receipt_ui: ReceiptUI = null
 var _accounting_ui: DailyAccountingUI = null
 var _business_ui: BusinessManagementUI = null
 var _build_ui: BuildModeUI = null
+var _utang_ui: UtangLedgerUI = null
+var _custom_ui: CharacterCustomizationUI = null
 
 
 func _ready() -> void:
@@ -94,6 +96,14 @@ func _ready() -> void:
 		act_row.add_child(btn_reg)
 		act_row.move_child(btn_reg, 1)
 
+		var btn_itsura: Button = Button.new()
+		btn_itsura.name = "BtnItsuraQuick"
+		btn_itsura.text = "Itsura"
+		btn_itsura.custom_minimum_size = Vector2(96, 60)
+		btn_itsura.pressed.connect(func() -> void: open_customization_modal())
+		act_row.add_child(btn_itsura)
+		act_row.move_child(btn_itsura, 2)
+
 	call_deferred("_bind_modals_and_storage_interactables")
 
 
@@ -109,6 +119,8 @@ func _bind_modals_and_storage_interactables() -> void:
 		_accounting_ui = hud_layer.get_node_or_null("Daily_Accounting_UI") as DailyAccountingUI
 		_business_ui = hud_layer.get_node_or_null("Business_Management_UI") as BusinessManagementUI
 		_build_ui = hud_layer.get_node_or_null("Build_Mode_UI") as BuildModeUI
+		_utang_ui = hud_layer.get_node_or_null("Utang_Ledger_UI") as UtangLedgerUI
+		_custom_ui = hud_layer.get_node_or_null("Character_Customization_UI") as CharacterCustomizationUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
@@ -127,6 +139,11 @@ func _bind_modals_and_storage_interactables() -> void:
 				_receipt_ui.show_receipt(rec)
 		)
 		_register_ui.open_accounting_requested.connect(func() -> void: open_accounting_modal())
+		_register_ui.open_utang_requested.connect(func() -> void: open_utang_modal())
+	if _utang_ui != null:
+		_utang_ui.utang_ui_closed.connect(func() -> void: _set_player_controls(true))
+	if _custom_ui != null:
+		_custom_ui.customization_closed.connect(func() -> void: _set_player_controls(true))
 	if _accounting_ui != null:
 		_accounting_ui.accounting_closed.connect(func() -> void: _set_player_controls(true))
 	if _business_ui != null:
@@ -228,6 +245,20 @@ func open_build_mode_modal(tab_name: String = "Furniture Catalog") -> void:
 		_set_player_controls(false)
 
 
+func open_utang_modal() -> void:
+	close_all_modals()
+	if _utang_ui != null:
+		_utang_ui.open_ledger()
+		_set_player_controls(false)
+
+
+func open_customization_modal() -> void:
+	close_all_modals()
+	if _custom_ui != null:
+		_custom_ui.open_customization()
+		_set_player_controls(false)
+
+
 func close_all_modals() -> void:
 	if _market_ui != null:
 		_market_ui.visible = false
@@ -247,6 +278,10 @@ func close_all_modals() -> void:
 		_business_ui.visible = false
 	if _build_ui != null:
 		_build_ui.visible = false
+	if _utang_ui != null:
+		_utang_ui.visible = false
+	if _custom_ui != null:
+		_custom_ui.visible = false
 	_set_player_controls(true)
 
 

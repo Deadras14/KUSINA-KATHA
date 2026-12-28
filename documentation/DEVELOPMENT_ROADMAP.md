@@ -58,3 +58,9 @@
 ## Phase 8 — Restaurant Expansion, Interior Customization, Furniture Placement & Building Upgrades (COMPLETED)
 - Implemented `RestaurantBuilding` autoload, `FurnitureCatalogManager` (24 items, 5 expansions, 17 PBR finishes, 5 upgrades, 5 presets), and `FurniturePlacementController` (grid snap, rotation, collision/zone validation, Undo/Redo).
 - Built `Build_Mode_UI.tscn` and `Restaurant_Expansion_Controller.tscn`, integrated with Phases 3/4/5/7 and Save v7.
+
+
+---
+
+## Phase 8.7 — Complete Filipino Karinderya Simulator Experience (COMPLETED)
+- Added data-driven Filipino/Taglish dialogue DB, functional Calculator Cash Register (`Sukli`), Utang & Suki Loyalty system (`UtangSukiManager` + `Utang_Ledger_UI.tscn`), live 3D Menu & Daily Sales Chalkboard (`Menu_Sales_Board_3D.tscn`), "Itsura mo" 3D Character Customization (`Character_Customization_UI.tscn`), 3D Neighborhood Street Life (`Street_Traffic_Controller.tscn`), and Save v8.

@@ -955,3 +955,14 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 | KayKit Restaurant Bits Furniture (`table_round_A/B`, `table_round_A_decorated`, `table_round_A_small`, `chair_A/B`, `chair_stool`, `kitchencabinet`, `menu`) | `res://assets/furniture/kaykit/`, `res://assets/kitchen/kaykit/` | `furniture_catalog.json` via `RestaurantBuilding` & `Build_Mode_UI.tscn` | Integrated & Active |
 | Quaternius Sushi Restaurant Props (`Environment_Table`, `Environment_Bench`, `Environment_Sofa`, `Environment_CanFridge`, `Environment_Counter_Straight`, `Decoration_Plant1/2`, `Decoration_Bamboo`, `Decoration_Carpet`, `Decoration_Painting`, `Decoration_Light`, `Decoration_WallLight`, `Decoration_Sign`) | `res://assets/furniture/quaternius_sushi/`, `res://assets/restaurant/quaternius_sushi/` | `furniture_catalog.json` via `RestaurantBuilding` & `Build_Mode_UI.tscn` | Integrated & Active |
 | ambientCG & Karinderya PBR Materials (`mat_wood049`, `mat_wood091a`, `mat_concrete047a`, `mat_tiles101`, `mat_tiles139`, `mat_plaster001`, `mat_stainless_tray`, `mat_exterior_terracotta`) | `res://assets/materials/ambientcg/`, `res://assets/materials/karinderya/` | `interior_materials.json` live floor/wall/counter/exterior customization | Integrated & Active |
+
+
+---
+
+## Phase 8.7 Asset Integrations (Menu/Sales Board, Itsura Customization & Street Life)
+
+| Asset / Resource | Location | Phase 8.7 Target Scene / System | Status |
+|---|---|---|---|
+| Quaternius Delivery Truck (`Truck.gltf`) & Rigged Pedestrians (`Rabbit_Green.gltf`, `Rabbit_Bald.gltf`) | `res://assets/environment/quaternius_sushi/`, `res://assets/characters/quaternius_normal/` | `Street_Traffic_Controller.tscn` (ambient 3D road & sidewalk life) | Integrated & Active |
+| Rigged 43-Bone Quaternius Chefs (`quaternius_chef/*.gltf`) | `res://assets/characters/quaternius_chef/` | `Character_Customization_UI.tscn` live 3D `SubViewport` preview | Integrated & Active |
+| Narra Wood Material (`mat_narra_counter_wood.tres`) + Custom 3D Chalkboard | `res://scenes/restaurant/Menu_Sales_Board_3D.tscn` | `Karinderya_Main.tscn` live Menu & Daily Sales Board | Integrated & Active |

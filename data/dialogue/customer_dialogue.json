@@ -1,0 +1,40 @@
+{
+  "ordering": {
+    "default": [
+      "Kuya, isang {dish} at kanin po!",
+      "Ate, may available pa bang {dish}? Isa po!",
+      "Pabili po ng {dish} — mukhang bagong luto!",
+      "Magandang araw! Isang {dish} po, dine-in.",
+      "Pa-order po ng {dish}, gutom na gutom na ako!"
+    ],
+    "suki": [
+      "Suki! Ang paborito kong {dish} ulit ha!",
+      "Ate, yung usual ko — {dish} at mainit na kanin!",
+      "Bumalik agad ako! Isang {dish} po!"
+    ]
+  },
+  "waiting": [
+    "Medyo matagal pa po ba?",
+    "Okay lang, maghihintay ako — basta mainit!",
+    "Ang bango ng niluluto sa kusina!"
+  ],
+  "utang_request": [
+    "Ate, puwede po bang palista muna sa utang? Sa sweldo ko bayaran!",
+    "Suki, kulang cash ko ngayon — palista muna sa kuwaderno ha?",
+    "Bayad ko sa Biyernes, puwede bang utang muna ito?"
+  ],
+  "utang_repay": [
+    "Bayad o! Babayaran ko na 'yung utang ko!",
+    "Salamat sa pagpapalista — ito na bayad ko sa utang!",
+    "Good payer ako, Ate! Bayaran ko na balance ko."
+  ],
+  "satisfied": [
+    "Ang sarap, Ate! Ikukuwento ko kay misis.",
+    "Salamat po! Babalik ako bukas.",
+    "Lutong-bahay talaga! Sulit na sulit!"
+  ],
+  "impatient": [
+    "Sayang, malelate na ako sa trabaho. Next time na lang!",
+    "Ang tagal ng pila — sa susunod na lang po."
+  ]
+}

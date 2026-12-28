@@ -1,0 +1,200 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/character_customization_ui.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="Style_bg"]
+bg_color = Color(0.08, 0.05, 0.03, 0.62)
+
+[sub_resource type="StyleBoxFlat" id="Style_card"]
+bg_color = Color(0.99, 0.96, 0.90, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.24, 0.10, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+content_margin_left = 18.0
+content_margin_top = 16.0
+content_margin_right = 18.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="Style_sub"]
+bg_color = Color(0.94, 0.96, 0.94, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.68, 0.56, 0.42, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Character_Customization_UI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_bg")
+
+[node name="MainCard" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -560.0
+offset_top = -315.0
+offset_right = 560.0
+offset_bottom = 315.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("Style_card")
+
+[node name="VBox" type="VBoxContainer" parent="MainCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="MainCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnClose" type="Button" parent="MainCard/VBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(104, 42)
+layout_mode = 2
+text = "< Balik"
+
+[node name="Title" type="Label" parent="MainCard/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.42, 0.18, 0.08, 1)
+theme_override_font_sizes/font_size = 24
+text = "ITSURA MO — 3D CHARACTER CUSTOMIZATION"
+
+[node name="LblBalance" type="Label" parent="MainCard/VBox/HeaderRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.14, 0.44, 0.22, 1)
+theme_override_font_sizes/font_size = 18
+text = "₱2,500.00"
+
+[node name="TabBar" type="HBoxContainer" parent="MainCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BodyHBox" type="HBoxContainer" parent="MainCard/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="PreviewPanel" type="PanelContainer" parent="MainCard/VBox/BodyHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("Style_sub")
+
+[node name="PrevVBox" type="VBoxContainer" parent="MainCard/VBox/BodyHBox/PreviewPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/SubViewportContainer"]
+own_world_3d = true
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(356, 360)
+render_target_update_mode = 4
+
+[node name="PreviewLight" type="DirectionalLight3D" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/SubViewportContainer/SubViewport"]
+transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 2, 3, 2)
+light_energy = 1.4
+
+[node name="PreviewCam" type="Camera3D" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/SubViewportContainer/SubViewport"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.9848, 0.1736, 0, -0.1736, 0.9848, 0, 1.15, 2.45)
+fov = 40.0
+
+[node name="PreviewMount" type="Node3D" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/SubViewportContainer/SubViewport"]
+unique_name_in_owner = true
+
+[node name="PreviewControls" type="HBoxContainer" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BtnRotL" type="Button" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/PreviewControls"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "⟲ Rotate"
+
+[node name="BtnRotR" type="Button" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/PreviewControls"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Rotate ⟳"
+
+[node name="BtnZoomIn" type="Button" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/PreviewControls"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "+"
+
+[node name="BtnZoomOut" type="Button" parent="MainCard/VBox/BodyHBox/PreviewPanel/PrevVBox/PreviewControls"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "-"
+
+[node name="CatalogVBox" type="VBoxContainer" parent="MainCard/VBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="ItemsScroll" type="ScrollContainer" parent="MainCard/VBox/BodyHBox/CatalogVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemsGrid" type="GridContainer" parent="MainCard/VBox/BodyHBox/CatalogVBox/ItemsScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 3
+
+[node name="FooterRow" type="HBoxContainer" parent="MainCard/VBox/BodyHBox/CatalogVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LblStatus" type="Label" parent="MainCard/VBox/BodyHBox/CatalogVBox/FooterRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.16, 0.42, 0.20, 1)
+text = "Select an item to preview on your 3D character."
+
+[node name="BtnBuyEquip" type="Button" parent="MainCard/VBox/BodyHBox/CatalogVBox/FooterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+text = "Bilhin at isuot"

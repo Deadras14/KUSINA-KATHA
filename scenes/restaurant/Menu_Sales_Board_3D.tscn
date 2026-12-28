@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/restaurant/menu_sales_board_3d.gd" id="1_board"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_narra_counter_wood.tres" id="2_wood"]
+
+[sub_resource type="BoxMesh" id="Mesh_frame"]
+size = Vector3(2.35, 1.32, 0.08)
+
+[sub_resource type="BoxMesh" id="Mesh_slate"]
+size = Vector3(2.18, 1.15, 0.09)
+
+[sub_resource type="StandardMaterial3D" id="Mat_chalkboard"]
+albedo_color = Color(0.11, 0.24, 0.16, 1)
+roughness = 0.88
+
+[node name="Menu_Sales_Board_3D" type="Node3D"]
+script = ExtResource("1_board")
+
+[node name="WoodFrame" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh_frame")
+surface_material_override/0 = ExtResource("2_wood")
+
+[node name="BoardMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh_slate")
+surface_material_override/0 = SubResource("Mat_chalkboard")
+
+[node name="HeaderLabel3D" type="Label3D" parent="BoardMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0.052)
+pixel_size = 0.0032
+modulate = Color(0.99, 0.88, 0.42, 1)
+text = "KUSINA KATHA\nARAW 1 • 7AM–7PM • BENTA: ₱0"
+font_size = 28
+outline_size = 4
+
+[node name="BodyLabel3D" type="Label3D" parent="BoardMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 0.052)
+pixel_size = 0.0026
+modulate = Color(0.96, 0.98, 0.94, 1)
+text = "Loading menu..."
+font_size = 22
+outline_size = 3

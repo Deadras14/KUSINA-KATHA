@@ -233,9 +233,30 @@ autowrap_mode = 3
 
 [node name="BtnHint" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 42)
+custom_minimum_size = Vector2(0, 38)
 layout_mode = 2
-text = "Auto-Suggest Change (Beginner Hint)"
+text = "Auto-Suggest Change (Hint)"
+
+[node name="LblCalcLCD" type="Label" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.10, 0.42, 0.20, 1)
+theme_override_font_sizes/font_size = 16
+text = "Sukli Calc: Enter Received + ="
+horizontal_alignment = 1
+
+[node name="CalcGrid" type="GridContainer" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 4
+
+[node name="BtnRecordUtang" type="Button" parent="MainCard/RootVBox/Columns/CenterPaymentPanel/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+text = "Palista sa Utang (Credit)"
 
 [node name="RightChangePanel" type="PanelContainer" parent="MainCard/RootVBox/Columns"]
 layout_mode = 2
@@ -323,9 +344,15 @@ text = "Cancel"
 
 [node name="BtnAccounting" type="Button" parent="MainCard/RootVBox/BottomBar"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(180, 48)
+custom_minimum_size = Vector2(150, 48)
 layout_mode = 2
-text = "Daily Accounting"
+text = "Accounting"
+
+[node name="BtnUtangLedger" type="Button" parent="MainCard/RootVBox/BottomBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 48)
+layout_mode = 2
+text = "Utang Ledger"
 
 [node name="BtnConfirm" type="Button" parent="MainCard/RootVBox/BottomBar"]
 unique_name_in_owner = true

@@ -6,6 +6,7 @@ extends Control
 signal register_closed()
 signal open_receipt_requested(receipt: Dictionary)
 signal open_accounting_requested()
+signal open_utang_requested()
 
 @onready var lbl_drawer_total: Label = %LblDrawerTotal
 @onready var lbl_low_change: Label = %LblLowChange
@@ -23,6 +24,10 @@ signal open_accounting_requested()
 @onready var lbl_digital_status: Label = %LblDigitalStatus
 @onready var btn_difficulty: Button = %BtnDifficulty
 @onready var btn_hint: Button = %BtnHint
+@onready var lbl_calc_lcd: Label = get_node_or_null("%LblCalcLCD") as Label
+@onready var calc_grid: GridContainer = get_node_or_null("%CalcGrid") as GridContainer
+@onready var btn_record_utang: Button = get_node_or_null("%BtnRecordUtang") as Button
+@onready var btn_utang_ledger: Button = get_node_or_null("%BtnUtangLedger") as Button
 
 @onready var lbl_required_change: Label = %LblRequiredChange
 @onready var lbl_selected_change: Label = %LblSelectedChange
@@ -40,6 +45,7 @@ signal open_accounting_requested()
 
 var _selected_change: Dictionary = {} # denom_id -> int
 var _last_receipt: Dictionary = {}
+var _calc_input_pesos_str: String = ""
 
 
 func _ready() -> void:
@@ -65,6 +71,14 @@ func _ready() -> void:
 		btn_difficulty.pressed.connect(_on_cycle_difficulty)
 	if btn_hint != null:
 		btn_hint.pressed.connect(_on_apply_hint)
+	if btn_record_utang != null:
+		btn_record_utang.pressed.connect(_on_record_utang_pressed)
+	if btn_utang_ledger != null:
+		btn_utang_ledger.pressed.connect(func() -> void:
+			AudioManager.play_ui_tap()
+			open_utang_requested.emit()
+		)
+	_build_calculator_keypad()
 
 
 func open_register(order: CustomerOrder = null, preferred_method: String = "cash") -> void:
@@ -300,6 +314,63 @@ func _on_view_receipt_pressed() -> void:
 func _on_accounting_pressed() -> void:
 	AudioManager.play_ui_tap()
 	open_accounting_requested.emit()
+
+
+func _build_calculator_keypad() -> void:
+	if calc_grid == null:
+		return
+	for c: Node in calc_grid.get_children():
+		c.queue_free()
+	var keys: PackedStringArray = ["7", "8", "9", "C", "4", "5", "6", "⌫", "1", "2", "3", "=", "0", "00"]
+	for k: String in keys:
+		var b: Button = Button.new()
+		b.text = k
+		b.custom_minimum_size = Vector2(56, 36)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b.pressed.connect(func() -> void: press_calculator_key(k))
+		calc_grid.add_child(b)
+
+
+func press_calculator_key(key: String) -> void:
+	AudioManager.play_ui_tap()
+	if key == "C":
+		_calc_input_pesos_str = ""
+	elif key == "⌫":
+		if _calc_input_pesos_str.length() > 0:
+			_calc_input_pesos_str = _calc_input_pesos_str.left(_calc_input_pesos_str.length() - 1)
+	elif key == "=":
+		var sess: Dictionary = PaymentProcessor.active_session
+		if not sess.is_empty() and not _calc_input_pesos_str.is_empty():
+			var entered_centavos: int = int(_calc_input_pesos_str) * 100
+			sess["amount_received_centavos"] = entered_centavos
+			sess["tender_packet"] = PaymentProcessor.currency.decompose_greedy_by_id(entered_centavos)
+			var req_chg: int = maxi(0, entered_centavos - int(sess["amount_due_centavos"]))
+			if lbl_calc_lcd != null:
+				lbl_calc_lcd.text = "Sukli: %s" % PesoMoney.format_php(req_chg, false)
+			refresh_ui()
+			return
+	else:
+		if _calc_input_pesos_str.length() < 6:
+			_calc_input_pesos_str += key
+	if lbl_calc_lcd != null:
+		var disp: String = ("₱" + _calc_input_pesos_str) if not _calc_input_pesos_str.is_empty() else "Sukli Calc: ₱0"
+		lbl_calc_lcd.text = disp
+
+
+func _on_record_utang_pressed() -> void:
+	var sess: Dictionary = PaymentProcessor.active_session
+	if sess.is_empty() or UtangSukiManager == null:
+		return
+	var ord: CustomerOrder = sess.get("order_ref", null) as CustomerOrder
+	var res: Dictionary = UtangSukiManager.record_utang_order(ord)
+	if bool(res.get("ok", false)):
+		PaymentProcessor.active_session.clear()
+		_selected_change.clear()
+		if lbl_feedback != null:
+			lbl_feedback.text = "Recorded as Utang (%s)! Cash drawer unchanged until customer repays." % String(res["record"]["utang_id"])
+		refresh_ui()
+	elif lbl_feedback != null:
+		lbl_feedback.text = "Cannot record utang: %s" % String(res.get("error", ""))
 
 
 func _find_first_unpaid_order() -> CustomerOrder:
