@@ -55,7 +55,7 @@ func _ready() -> void:
 			refresh_ui()
 		)
 
-	# Wire all cooking action buttons cleanly
+	# Wire all cooking action buttons cleanly with real feedback & recipe-aware cooking method
 	for pair: Array in [
 		["%BtnWashIng", "WASH"],
 		["%BtnChopVeg", "CHOP"],
@@ -67,15 +67,30 @@ func _ready() -> void:
 		["%BtnStir", "STIR"],
 		["%BtnFlip", "FLIP"],
 		["%BtnCover", "COVER"],
-		["%BtnCookAction", "SIMMER"],
 	]:
 		var btn: Button = get_node_or_null(pair[0]) as Button
 		if btn != null:
 			var act: String = pair[1]
 			btn.pressed.connect(func() -> void:
-				CookingManager.perform_action(act)
+				var res: Dictionary = CookingManager.perform_action(act)
+				if not bool(res.get("ok", false)) and lbl_step_guide != null:
+					lbl_step_guide.text = "Action blocked (%s): Press 'Start Recipe' first or follow step guide!" % String(res.get("error", ""))
 				refresh_ui()
 			)
+
+	var btn_cook_act: Button = get_node_or_null("%BtnCookAction") as Button
+	if btn_cook_act != null:
+		btn_cook_act.pressed.connect(func() -> void:
+			var method_code: String = String(CookingManager.active_recipe.get("cooking_method", "simmer")).to_upper()
+			if method_code not in ["FRY", "BOIL", "SIMMER"]:
+				method_code = "SIMMER"
+			var res: Dictionary = CookingManager.perform_action(method_code)
+			if bool(res.get("ok", false)):
+				CookingManager.simulate_cook_seconds(4.0)
+			elif lbl_step_guide != null:
+				lbl_step_guide.text = "Cannot cook (%s): Place vessel & add ingredients first!" % String(res.get("error", ""))
+			refresh_ui()
+		)
 
 	var btn_plate: Button = get_node_or_null("%BtnPlateDish") as Button
 	if btn_plate != null:
@@ -135,6 +150,8 @@ func _on_plate_dish() -> void:
 	var res: Dictionary = CookingManager.finish_and_plate(true, true)
 	if bool(res.get("ok", false)):
 		show_quality_result(res)
+	elif lbl_step_guide != null:
+		lbl_step_guide.text = "Cannot plate (%s): Start and cook a recipe first!" % String(res.get("error", ""))
 
 
 func show_quality_result(res: Dictionary) -> void:

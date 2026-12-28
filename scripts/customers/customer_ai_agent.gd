@@ -50,7 +50,10 @@ var queue_slot_index: int = -1
 var _move_target: Vector3 = Vector3.ZERO
 var _has_move_target: bool = false
 var _state_timer: float = 0.0
-var _entrance_pos: Vector3 = Vector3(0.0, 0.0, 4.15)
+var _stuck_timer: float = 0.0
+var _last_pos: Vector3 = Vector3.ZERO
+var _last_error: String = ""
+var _entrance_pos: Vector3 = Vector3(0.0, 0.0, 3.85)
 var _exit_pos: Vector3 = Vector3(0.0, 0.0, 6.65)
 var _queue_mgr: QueueManager = null
 var _table_mgr: DiningTableManager = null
@@ -223,16 +226,23 @@ func _physics_process(delta: float) -> void:
 			transition_to(AIState.LEAVING_DISSATISFIED)
 			return
 
-	# Movement steering (NavigationAgent3D + smooth direct fallback)
+	# Movement steering (NavigationAgent3D + smooth direct fallback + stuck recovery)
 	if _has_move_target:
+		# Open entrance door automatically if approaching doorway
+		if absf(global_position.x) < 1.5 and absf(global_position.z - 4.55) < 1.35:
+			_ensure_entrance_door_open()
+
 		var next_pos: Vector3 = _move_target
 		if nav_agent != null and not nav_agent.is_navigation_finished():
-			next_pos = nav_agent.get_next_path_position()
+			var candidate: Vector3 = nav_agent.get_next_path_position()
+			if candidate.distance_to(global_position) > 0.05:
+				next_pos = candidate
 		var to_target: Vector3 = Vector3(next_pos.x - global_position.x, 0.0, next_pos.z - global_position.z)
 		var dist_final: float = Vector2(global_position.x - _move_target.x, global_position.z - _move_target.z).length()
-		if dist_final <= 0.22:
+		if dist_final <= 0.28:
 			velocity = Vector3.ZERO
 			_has_move_target = false
+			_stuck_timer = 0.0
 			_on_arrived_at_destination()
 		else:
 			var dir: Vector3 = to_target.normalized() if to_target.length_squared() > 0.0001 else Vector3.ZERO
@@ -243,6 +253,17 @@ func _physics_process(delta: float) -> void:
 				var target_yaw: float = atan2(dir.x, dir.z)
 				rotation.y = lerp_angle(rotation.y, target_yaw, clampf(delta * 9.0, 0.0, 1.0))
 			move_and_slide()
+
+			# Stuck detection & gentle recovery so customers never freeze on furniture or doorways
+			if global_position.distance_to(_last_pos) < 0.015:
+				_stuck_timer += delta
+				if _stuck_timer >= 1.8:
+					_last_error = "Nav recovered from stall at %s" % str(global_position)
+					global_position = global_position.move_toward(_move_target, 0.45)
+					_stuck_timer = 0.0
+			else:
+				_stuck_timer = 0.0
+			_last_pos = global_position
 		return
 
 	# Timed state transitions
@@ -352,3 +373,26 @@ func _clear_carried_meal() -> void:
 		return
 	for c: Node in served_meal_mount.get_children():
 		c.queue_free()
+
+
+func _ensure_entrance_door_open() -> void:
+	for n: Node in get_tree().get_nodes_in_group(&"interactables"):
+		if n is Interactable and (n as Interactable).category == Interactable.Category.ENTRANCE_DOOR:
+			var door_int: Interactable = n as Interactable
+			if not door_int.is_open_state:
+				door_int.trigger_interact(self)
+			break
+
+
+func get_debug_info() -> Dictionary:
+	return {
+		"id": customer_uid,
+		"name": customer_display_name,
+		"state": get_state_name(),
+		"target": _move_target,
+		"speed": Vector2(velocity.x, velocity.z).length(),
+		"anim": String(current_state),
+		"order_id": current_order.order_id if current_order != null else "None",
+		"patience_pct": int(round(get_patience_ratio() * 100.0)),
+		"last_error": _last_error,
+	}

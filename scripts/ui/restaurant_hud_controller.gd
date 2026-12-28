@@ -43,16 +43,56 @@ func _ready() -> void:
 		btn_market.pressed.connect(func() -> void: open_market_modal(&"wet_market"))
 	if btn_upgrade != null:
 		btn_upgrade.pressed.connect(func() -> void: open_business_modal("Overview"))
+	if btn_settings != null:
+		btn_settings.pressed.connect(func() -> void: open_build_mode_modal("Furniture Catalog"))
 	if btn_restaurant != null:
 		btn_restaurant.button_pressed = true
 		btn_restaurant.pressed.connect(close_all_modals)
 
-	if btn_kitchen_toggle != null and kitchen_panel != null:
-		btn_kitchen_toggle.toggled.connect(func(pressed: bool) -> void:
+	if btn_kitchen_toggle != null:
+		btn_kitchen_toggle.pressed.connect(func() -> void:
 			AudioManager.play_ui_tap()
-			kitchen_panel.visible = pressed
-			EventBus.camera_preset_requested.emit(&"kitchen" if pressed else &"counter")
+			open_cooking_modal("chicken_adobo")
 		)
+
+	# Wire quick KitchenInteractionPanel buttons & clickable CustomerDialoguePanel so ZERO dead buttons exist!
+	var quick_btns: Array[Array] = [
+		["KitchenInteractionPanel/KitchenVBox/ActionsGrid/BtnWash", "chicken_adobo"],
+		["KitchenInteractionPanel/KitchenVBox/ActionsGrid/BtnChop", "chicken_adobo"],
+		["KitchenInteractionPanel/KitchenVBox/ActionsGrid/BtnCook", "chicken_adobo"],
+		["KitchenInteractionPanel/KitchenVBox/ActionsGrid/BtnPlate", "chicken_adobo"],
+	]
+	for qb: Array in quick_btns:
+		var bn: Button = get_node_or_null(qb[0]) as Button
+		if bn != null:
+			bn.pressed.connect(func() -> void: open_cooking_modal(qb[1]))
+
+	var cust_card: Control = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel") as Control
+	if cust_card != null:
+		cust_card.mouse_filter = Control.MOUSE_FILTER_STOP
+		cust_card.gui_input.connect(func(ev: InputEvent) -> void:
+			if ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed:
+				open_dialogue_modal()
+		)
+
+	# Add quick Orders & Register buttons to MainActionsRow for 1-tap access
+	var act_row: HBoxContainer = get_node_or_null("BottomMargin/BottomHBox/MainActionsRow") as HBoxContainer
+	if act_row != null:
+		var btn_orders: Button = Button.new()
+		btn_orders.name = "BtnOrdersQuick"
+		btn_orders.text = "Orders"
+		btn_orders.custom_minimum_size = Vector2(104, 60)
+		btn_orders.pressed.connect(func() -> void: open_dialogue_modal())
+		act_row.add_child(btn_orders)
+		act_row.move_child(btn_orders, 0)
+
+		var btn_reg: Button = Button.new()
+		btn_reg.name = "BtnRegisterQuick"
+		btn_reg.text = "Register"
+		btn_reg.custom_minimum_size = Vector2(112, 60)
+		btn_reg.pressed.connect(func() -> void: open_cash_register_modal())
+		act_row.add_child(btn_reg)
+		act_row.move_child(btn_reg, 1)
 
 	call_deferred("_bind_modals_and_storage_interactables")
 
@@ -230,8 +270,30 @@ func _refresh_top_bar() -> void:
 		var stg: StageDefinitionResource = ProgressionManager.get_current_stage()
 		lbl_stage.text = "Arc %d • Stage %d/300" % [stg.arc_index, stg.stage_number]
 	if lbl_customers != null:
-		var count: int = get_tree().get_nodes_in_group(&"customers").size()
-		lbl_customers.text = "%d / 8" % maxi(count, 4)
+		var spawner: CustomerSpawner = get_tree().get_first_node_in_group(&"customer_spawner") as CustomerSpawner
+		var live_cnt: int = spawner.active_customers.size() if spawner != null else get_tree().get_nodes_in_group(&"customers").size()
+		var cap: int = RestaurantBuilding.get_total_seating_capacity() if RestaurantBuilding != null else 4
+		lbl_customers.text = "%d / %d" % [live_cnt, cap]
+
+	# Live-sync bottom-left CustomerDialoguePanel with actual OrderManager active orders!
+	var cust_name_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow/CustName") as Label
+	var status_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow/OrderStatusBadge/StatusText") as Label
+	var dial_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/DialogueText") as Label
+	var d1_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow/Dish1Label") as Label
+	var d2_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow/Dish2Label") as Label
+	if not OrderManager.active_orders.is_empty():
+		var o: CustomerOrder = OrderManager.active_orders[0]
+		if cust_name_lbl != null: cust_name_lbl.text = "%s (%s)" % [o.customer_name.to_upper(), o.order_id]
+		if status_lbl != null: status_lbl.text = "READY TO SERVE" if OrderManager.can_serve_order(o) else "ORDER IN KITCHEN"
+		if dial_lbl != null: dial_lbl.text = "\"Pabili po ng %s!\" (Tap to manage order)" % o.get_order_summary_text()
+		if d1_lbl != null and not o.food_items.is_empty(): d1_lbl.text = "1x " + String(o.food_items[0].get("recipe_name", "Ulam"))
+		if d2_lbl != null: d2_lbl.text = PesoMoney.format_php(o.total_price_centavos, true)
+	else:
+		if cust_name_lbl != null: cust_name_lbl.text = "KARINDERYA COUNTER"
+		if status_lbl != null: status_lbl.text = "WAITING FOR CUSTOMERS"
+		if dial_lbl != null: dial_lbl.text = "Customers are walking in! Tap Orders or Kitchen to prepare dishes."
+		if d1_lbl != null: d1_lbl.text = "Kitchen Ready"
+		if d2_lbl != null: d2_lbl.text = "Tap Orders"
 
 
 func _on_wallet_changed(_new_bal: int, _delta: int, _reason: String) -> void:

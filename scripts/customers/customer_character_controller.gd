@@ -3,18 +3,20 @@ extends CharacterBody3D
 ## Reusable customer character foundation supporting diverse Filipino neighborhood archetypes:
 ## Adult Male, Adult Female, Elderly Male, Elderly Female, Young Customer, Office Workers, Nurse.
 
+## All customer archetypes now use fully rigged 43-bone skeletal models (Phase 8.5)
+## so every customer plays real Walk, Idle, Talking (Yes), Waving, Sitting & Eating skeletal animations!
 const ARCHETYPE_MODELS: Dictionary = {
-	"AdultFemale": {"path": "res://assets/characters/mint/anime-girl-in-hijab.glb", "scale": 0.86, "rigged": false},
-	"AdultMale": {"path": "res://assets/characters/mint/anime-boy-in-hoodie.glb", "scale": 0.88, "rigged": false},
+	"AdultFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Pink.gltf", "scale": 0.44, "rigged": true},
+	"AdultMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Cyan.gltf", "scale": 0.44, "rigged": true},
 	"ElderlyMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Grey.gltf", "scale": 0.44, "rigged": true},
-	"ElderlyFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Pink.gltf", "scale": 0.43, "rigged": true},
-	"YoungCustomer": {"path": "res://assets/characters/mint/anime-schoolboy-in-blazer-uniform.glb", "scale": 0.80, "rigged": false},
-	"OfficeFemale": {"path": "res://assets/characters/mint/anime-woman-in-business-suit.glb", "scale": 0.87, "rigged": false},
-	"OfficeMale": {"path": "res://assets/characters/mint/anime-man-in-business-suit.glb", "scale": 0.90, "rigged": false},
-	"Nurse": {"path": "res://assets/characters/mint/anime-nurse-character.glb", "scale": 0.86, "rigged": false},
-	"VarsityYouth": {"path": "res://assets/characters/mint/anime-basketball-player.glb", "scale": 0.90, "rigged": false},
-	"GamerGirl": {"path": "res://assets/characters/mint/anime-gamer-girl.glb", "scale": 0.85, "rigged": false},
-	"GamerBoy": {"path": "res://assets/characters/mint/anime-gamer-boy.glb", "scale": 0.86, "rigged": false},
+	"ElderlyFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Purple.gltf", "scale": 0.43, "rigged": true},
+	"YoungCustomer": {"path": "res://assets/characters/quaternius_normal/Rabbit_Green.gltf", "scale": 0.41, "rigged": true},
+	"OfficeFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Blond.gltf", "scale": 0.44, "rigged": true},
+	"OfficeMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Bald.gltf", "scale": 0.44, "rigged": true},
+	"Nurse": {"path": "res://assets/characters/quaternius_normal/Rabbit_Pink.gltf", "scale": 0.44, "rigged": true},
+	"VarsityYouth": {"path": "res://assets/characters/quaternius_normal/Panda.gltf", "scale": 0.44, "rigged": true},
+	"GamerGirl": {"path": "res://assets/characters/quaternius_normal/Rabbit_Purple.gltf", "scale": 0.43, "rigged": true},
+	"GamerBoy": {"path": "res://assets/characters/quaternius_normal/Rabbit_Green.gltf", "scale": 0.43, "rigged": true},
 }
 
 const SHARED_ANIM_LIB_PATH: String = "res://assets/animations/quaternius_restaurant_anims.tres"
@@ -87,8 +89,8 @@ func play_customer_state(state_name: StringName) -> void:
 			&"PaymentReady": &"restaurant/Wave",
 		}
 		var target: StringName = clip_map.get(state_name, &"restaurant/Idle")
-		if _rig_anim_player.has_animation(target):
-			_rig_anim_player.play(target)
+		if _rig_anim_player.has_animation(target) and (_rig_anim_player.current_animation != target or not _rig_anim_player.is_playing()):
+			_rig_anim_player.play(target, 0.16)
 
 
 func _process(_delta: float) -> void:

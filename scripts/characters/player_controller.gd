@@ -21,9 +21,23 @@ const MALE_MODELS: Array[String] = [
 	"res://assets/characters/mint/anime-boy-with-dark-skin.glb",
 ]
 
+## Fully rigged 43-bone skeletal chef models with real Walk, Run, Idle, Interact & Carry animations (Phase 8.5)
+const RIGGED_FEMALE_CHEFS: Array[String] = [
+	"res://assets/characters/quaternius_chef/Rabbit_Pink_Chef.gltf",
+	"res://assets/characters/quaternius_chef/Rabbit_Blond_Chef.gltf",
+	"res://assets/characters/quaternius_chef/Rabbit_Purple_Chef.gltf",
+]
+
+const RIGGED_MALE_CHEFS: Array[String] = [
+	"res://assets/characters/quaternius_chef/Panda_Chef.gltf",
+	"res://assets/characters/quaternius_chef/Rabbit_Cyan_Chef.gltf",
+	"res://assets/characters/quaternius_chef/Rabbit_Green_Chef.gltf",
+]
+
 @export_group("Appearance & Customization")
 @export var gender_variant: GenderVariant = GenderVariant.FEMALE
 @export_range(0, 2) var style_index: int = 0
+@export var use_rigged_skeletal_chef: bool = true
 @export var show_apron: bool = true
 @export var apron_color: Color = Color(0.84, 0.36, 0.16, 1.0)
 
@@ -75,19 +89,23 @@ func apply_customization() -> void:
 	var idx: int = clampi(style_index, 0, pool.size() - 1)
 	current_model_path = pool[idx]
 
+	var rigged_pool: Array[String] = RIGGED_FEMALE_CHEFS if gender_variant == GenderVariant.FEMALE else RIGGED_MALE_CHEFS
+	var visual_path: String = rigged_pool[idx] if use_rigged_skeletal_chef else current_model_path
+
 	for c: Node in model_mount.get_children():
 		c.queue_free()
-	if ResourceLoader.exists(current_model_path):
-		var ps: PackedScene = load(current_model_path) as PackedScene
+	if ResourceLoader.exists(visual_path):
+		var ps: PackedScene = load(visual_path) as PackedScene
 		if ps != null:
 			var inst: Node3D = ps.instantiate() as Node3D
 			model_mount.add_child(inst)
+			model_mount.scale = Vector3.ONE * (0.44 if use_rigged_skeletal_chef else 0.90)
 			_auto_ground(inst)
 			if anim_controller != null:
 				anim_controller.bind_model_root(inst)
 
 	if apron_mesh != null:
-		apron_mesh.visible = show_apron
+		apron_mesh.visible = show_apron and not use_rigged_skeletal_chef
 		var base_mat: Material = apron_mesh.get_surface_override_material(0)
 		if base_mat is StandardMaterial3D:
 			var dup: StandardMaterial3D = (base_mat as StandardMaterial3D).duplicate() as StandardMaterial3D

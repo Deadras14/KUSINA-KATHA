@@ -345,9 +345,7 @@ text = "Simmer / Fry"
 [node name="BtnPlate" type="Button" parent="KitchenInteractionPanel/KitchenVBox/ActionsGrid"]
 custom_minimum_size = Vector2(138, 52)
 layout_mode = 2
-disabled = true
-theme_override_styles/disabled = SubResource("StyleBox_btn_disabled")
-text = "Plate (Soon)"
+text = "Plate Dish"
 
 [node name="BottomMargin" type="MarginContainer" parent="."]
 layout_mode = 1
@@ -494,7 +492,7 @@ custom_minimum_size = Vector2(118, 60)
 layout_mode = 2
 toggle_mode = true
 theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
-text = "Settings"
+text = "Build"
 
 [node name="Virtual_Joystick" parent="." instance=ExtResource("16_joystick")]
 

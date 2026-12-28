@@ -68,7 +68,12 @@ func update_locomotion(delta: float, planar_speed: float, walk_speed: float, is_
 			current_state = AnimState.CARRYING_IDLE if is_carrying else AnimState.IDLE
 
 	if has_skeletal_rig and _rig_anim_player != null:
-		_apply_skeletal_clip()
+		var spd_scale: float = 1.0
+		if current_state == AnimState.WALKING or current_state == AnimState.CARRYING_WALK:
+			spd_scale = clampf(planar_speed / maxf(0.5, walk_speed), 0.75, 1.35)
+		elif current_state == AnimState.RUNNING:
+			spd_scale = clampf(planar_speed / maxf(0.5, walk_speed), 1.15, 1.65)
+		_apply_skeletal_clip(spd_scale)
 		return
 
 	if _pivot == null:
@@ -114,7 +119,7 @@ func get_state_name() -> String:
 	return String(AnimState.keys()[current_state])
 
 
-func _apply_skeletal_clip() -> void:
+func _apply_skeletal_clip(speed_scale: float = 1.0) -> void:
 	var clip_map: Dictionary = {
 		AnimState.IDLE: &"restaurant/Idle",
 		AnimState.WALKING: &"restaurant/Walk",
@@ -127,8 +132,9 @@ func _apply_skeletal_clip() -> void:
 		AnimState.CARRYING_WALK: &"restaurant/Walk_Holding",
 	}
 	var target: StringName = clip_map.get(current_state, &"restaurant/Idle")
-	if _rig_anim_player.has_animation(target) and _rig_anim_player.current_animation != target:
-		_rig_anim_player.play(target, 0.15)
+	_rig_anim_player.speed_scale = speed_scale
+	if _rig_anim_player.has_animation(target) and (_rig_anim_player.current_animation != target or not _rig_anim_player.is_playing()):
+		_rig_anim_player.play(target, 0.16)
 
 
 func _find_class(root_node: Node, cname: String) -> Node:

@@ -677,23 +677,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0, -0.68)
 [node name="Player_Character" parent="Characters" instance=ExtResource("scn_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0.02, -1.55)
 
-[node name="Customer_Amina" parent="Characters" instance=ExtResource("scn_customer")]
-transform = Transform3D(-0.94, 0, 0.34, 0, 1, 0, -0.34, 0, -0.94, 0.45, 0, 1.85)
-archetype_preset = "AdultFemale"
-
-[node name="Customer_Carlo" parent="Characters" instance=ExtResource("scn_customer")]
-transform = Transform3D(-0.96, 0, -0.26, 0, 1, 0, 0.26, 0, -0.96, -1.55, 0, 2.35)
-archetype_preset = "AdultMale"
-
-[node name="Customer_LoloErnie" parent="Characters" instance=ExtResource("scn_customer")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0, 0.75)
-archetype_preset = "ElderlyMale"
-initial_state = &"Sitting"
-
-[node name="Customer_Elena" parent="Characters" instance=ExtResource("scn_customer")]
-transform = Transform3D(0.86, 0, 0.50, 0, 1, 0, -0.50, 0, 0.86, -2.55, 0, 2.65)
-archetype_preset = "OfficeFemale"
-
 [node name="Employee_Cook" parent="Characters" instance=ExtResource("scn_employee")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.55, 0, -2.35)
 staff_role = "Cook"

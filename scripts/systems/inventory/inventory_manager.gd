@@ -28,6 +28,31 @@ var _next_slot_seq: int = 1
 
 func _ready() -> void:
 	_load_ingredient_database()
+	seed_starter_karinderya_stock()
+
+
+## Seeds realistic morning karinderya starter ingredients so fresh games can immediately accept orders & cook!
+func seed_starter_karinderya_stock() -> void:
+	if not slots.is_empty():
+		return
+	var starter: Array[Array] = [
+		[&"chicken_thigh", 3000, 22000, &"REFRIGERATOR"],
+		[&"pork_belly", 2500, 28000, &"REFRIGERATOR"],
+		[&"chicken_egg", 24, 900, &"REFRIGERATOR"],
+		[&"eggplant", 1500, 12000, &"REFRIGERATOR"],
+		[&"garlic", 600, 12000, &"DRY_STORAGE"],
+		[&"onion", 800, 11000, &"DRY_STORAGE"],
+		[&"soy_sauce", 1500, 6500, &"DRY_STORAGE"],
+		[&"vinegar", 1500, 5500, &"DRY_STORAGE"],
+		[&"cooking_oil", 2000, 11000, &"DRY_STORAGE"],
+		[&"bay_leaves", 60, 2500, &"DRY_STORAGE"],
+		[&"black_pepper", 250, 6000, &"DRY_STORAGE"],
+		[&"salt", 500, 2000, &"DRY_STORAGE"],
+		[&"regular_rice", 5000, 25000, &"DRY_STORAGE"],
+		[&"bottled_water", 5000, 2500, &"DRY_STORAGE"],
+	]
+	for entry: Array in starter:
+		add_purchased_stock(entry[0], int(entry[1]), int(entry[2]), entry[3])
 
 
 func _load_ingredient_database() -> void:

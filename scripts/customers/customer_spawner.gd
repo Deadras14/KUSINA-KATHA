@@ -7,13 +7,13 @@ signal customer_spawned_agent(agent: CustomerAIAgent)
 
 @export var customer_scene: PackedScene = preload("res://scenes/customers/Customer_Base.tscn")
 @export var max_simultaneous_customers: int = 6
-@export var auto_spawn_enabled: bool = false
-@export var spawn_interval_sec: float = 12.0
+@export var auto_spawn_enabled: bool = true
+@export var spawn_interval_sec: float = 9.0
 @export var queue_manager_path: NodePath
 @export var table_manager_path: NodePath
 
 var active_customers: Array[CustomerAIAgent] = []
-var _spawn_timer: float = 0.0
+var _spawn_timer: float = 7.8 # Spawn first customer ~1.2s after launch so restaurant feels alive immediately!
 var _seq: int = 1
 
 
