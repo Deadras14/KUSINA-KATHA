@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"adobo_manok_baboy"
+dish_name_fil = "Adobong Manok at Baboy"
+dish_name_en = "Pork & Chicken Adobo"
+dish_category = &"ulam"
+regional_note = "Classic Luzon savory soy-vinegar braise"
+selling_price_centavos = 7500
+servings_per_batch = 8
+target_temp_celsius = 92.0
+cook_duration_sec = 28.0
+unlock_stage = 1
+required_ingredients = {"pork_belly": 0.5, "chicken_cuts": 0.5, "soy_sauce_toyo": 0.25, "onion_sibuyas": 0.2, "cooking_oil_mantika": 0.1}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasan ang manok at baboy."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 4.0, "instruction": "Hiwain nang pantay ang karne at sibuyas."}, {"action": "MEASURE", "station": "CHOPPING_BOARD", "duration_sec": 2.0, "instruction": "Sukatin ang toyo, suka, bawang, at paminta."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 15.0, "instruction": "Pakuluin sa mahinang apoy hanggang lumambot at lumapot ang sarsa."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa stainless na tray ng turo-turo."}])
+plated_model_path = "res://assets/food/kaykit/food_stew.gltf"
+pot_or_tray_model_path = "res://assets/kitchen/kaykit/pot_A_stew.gltf"
+icon_path = "res://assets/icons/food/pot-stew.png"

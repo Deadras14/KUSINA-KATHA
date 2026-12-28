@@ -1,0 +1,70 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="1_theme"]
+
+[node name="MainMenuShell" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.290196, 0.145098, 0.0666667, 0.95)
+
+[node name="CenterBox" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MenuCard" type="PanelContainer" parent="CenterBox"]
+custom_minimum_size = Vector2(540, 420)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterBox/MenuCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Title" type="Label" parent="CenterBox/MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 34
+text = "KUSINA KATHA"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="CenterBox/MenuCard/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "BUHAY KARINDERYA"
+horizontal_alignment = 1
+
+[node name="Tagline" type="Label" parent="CenterBox/MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.458824, 0.32549, 0.243137, 1)
+theme_override_font_sizes/font_size = 16
+text = "Mula Isang Munting Kainan, Hanggang sa Pangarap na Kainan."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnContinue" type="Button" parent="CenterBox/MenuCard/VBox"]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+text = "Continue Karinderya"
+
+[node name="BtnNewGame" type="Button" parent="CenterBox/MenuCard/VBox"]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+text = "New Game (Arc 1 — Stage 1)"
+
+[node name="BtnSettings" type="Button" parent="CenterBox/MenuCard/VBox"]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+text = "Settings"

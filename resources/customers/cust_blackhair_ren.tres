@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_blackhair_ren"
+display_name = "Ren"
+demographic = 1
+character_model_path = "res://assets/characters/mint/anime-boy-with-black-hair.glb"
+has_skeletal_rig = false
+base_patience_sec = 45.0
+preferred_recipe_ids = PackedStringArray("bicol_express", "pork_menudo", "sinaing_na_kanin")
+budget_min_centavos = 8500
+budget_max_centavos = 22000
+large_bill_probability = 0.3
+order_greetings_fil = PackedStringArray("May Bicol Express pa po ba? Isa nga!")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_suki_panda"
+display_name = "Mang Pando (Animated Regular)"
+demographic = 4
+character_model_path = "res://assets/characters/quaternius_normal/Panda.gltf"
+has_skeletal_rig = true
+base_patience_sec = 55.0
+preferred_recipe_ids = PackedStringArray("beef_bulalo", "adobo_manok_baboy")
+budget_min_centavos = 9000
+budget_max_centavos = 24000
+large_bill_probability = 0.4
+order_greetings_fil = PackedStringArray("Magandang araw! Bulalo ang paborito ko rito.")

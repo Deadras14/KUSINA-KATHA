@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_office_ms_elena"
+display_name = "Ma'am Elena"
+demographic = 3
+character_model_path = "res://assets/characters/mint/anime-woman-in-business-suit.glb"
+has_skeletal_rig = false
+base_patience_sec = 38.0
+preferred_recipe_ids = PackedStringArray("adobo_manok_baboy", "bicol_express", "palamig_sago")
+budget_min_centavos = 10000
+budget_max_centavos = 30000
+large_bill_probability = 0.55
+order_greetings_fil = PackedStringArray("Paki-order ng Adobo, extra rice, at palamig.")

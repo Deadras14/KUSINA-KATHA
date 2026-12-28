@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/player_camera_controller.gd" id="1_cam"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_cam"]
+radius = 0.22
+
+[node name="Player_Camera" type="Node3D"]
+script = ExtResource("1_cam")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="."]
+collision_mask = 17
+shape = SubResource("SphereShape3D_cam")
+spring_length = 4.35
+margin = 0.25
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+current = true
+fov = 48.0
+near = 0.08
+far = 120.0

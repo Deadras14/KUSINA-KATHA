@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_darkskin_jay"
+display_name = "Jay"
+demographic = 1
+character_model_path = "res://assets/characters/mint/anime-boy-with-dark-skin.glb"
+has_skeletal_rig = false
+base_patience_sec = 48.0
+preferred_recipe_ids = PackedStringArray("beef_bulalo", "pork_barbecue", "sinaing_na_kanin")
+budget_min_centavos = 9500
+budget_max_centavos = 25000
+large_bill_probability = 0.35
+order_greetings_fil = PackedStringArray("Bulalo po, mainit na sabaw!")

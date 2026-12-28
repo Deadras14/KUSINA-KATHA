@@ -1,0 +1,611 @@
+[gd_scene load_steps=23 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/restaurant_hud_controller.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+[ext_resource type="PackedScene" path="res://scenes/ui/Virtual_Joystick.tscn" id="16_joystick"]
+[ext_resource type="Script" path="res://scripts/ui/mobile_action_controller.gd" id="17_mobile_actions"]
+[ext_resource type="Texture2D" path="res://assets/ui/branding/kusina_katha_logo.svg" id="3_logo"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/icon_clock.svg" id="4_clock"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/icon_sun_weather.svg" id="5_sun"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/icon_peso.svg" id="6_peso"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/icon_level.svg" id="7_level"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/icon_customers.svg" id="8_cust"]
+[ext_resource type="Texture2D" path="res://assets/icons/hud/portrait_amina.svg" id="9_portrait"]
+[ext_resource type="Texture2D" path="res://assets/icons/food/pot-stew.png" id="10_adobo"]
+[ext_resource type="Texture2D" path="res://assets/icons/food/rice-ball.png" id="11_rice"]
+[ext_resource type="Texture2D" path="res://assets/icons/ingredients/meat-raw.png" id="12_ing_pork"]
+[ext_resource type="Texture2D" path="res://assets/icons/ingredients/eggplant.png" id="13_ing_eggplant"]
+[ext_resource type="Texture2D" path="res://assets/icons/ingredients/tomato.png" id="14_ing_tomato"]
+[ext_resource type="Texture2D" path="res://assets/icons/ingredients/onion.png" id="15_ing_onion"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_darkpill"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.247059, 0.121569, 0.054902, 0.93)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.956863, 0.662745, 0.184314, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_status_badge"]
+content_margin_left = 12.0
+content_margin_top = 4.0
+content_margin_right = 12.0
+content_margin_bottom = 4.0
+bg_color = Color(0.180392, 0.545098, 0.341176, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_btn_selected"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.956863, 0.662745, 0.184314, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.290196, 0.145098, 0.0666667, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_btn_disabled"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.55, 0.48, 0.44, 0.72)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Restaurant_HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="TopBarMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 96.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 22
+
+[node name="TopBarHBox" type="HBoxContainer" parent="TopBarMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="LogoRect" type="TextureRect" parent="TopBarMargin/TopBarHBox"]
+custom_minimum_size = Vector2(296, 66)
+layout_mode = 2
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LogoTextVBox" type="VBoxContainer" parent="TopBarMargin/TopBarHBox/LogoRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 8.0
+offset_right = -10.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="LogoMainTitle" type="Label" parent="TopBarMargin/TopBarHBox/LogoRect/LogoTextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.972549, 0.92549, 1)
+theme_override_font_sizes/font_size = 21
+text = "KUSINA KATHA"
+
+[node name="LogoSubTitle" type="Label" parent="TopBarMargin/TopBarHBox/LogoRect/LogoTextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.760784, 0.341176, 1)
+theme_override_font_sizes/font_size = 12
+text = "BUHAY KARINDERYA"
+
+[node name="TimeWeatherPill" type="PanelContainer" parent="TopBarMargin/TopBarHBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="Row" type="HBoxContainer" parent="TopBarMargin/TopBarHBox/TimeWeatherPill"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ClockIcon" type="TextureRect" parent="TopBarMargin/TopBarHBox/TimeWeatherPill/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("4_clock")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TimeLabel" type="Label" parent="TopBarMargin/TopBarHBox/TimeWeatherPill/Row"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
+theme_override_font_sizes/font_size = 18
+text = "02:30 PM"
+
+[node name="SunIcon" type="TextureRect" parent="TopBarMargin/TopBarHBox/TimeWeatherPill/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("5_sun")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WeatherLabel" type="Label" parent="TopBarMargin/TopBarHBox/TimeWeatherPill/Row"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.48, 1)
+theme_override_font_sizes/font_size = 17
+text = "Warm Sunny"
+
+[node name="StageLevelPill" type="PanelContainer" parent="TopBarMargin/TopBarHBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="Row" type="HBoxContainer" parent="TopBarMargin/TopBarHBox/StageLevelPill"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LevelIcon" type="TextureRect" parent="TopBarMargin/TopBarHBox/StageLevelPill/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("7_level")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LevelLabel" type="Label" parent="TopBarMargin/TopBarHBox/StageLevelPill/Row"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.45, 1)
+theme_override_font_sizes/font_size = 18
+text = "Lv. 1"
+
+[node name="StageLabel" type="Label" parent="TopBarMargin/TopBarHBox/StageLevelPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.91, 1)
+theme_override_font_sizes/font_size = 18
+text = "Arc 1 • Stage 1/300"
+
+[node name="CustomerCountPill" type="PanelContainer" parent="TopBarMargin/TopBarHBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="Row" type="HBoxContainer" parent="TopBarMargin/TopBarHBox/CustomerCountPill"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CustIcon" type="TextureRect" parent="TopBarMargin/TopBarHBox/CustomerCountPill/Row"]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+texture = ExtResource("8_cust")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CustomerCountLabel" type="Label" parent="TopBarMargin/TopBarHBox/CustomerCountPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.91, 1)
+theme_override_font_sizes/font_size = 18
+text = "4 / 8"
+
+[node name="SpacerTop" type="Control" parent="TopBarMargin/TopBarHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CashPill" type="PanelContainer" parent="TopBarMargin/TopBarHBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="Row" type="HBoxContainer" parent="TopBarMargin/TopBarHBox/CashPill"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PesoIcon" type="TextureRect" parent="TopBarMargin/TopBarHBox/CashPill/Row"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("6_peso")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CashBalanceLabel" type="Label" parent="TopBarMargin/TopBarHBox/CashPill/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.89, 1)
+theme_override_font_sizes/font_size = 21
+text = "₱2,500.00"
+
+[node name="BtnKitchenPanelToggle" type="Button" parent="TopBarMargin/TopBarHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(126, 56)
+layout_mode = 2
+toggle_mode = true
+text = "Kitchen"
+
+[node name="KitchenInteractionPanel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -356.0
+offset_top = -170.0
+offset_right = -22.0
+offset_bottom = 175.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="KitchenVBox" type="VBoxContainer" parent="KitchenInteractionPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="Label" parent="KitchenInteractionPanel/KitchenVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 19
+text = "KITCHEN PREP & DISPLAY"
+
+[node name="StatusLabel" type="Label" parent="KitchenInteractionPanel/KitchenVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Status: LPG Stove Ready • 6/6 Trays Full"
+
+[node name="CookProgress" type="ProgressBar" parent="KitchenInteractionPanel/KitchenVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+value = 72.0
+show_percentage = false
+
+[node name="IngredientsLabel" type="Label" parent="KitchenInteractionPanel/KitchenVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Ingredients:"
+
+[node name="IngredientsRow" type="HBoxContainer" parent="KitchenInteractionPanel/KitchenVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="IngPork" type="TextureRect" parent="KitchenInteractionPanel/KitchenVBox/IngredientsRow"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+texture = ExtResource("12_ing_pork")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IngEggplant" type="TextureRect" parent="KitchenInteractionPanel/KitchenVBox/IngredientsRow"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+texture = ExtResource("13_ing_eggplant")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IngTomato" type="TextureRect" parent="KitchenInteractionPanel/KitchenVBox/IngredientsRow"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+texture = ExtResource("14_ing_tomato")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IngOnion" type="TextureRect" parent="KitchenInteractionPanel/KitchenVBox/IngredientsRow"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+texture = ExtResource("15_ing_onion")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionsGrid" type="GridContainer" parent="KitchenInteractionPanel/KitchenVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="BtnWash" type="Button" parent="KitchenInteractionPanel/KitchenVBox/ActionsGrid"]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 2
+text = "Wash"
+
+[node name="BtnChop" type="Button" parent="KitchenInteractionPanel/KitchenVBox/ActionsGrid"]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 2
+text = "Chop"
+
+[node name="BtnCook" type="Button" parent="KitchenInteractionPanel/KitchenVBox/ActionsGrid"]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 2
+text = "Simmer / Fry"
+
+[node name="BtnPlate" type="Button" parent="KitchenInteractionPanel/KitchenVBox/ActionsGrid"]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 2
+disabled = true
+theme_override_styles/disabled = SubResource("StyleBox_btn_disabled")
+text = "Plate (Soon)"
+
+[node name="BottomMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -188.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_left = 228
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 18
+
+[node name="BottomHBox" type="HBoxContainer" parent="BottomMargin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="CustomerDialoguePanel" type="PanelContainer" parent="BottomMargin/BottomHBox"]
+custom_minimum_size = Vector2(560, 152)
+layout_mode = 2
+
+[node name="DialogueHBox" type="HBoxContainer" parent="BottomMargin/BottomHBox/CustomerDialoguePanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PortraitRect" type="TextureRect" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox"]
+custom_minimum_size = Vector2(94, 94)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("9_portrait")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextVBox" type="VBoxContainer" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="HeaderRow" type="HBoxContainer" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox"]
+layout_mode = 2
+
+[node name="CustName" type="Label" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 19
+text = "ATE AMINA (SUKI)"
+
+[node name="HeaderSpacer" type="Control" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OrderStatusBadge" type="PanelContainer" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_status_badge")
+
+[node name="StatusText" type="Label" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow/OrderStatusBadge"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 14
+text = "ORDER READY TO SERVE"
+
+[node name="DialogueText" type="Label" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "\"Magandang tanghali! Isang Adobong Manok at Baboy at isang kanin po!\""
+autowrap_mode = 2
+
+[node name="OrderPreviewRow" type="HBoxContainer" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Dish1Icon" type="TextureRect" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("10_adobo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Dish1Label" type="Label" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "1x Adobo"
+
+[node name="Dish2Icon" type="TextureRect" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("11_rice")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Dish2Label" type="Label" parent="BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/OrderPreviewRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "1x Kanin  •  ₱90.00"
+
+[node name="SpacerBottom" type="Control" parent="BottomMargin/BottomHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MainActionsRow" type="HBoxContainer" parent="BottomMargin/BottomHBox"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 10
+
+[node name="BtnInventory" type="Button" parent="BottomMargin/BottomHBox/MainActionsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(126, 60)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Inventory"
+
+[node name="BtnRestaurant" type="Button" parent="BottomMargin/BottomHBox/MainActionsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 60)
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Restaurant"
+
+[node name="BtnUpgrade" type="Button" parent="BottomMargin/BottomHBox/MainActionsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(122, 60)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Upgrade"
+
+[node name="BtnMarket" type="Button" parent="BottomMargin/BottomHBox/MainActionsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 60)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Market"
+
+[node name="BtnSettings" type="Button" parent="BottomMargin/BottomHBox/MainActionsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 60)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Settings"
+
+[node name="Virtual_Joystick" parent="." instance=ExtResource("16_joystick")]
+
+[node name="MobileActionControls" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("17_mobile_actions")
+
+[node name="InteractionPromptPill" type="PanelContainer" parent="MobileActionControls"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -210.0
+offset_top = -255.0
+offset_right = 210.0
+offset_bottom = -205.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="InteractionPromptLabel" type="Label" parent="MobileActionControls/InteractionPromptPill"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.86, 1)
+theme_override_font_sizes/font_size = 19
+text = "[E] Use Gas Stove"
+horizontal_alignment = 1
+
+[node name="InteractionFeedbackToast" type="PanelContainer" parent="MobileActionControls"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -310.0
+offset_top = 96.0
+offset_right = 310.0
+offset_bottom = 144.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBox_darkpill")
+
+[node name="InteractionFeedbackLabel" type="Label" parent="MobileActionControls/InteractionFeedbackToast"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.44, 1)
+theme_override_font_sizes/font_size = 17
+text = "LPG Stove ready"
+horizontal_alignment = 1
+
+[node name="ContextButtonsVBox" type="VBoxContainer" parent="MobileActionControls"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_top = -238.0
+offset_right = -24.0
+offset_bottom = -96.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="ActionRowTop" type="HBoxContainer" parent="MobileActionControls/ContextButtonsVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="BtnActionInteract" type="Button" parent="MobileActionControls/ContextButtonsVBox/ActionRowTop"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 62)
+layout_mode = 2
+text = "Interact"
+
+[node name="BtnActionPickup" type="Button" parent="MobileActionControls/ContextButtonsVBox/ActionRowTop"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 62)
+layout_mode = 2
+text = "Pick Up"
+
+[node name="BtnActionDrop" type="Button" parent="MobileActionControls/ContextButtonsVBox/ActionRowTop"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 62)
+layout_mode = 2
+text = "Drop"
+
+[node name="ActionRowBottom" type="HBoxContainer" parent="MobileActionControls/ContextButtonsVBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="BtnActionRun" type="Button" parent="MobileActionControls/ContextButtonsVBox/ActionRowBottom"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 58)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_btn_selected")
+text = "Run"

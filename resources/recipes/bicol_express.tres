@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"bicol_express"
+dish_name_fil = "Bicol Express"
+dish_name_en = "Spicy Pork in Coconut Milk"
+dish_category = &"ulam"
+regional_note = "Bicolano rich gata stew with chilies"
+selling_price_centavos = 8500
+servings_per_batch = 8
+target_temp_celsius = 90.0
+cook_duration_sec = 28.0
+unlock_stage = 12
+required_ingredients = {"pork_belly": 0.8, "coconut_milk_gata": 2.0, "pepper_sili": 0.25, "onion_sibuyas": 0.2}
+preparation_steps = Array[Dictionary]([{"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 4.0, "instruction": "Hiwain ang liempo, sibuyas, at mga sili."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 18.0, "instruction": "Pakuluin ang baboy sa gata at bagoong hanggang maglangis."}, {"action": "STIR", "station": "LPG_STOVE", "duration_sec": 3.5, "instruction": "Haluin nang marahan para hindi mamuo ang gata."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa tray ng turo-turo."}])
+plated_model_path = "res://assets/food/kaykit/food_dinner.gltf"
+pot_or_tray_model_path = "res://assets/food/quaternius_food/CookingPot2_Soup.fbx"
+icon_path = "res://assets/icons/food/pot-stew.png"

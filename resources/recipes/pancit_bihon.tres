@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"pancit_bihon"
+dish_name_fil = "Pancit Bihon Guisado"
+dish_name_en = "Stir-Fried Rice Noodles"
+dish_category = &"merienda"
+regional_note = "Everyday merienda and birthday staple"
+selling_price_centavos = 6500
+servings_per_batch = 8
+target_temp_celsius = 155.0
+cook_duration_sec = 20.0
+unlock_stage = 7
+required_ingredients = {"chicken_cuts": 0.4, "cabbage_repolyo": 0.3, "carrot_karot": 0.25, "onion_sibuyas": 0.15, "soy_sauce_toyo": 0.2}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 2.5, "instruction": "Ibabad ang bihon at hugasan ang repolyo at karot."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 3.5, "instruction": "Hiwain nang pahaba ang karot at repolyo."}, {"action": "STIR", "station": "LPG_STOVE", "duration_sec": 12.0, "instruction": "Igisa ang sahog at haluin ang bihon sa toyo at sabaw."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa tray at lagyan ng kalamansi sa tabi."}])
+plated_model_path = "res://assets/food/quaternius_sushi/Food_Ramen.gltf"
+pot_or_tray_model_path = "res://assets/kitchen/quaternius_food/FryingPan.fbx"
+icon_path = "res://assets/icons/food/chinese.png"

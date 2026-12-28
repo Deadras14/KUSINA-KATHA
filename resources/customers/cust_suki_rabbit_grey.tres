@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_suki_rabbit_grey"
+display_name = "Lolo Ernie (Animated Elderly)"
+demographic = 4
+character_model_path = "res://assets/characters/quaternius_normal/Rabbit_Grey.gltf"
+has_skeletal_rig = true
+base_patience_sec = 60.0
+preferred_recipe_ids = PackedStringArray("tinolang_manok", "sinaing_na_kanin")
+budget_min_centavos = 7000
+budget_max_centavos = 16000
+large_bill_probability = 0.2
+order_greetings_fil = PackedStringArray("Malambot na tinola at mainit na sabaw, apo.")

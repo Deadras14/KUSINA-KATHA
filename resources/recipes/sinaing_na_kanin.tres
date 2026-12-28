@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"sinaing_na_kanin"
+dish_name_fil = "Sinaing na Kanin"
+dish_name_en = "Steamed White Rice"
+dish_category = &"kanin"
+regional_note = "Essential foundation of every karinderya meal"
+selling_price_centavos = 1500
+servings_per_batch = 16
+target_temp_celsius = 100.0
+cook_duration_sec = 15.0
+unlock_stage = 1
+required_ingredients = {"rice_bigas": 1.0}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasang mabuti ang bigas nang dalawang beses."}, {"action": "BOIL", "station": "RICE_STEAMER", "duration_sec": 10.0, "instruction": "Isaing hanggang maluto at mabango ang kanin."}, {"action": "SERVE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa rice warmer para sa bawat order."}])
+plated_model_path = "res://assets/food/kenney/rice-ball.glb"
+pot_or_tray_model_path = "res://assets/kitchen/quaternius_sushi/Environment_ChukamanSteamer.gltf"
+icon_path = "res://assets/icons/food/rice-ball.png"

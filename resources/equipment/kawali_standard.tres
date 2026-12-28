@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EquipmentResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrades/equipment_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+equipment_id = &"kawali_standard"
+display_name = "Kawaling Prito (Heavy Wok)"
+station_type = 2
+tier = 1
+purchase_cost_centavos = 75000
+speed_multiplier = 1.05
+quality_bonus = 0.04
+daily_electricity_centavos = 0
+daily_lpg_centavos = 0
+unlock_stage = 1
+model_path = "res://assets/kitchen/kenney/frying-pan.glb"
+icon_path = "res://assets/icons/kitchen/frying-pan.png"

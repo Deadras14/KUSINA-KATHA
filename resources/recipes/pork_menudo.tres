@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"pork_menudo"
+dish_name_fil = "Pork Menudo"
+dish_name_en = "Tomato Pork Stew with Potatoes & Carrots"
+dish_category = &"ulam"
+regional_note = "Fiesta & karinderya staple stew"
+selling_price_centavos = 8000
+servings_per_batch = 8
+target_temp_celsius = 92.0
+cook_duration_sec = 30.0
+unlock_stage = 4
+required_ingredients = {"pork_belly": 0.7, "potato_patatas": 0.35, "carrot_karot": 0.3, "tomato_kamatis": 0.35, "pepper_sili": 0.15, "soy_sauce_toyo": 0.15}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasan ang baboy, patatas, at karot."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 5.0, "instruction": "Hiwain nang maliliit na kubo ang baboy, patatas, at karot."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 18.0, "instruction": "Igisa at pakuluin sa tomato sauce hanggang lumapot."}, {"action": "STIR", "station": "LPG_STOVE", "duration_sec": 2.5, "instruction": "Haluin nang maayos para hindi manikit sa kawali."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Ilagay sa mainit na turo-turo tray."}])
+plated_model_path = "res://assets/food/kaykit/stew_bowl.gltf"
+pot_or_tray_model_path = "res://assets/food/kaykit/stew_pot.gltf"
+icon_path = "res://assets/icons/food/pan-stew.png"

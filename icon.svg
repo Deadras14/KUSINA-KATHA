@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D95D24"/>
+      <stop offset="100%" stop-color="#8C2F14"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7C566"/>
+      <stop offset="100%" stop-color="#D48C2A"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)" stroke="#FFF3DF" stroke-width="8"/>
+  <path d="M52 96 L128 46 L204 96 Z" fill="#F4A236" stroke="#4A200E" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="64" y="132" width="128" height="62" rx="18" fill="url(#pot)" stroke="#4A200E" stroke-width="6"/>
+  <path d="M48 142 H64 M192 142 H208" stroke="#4A200E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M102 118 Q98 102 106 92 M128 116 Q124 98 132 88 M154 118 Q150 102 158 92" fill="none" stroke="#FFF8EB" stroke-width="6" stroke-linecap="round"/>
+  <text x="128" y="224" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="24" fill="#FFF8EB" letter-spacing="2">KUSINA</text>
+</svg>

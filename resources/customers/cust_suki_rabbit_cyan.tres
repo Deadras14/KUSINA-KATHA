@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_suki_rabbit_cyan"
+display_name = "Kuya Tonyo (Animated Regular)"
+demographic = 1
+character_model_path = "res://assets/characters/quaternius_normal/Rabbit_Cyan.gltf"
+has_skeletal_rig = true
+base_patience_sec = 46.0
+preferred_recipe_ids = PackedStringArray("sizzling_sisig", "pork_barbecue")
+budget_min_centavos = 8500
+budget_max_centavos = 22000
+large_bill_probability = 0.35
+order_greetings_fil = PackedStringArray("Sisig at dalawang barbecue po!")

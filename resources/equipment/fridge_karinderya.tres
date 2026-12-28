@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EquipmentResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrades/equipment_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+equipment_id = &"fridge_karinderya"
+display_name = "Karinderya Chiller & Cold Storage"
+station_type = 6
+tier = 1
+purchase_cost_centavos = 650000
+speed_multiplier = 1.0
+quality_bonus = 0.1
+daily_electricity_centavos = 14000
+daily_lpg_centavos = 0
+unlock_stage = 1
+model_path = "res://assets/kitchen/kaykit/fridge_A_decorated.gltf"
+icon_path = "res://assets/icons/kitchen/can.png"

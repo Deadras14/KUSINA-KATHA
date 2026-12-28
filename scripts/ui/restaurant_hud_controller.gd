@@ -1,0 +1,124 @@
+extends Control
+## Controller for Restaurant_HUD.tscn connecting Top Bar, Customer Dialogue, Kitchen Panel,
+## Main Action Buttons (Inventory, Restaurant, Upgrade, Market, Settings), and physical Storage interactions.
+
+@onready var lbl_cash: Label = %CashBalanceLabel
+@onready var lbl_stage: Label = %StageLabel
+@onready var lbl_customers: Label = %CustomerCountLabel
+@onready var kitchen_panel: PanelContainer = %KitchenInteractionPanel
+@onready var btn_inventory: Button = %BtnInventory
+@onready var btn_restaurant: Button = %BtnRestaurant
+@onready var btn_upgrade: Button = %BtnUpgrade
+@onready var btn_market: Button = %BtnMarket
+@onready var btn_settings: Button = %BtnSettings
+@onready var btn_kitchen_toggle: Button = %BtnKitchenPanelToggle
+
+var _market_ui: SupplierMarketUI = null
+var _inventory_ui: InventoryUI = null
+
+
+func _ready() -> void:
+	_refresh_top_bar()
+	EventBus.wallet_balance_changed.connect(_on_wallet_changed)
+
+	var main_buttons: Array[Button] = [btn_inventory, btn_restaurant, btn_upgrade, btn_market, btn_settings]
+	for b: Button in main_buttons:
+		if b != null:
+			b.pressed.connect(func() -> void:
+				_select_main_button(b, main_buttons)
+			)
+
+	if btn_inventory != null:
+		btn_inventory.pressed.connect(func() -> void: open_inventory_modal(&"ALL"))
+	if btn_market != null:
+		btn_market.pressed.connect(func() -> void: open_market_modal(&"wet_market"))
+	if btn_restaurant != null:
+		btn_restaurant.button_pressed = true
+		btn_restaurant.pressed.connect(close_all_modals)
+
+	if btn_kitchen_toggle != null and kitchen_panel != null:
+		btn_kitchen_toggle.toggled.connect(func(pressed: bool) -> void:
+			AudioManager.play_ui_tap()
+			kitchen_panel.visible = pressed
+			EventBus.camera_preset_requested.emit(&"kitchen" if pressed else &"counter")
+		)
+
+	call_deferred("_bind_modals_and_storage_interactables")
+
+
+func _bind_modals_and_storage_interactables() -> void:
+	var hud_layer: Node = get_parent()
+	if hud_layer != null:
+		_market_ui = hud_layer.get_node_or_null("Supplier_Market") as SupplierMarketUI
+		_inventory_ui = hud_layer.get_node_or_null("Inventory_UI") as InventoryUI
+
+	if _market_ui != null:
+		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
+	if _inventory_ui != null:
+		_inventory_ui.inventory_closed.connect(func() -> void: _set_player_controls(true))
+		_inventory_ui.open_market_requested.connect(func() -> void: open_market_modal(&"wet_market"))
+
+	# Connect physical Refrigerator and Dry Storage Shelf interactables directly to Inventory_UI!
+	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
+		if node is Interactable:
+			var inter: Interactable = node as Interactable
+			if inter.category == Interactable.Category.REFRIGERATOR:
+				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
+					open_inventory_modal(&"REFRIGERATOR")
+				)
+			elif inter.category == Interactable.Category.STORAGE_SHELF:
+				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
+					open_inventory_modal(&"DRY_STORAGE")
+				)
+
+
+func open_market_modal(supplier_id: StringName = &"wet_market") -> void:
+	if _inventory_ui != null:
+		_inventory_ui.visible = false
+	if _market_ui != null:
+		_market_ui.open_market(supplier_id)
+		_set_player_controls(false)
+
+
+func open_inventory_modal(storage_tab: StringName = &"ALL") -> void:
+	if _market_ui != null:
+		_market_ui.visible = false
+	if _inventory_ui != null:
+		_inventory_ui.open_inventory(storage_tab)
+		_set_player_controls(false)
+
+
+func close_all_modals() -> void:
+	if _market_ui != null:
+		_market_ui.visible = false
+	if _inventory_ui != null:
+		_inventory_ui.visible = false
+	_set_player_controls(true)
+
+
+func _set_player_controls(enabled: bool) -> void:
+	var player: Node = get_tree().get_first_node_in_group(&"player")
+	if player != null:
+		player.set("controls_enabled", enabled)
+
+
+func _select_main_button(active_btn: Button, all_buttons: Array[Button]) -> void:
+	AudioManager.play_ui_tap()
+	for b: Button in all_buttons:
+		if b != null:
+			b.set_pressed_no_signal(b == active_btn)
+
+
+func _refresh_top_bar() -> void:
+	if lbl_cash != null:
+		lbl_cash.text = PesoMoney.format_php(EconomyManager.wallet_centavos, true)
+	if lbl_stage != null:
+		var stg: StageDefinitionResource = ProgressionManager.get_current_stage()
+		lbl_stage.text = "Arc %d • Stage %d/300" % [stg.arc_index, stg.stage_number]
+	if lbl_customers != null:
+		var count: int = get_tree().get_nodes_in_group(&"customers").size()
+		lbl_customers.text = "%d / 8" % maxi(count, 4)
+
+
+func _on_wallet_changed(_new_bal: int, _delta: int, _reason: String) -> void:
+	_refresh_top_bar()

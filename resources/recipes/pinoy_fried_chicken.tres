@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"pinoy_fried_chicken"
+dish_name_fil = "Pritong Manok"
+dish_name_en = "Crispy Karinderya Fried Chicken"
+dish_category = &"ulam"
+regional_note = "Golden crispy garlic-calamansi fried chicken"
+selling_price_centavos = 7500
+servings_per_batch = 8
+target_temp_celsius = 180.0
+cook_duration_sec = 20.0
+unlock_stage = 5
+required_ingredients = {"chicken_cuts": 1.0, "cooking_oil_mantika": 0.35, "soy_sauce_toyo": 0.1}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 2.5, "instruction": "Hugasan at patuyuin ang manok."}, {"action": "MEASURE", "station": "CHOPPING_BOARD", "duration_sec": 2.5, "instruction": "Timplahan ng asin, paminta, at harina."}, {"action": "FRY", "station": "LPG_STOVE", "duration_sec": 13.0, "instruction": "Iprito sa mainit na mantika hanggang ginintuang malutong."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Patuluin ang mantika at ihilera sa tray."}])
+plated_model_path = "res://assets/food/kenney/turkey.glb"
+pot_or_tray_model_path = "res://assets/kitchen/kaykit/pan_A.gltf"
+icon_path = "res://assets/icons/food/turkey.png"

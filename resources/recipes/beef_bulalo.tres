@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"beef_bulalo"
+dish_name_fil = "Bulalo"
+dish_name_en = "Slow-Simmered Batangas Beef Shank Soup"
+dish_category = &"sabaw"
+regional_note = "Batangas & Tagaytay bone-marrow soup with corn and cabbage"
+selling_price_centavos = 12500
+servings_per_batch = 6
+target_temp_celsius = 94.0
+cook_duration_sec = 38.0
+unlock_stage = 18
+required_ingredients = {"beef_shank": 1.0, "corn_mais": 2.0, "cabbage_repolyo": 0.35, "onion_sibuyas": 0.25}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasan nang mabuti ang kenchi ng baka at mais."}, {"action": "BOIL", "station": "LPG_STOVE", "duration_sec": 24.0, "instruction": "Pakuluin sa malaking kaldero hanggang lumambot ang litid."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 8.0, "instruction": "Idagdag ang mais at repolyo, timplahan ng patis at paminta."}, {"action": "SERVE", "station": "PLATING_COUNTER", "duration_sec": 2.0, "instruction": "Ihain nang mainit na mainit ang sabaw."}])
+plated_model_path = "res://assets/food/quaternius_sushi/Food_Udon.gltf"
+pot_or_tray_model_path = "res://assets/kitchen/kaykit/pot_large.gltf"
+icon_path = "res://assets/icons/food/bowl-soup.png"

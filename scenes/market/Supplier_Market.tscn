@@ -1,0 +1,247 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/supplier_market_ui.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_header"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.247059, 0.121569, 0.054902, 0.96)
+border_width_bottom = 3
+border_color = Color(0.956863, 0.662745, 0.184314, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_tab_sel"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.956863, 0.662745, 0.184314, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Supplier_Market" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.11, 0.06, 0.03, 0.72)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 36
+theme_override_constants/margin_bottom = 28
+
+[node name="MainPanel" type="PanelContainer" parent="OuterMargin"]
+layout_mode = 2
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin/MainPanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderBar" type="PanelContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox/HeaderBar"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
+theme_override_font_sizes/font_size = 24
+text = "FILIPINO SUPPLIER MARKET"
+
+[node name="TabWetMarket" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(138, 46)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Wet Market"
+
+[node name="TabRiceGrocery" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 46)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Rice & Grocery"
+
+[node name="TabSupermarket" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(142, 46)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Supermarket"
+
+[node name="TabWholesale" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 46)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Wholesale"
+
+[node name="Spacer" type="Control" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarketCashLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.82, 0.36, 1)
+theme_override_font_sizes/font_size = 20
+text = "Cash: ₱2,500.00"
+
+[node name="BtnCloseMarket" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 46)
+layout_mode = 2
+text = "Close"
+
+[node name="SubBar" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="SupplierDescLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/SubBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+text = "Palengke (Wet Market) — Fresh meat, seafood, vegetables & eggs"
+
+[node name="MarketSearchInput" type="LineEdit" parent="OuterMargin/MainPanel/RootVBox/SubBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 42)
+layout_mode = 2
+placeholder_text = "Search ingredient (e.g. Liempo, Kamatis)..."
+
+[node name="ContentHBox" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="CatalogScroll" type="ScrollContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="CatalogGrid" type="GridContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CatalogScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="CartPanel" type="PanelContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CartVBox" type="VBoxContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CartTitle" type="Label" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 20
+text = "SHOPPING CART"
+
+[node name="CartScroll" type="ScrollContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CartItemsVBox" type="VBoxContainer" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox/CartScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="DeliveryOption" type="OptionButton" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+
+[node name="CartTotalLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "Order Total: ₱0.00"
+
+[node name="RemainingCashLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Remaining Cash: ₱2,500.00"
+
+[node name="BtnConfirmPurchase" type="Button" parent="OuterMargin/MainPanel/RootVBox/ContentHBox/CartPanel/CartVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+text = "Confirm Purchase"
+
+[node name="ReceiptOverlay" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -220.0
+offset_right = 260.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ReceiptVBox" type="VBoxContainer" parent="ReceiptOverlay"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ReceiptHeader" type="Label" parent="ReceiptOverlay/ReceiptVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.545098, 0.341176, 1)
+theme_override_font_sizes/font_size = 22
+text = "PURCHASE CONFIRMED!"
+horizontal_alignment = 1
+
+[node name="ReceiptBodyLabel" type="Label" parent="ReceiptOverlay/ReceiptVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 16
+text = "Receipt details..."
+autowrap_mode = 2
+
+[node name="BtnReceiptDone" type="Button" parent="ReceiptOverlay/ReceiptVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+text = "Done"

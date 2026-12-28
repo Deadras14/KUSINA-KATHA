@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmployeeProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/employee_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+employee_id = &"helper_grey"
+display_name = "Tito Ben (Dishwasher)"
+role = 3
+daily_salary_centavos = 44000
+speed_efficiency = 1.05
+character_model_path = "res://assets/characters/quaternius_chef/Rabbit_Grey_Chef.gltf"
+has_skeletal_rig = true
+default_idle_animation = &"Idle"

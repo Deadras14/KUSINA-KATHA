@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"potato_patatas"
+display_name_fil = "Patatas"
+display_name_en = "Potato"
+category = &"vegetable"
+unit_label = "kg"
+market_cost_centavos = 12000
+shelf_life_days = 10
+requires_washing = true
+requires_chopping = true
+raw_model_path = "res://assets/ingredients/kaykit/food_ingredient_potato.gltf"
+chopped_model_path = "res://assets/ingredients/kaykit/food_ingredient_potato_chopped.gltf"
+cooked_model_path = "res://assets/ingredients/kaykit/food_ingredient_potato_mashed.gltf"
+icon_path = "res://assets/icons/ingredients/radish.png"

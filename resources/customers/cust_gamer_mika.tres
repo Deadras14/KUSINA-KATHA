@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_gamer_mika"
+display_name = "Mika"
+demographic = 0
+character_model_path = "res://assets/characters/mint/anime-gamer-girl.glb"
+has_skeletal_rig = false
+base_patience_sec = 45.0
+preferred_recipe_ids = PackedStringArray("pancit_bihon", "lumpiang_shanghai", "palamig_sago")
+budget_min_centavos = 7000
+budget_max_centavos = 18000
+large_bill_probability = 0.25
+order_greetings_fil = PackedStringArray("Pancit bihon at lumpia po, salamat!")

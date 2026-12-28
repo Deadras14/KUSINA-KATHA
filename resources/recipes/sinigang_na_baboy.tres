@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"sinigang_na_baboy"
+dish_name_fil = "Sinigang na Baboy"
+dish_name_en = "Pork Tamarind Soup"
+dish_category = &"sabaw"
+regional_note = "Comforting sour tamarind broth with vegetables"
+selling_price_centavos = 8500
+servings_per_batch = 8
+target_temp_celsius = 96.0
+cook_duration_sec = 32.0
+unlock_stage = 2
+required_ingredients = {"pork_belly": 0.8, "tomato_kamatis": 0.3, "onion_sibuyas": 0.2, "radish_labanos": 0.3, "eggplant_talong": 0.25, "cabbage_repolyo": 0.25}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.5, "instruction": "Hugasan ang baboy, kamatis, labanos, talong, at gulay."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 4.5, "instruction": "Hiwain ang mga gulay para sa sinigang."}, {"action": "BOIL", "station": "LPG_STOVE", "duration_sec": 16.0, "instruction": "Pakuluin ang baboy kasama ang kamatis at sibuyas hanggang lumambot."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 6.0, "instruction": "Ilagay ang sampalok at mga gulay, haluin nang marahan."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Ihain nang mainit ang sabaw sa mangkok."}])
+plated_model_path = "res://assets/food/kenney/bowl-soup.glb"
+pot_or_tray_model_path = "res://assets/food/kenney/pot-stew.glb"
+icon_path = "res://assets/icons/food/bowl-soup.png"

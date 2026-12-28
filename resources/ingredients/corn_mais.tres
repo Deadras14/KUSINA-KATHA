@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"corn_mais"
+display_name_fil = "Mais"
+display_name_en = "Sweet Corn"
+category = &"vegetable"
+unit_label = "pc"
+market_cost_centavos = 3500
+shelf_life_days = 4
+requires_washing = true
+requires_chopping = true
+raw_model_path = "res://assets/ingredients/kenney/corn.glb"
+chopped_model_path = "res://assets/ingredients/kenney/corn.glb"
+cooked_model_path = "res://assets/ingredients/kenney/corn.glb"
+icon_path = "res://assets/icons/ingredients/corn.png"

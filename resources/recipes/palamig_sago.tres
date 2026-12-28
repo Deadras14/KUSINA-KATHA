@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"palamig_sago"
+dish_name_fil = "Palamig (Sago't Gulaman)"
+dish_name_en = "Iced Sweet Brown Sugar Drink"
+dish_category = &"palamig"
+regional_note = "Refreshing karinderya counter beverage"
+selling_price_centavos = 2500
+servings_per_batch = 12
+target_temp_celsius = 6.0
+cook_duration_sec = 8.0
+unlock_stage = 2
+required_ingredients = {"coconut_milk_gata": 0.2}
+preparation_steps = Array[Dictionary]([{"action": "MEASURE", "station": "PLATING_COUNTER", "duration_sec": 3.0, "instruction": "Lagyan ng yelo, sago, gulaman, at arnibal."}, {"action": "SERVE", "station": "PLATING_COUNTER", "duration_sec": 2.0, "instruction": "Ihain nang malamig sa baso."}])
+plated_model_path = "res://assets/food/kenney/soda-glass.glb"
+pot_or_tray_model_path = "res://assets/food/kenney/frappe.glb"
+icon_path = "res://assets/icons/food/soda-glass.png"

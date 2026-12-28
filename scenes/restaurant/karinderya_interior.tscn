@@ -1,0 +1,364 @@
+[gd_scene load_steps=38 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay/karinderya_camera_rig.gd" id="1_cam"]
+[ext_resource type="Script" path="res://scripts/characters/character_visual_rig.gd" id="2_rig"]
+[ext_resource type="Script" path="res://scripts/cooking/cooking_station_controller.gd" id="3_station"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_karinderya_floor_tiles.tres" id="4_floor"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_karinderya_wall_warm.tres" id="5_wall"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_narra_counter_wood.tres" id="6_wood"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_turo_turo_glass.tres" id="7_glass"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_stainless_tray.tres" id="8_steel"]
+[ext_resource type="Material" path="res://assets/materials/ambientcg/mat_tiles139.tres" id="9_backsplash"]
+[ext_resource type="Material" path="res://assets/materials/ambientcg/mat_wood049.tres" id="10_beam"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_capiz_lamp_glow.tres" id="11_lamp"]
+[ext_resource type="Material" path="res://assets/materials/ambientcg/mat_concrete047a.tres" id="12_concrete"]
+[ext_resource type="Material" path="res://assets/materials/ambientcg/mat_asphalt001.tres" id="13_asphalt"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/stove_multi_decorated.gltf" id="14_stove"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/extractorhood.gltf" id="15_hood"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/fridge_A_decorated.gltf" id="16_fridge"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/kitchencounter_sink_backsplash.gltf" id="17_sink"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/kitchencounter_straight_A_backsplash.gltf" id="18_kcounter"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/quaternius_sushi/Environment_ChukamanSteamer.gltf" id="19_steamer"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/pot_A_stew.gltf" id="20_pot_stew"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kenney/frying-pan.glb" id="21_pan"]
+[ext_resource type="PackedScene" path="res://assets/food/kaykit/food_stew.gltf" id="22_adobo"]
+[ext_resource type="PackedScene" path="res://assets/food/kenney/bowl-soup.glb" id="23_sinigang"]
+[ext_resource type="PackedScene" path="res://assets/food/kenney/turkey.glb" id="24_chicken"]
+[ext_resource type="PackedScene" path="res://assets/food/quaternius_sushi/Food_Gyoza.gltf" id="25_lumpia"]
+[ext_resource type="PackedScene" path="res://assets/food/kenney/egg-cooked.glb" id="26_torta"]
+[ext_resource type="PackedScene" path="res://assets/food/kenney/rice-ball.glb" id="27_rice"]
+[ext_resource type="PackedScene" path="res://assets/furniture/kaykit/table_round_A_decorated.gltf" id="28_table"]
+[ext_resource type="PackedScene" path="res://assets/furniture/kaykit/chair_A.gltf" id="29_chair"]
+[ext_resource type="PackedScene" path="res://assets/furniture/kaykit/chair_stool.gltf" id="30_stool"]
+[ext_resource type="PackedScene" path="res://assets/restaurant/quaternius_sushi/Decoration_Plant1.gltf" id="31_plant"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/ketchup.gltf" id="32_walllight"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/jar_A_medium.gltf" id="33_painting"]
+[ext_resource type="PackedScene" path="res://assets/kitchen/kaykit/papertowel.gltf" id="34_bell"]
+[ext_resource type="PackedScene" path="res://assets/restaurant/kaykit/menu.gltf" id="35_menu"]
+[ext_resource type="PackedScene" path="res://assets/restaurant/mint_props/anime-boy-figurine.glb" id="36_figurine"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_afternoon"]
+sky_top_color = Color(0.32, 0.58, 0.88, 1)
+sky_horizon_color = Color(0.98, 0.78, 0.56, 1)
+ground_bottom_color = Color(0.28, 0.22, 0.18, 1)
+ground_horizon_color = Color(0.88, 0.72, 0.54, 1)
+sun_angle_max = 28.0
+
+[sub_resource type="Sky" id="Sky_afternoon"]
+sky_material = SubResource("ProceduralSkyMaterial_afternoon")
+
+[sub_resource type="Environment" id="Environment_karinderya"]
+background_mode = 2
+sky = SubResource("Sky_afternoon")
+ambient_light_source = 3
+ambient_light_color = Color(1, 0.91, 0.78, 1)
+ambient_light_energy = 0.75
+tonemap_mode = 3
+tonemap_exposure = 1.05
+glow_enabled = true
+glow_intensity = 0.28
+glow_bloom = 0.12
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(11.0, 0.12, 9.0)
+
+[sub_resource type="BoxMesh" id="BoxMesh_backwall"]
+size = Vector3(11.0, 3.6, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sidewall"]
+size = Vector3(0.2, 3.6, 9.0)
+
+[sub_resource type="BoxMesh" id="BoxMesh_backsplash"]
+size = Vector3(6.0, 1.5, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_counter_base"]
+size = Vector3(3.8, 0.94, 0.92)
+
+[sub_resource type="BoxMesh" id="BoxMesh_counter_top"]
+size = Vector3(3.92, 0.07, 1.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_glass_front"]
+size = Vector3(2.25, 0.56, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_glass_top"]
+size = Vector3(2.25, 0.03, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_glass_side"]
+size = Vector3(0.03, 0.56, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tray"]
+size = Vector3(0.46, 0.08, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_beam"]
+size = Vector3(11.0, 0.18, 0.22)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_lamp"]
+top_radius = 0.10
+bottom_radius = 0.22
+height = 0.22
+
+[sub_resource type="BoxMesh" id="BoxMesh_sidewalk"]
+size = Vector3(14.0, 0.10, 4.0)
+
+[sub_resource type="BoxMesh" id="BoxMesh_road"]
+size = Vector3(18.0, 0.08, 5.0)
+
+[node name="KarinderyaInterior" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_karinderya")
+
+[node name="AfternoonSun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.766044, -0.454519, 0.454519, 0, 0.707107, 0.707107, -0.642788, -0.541675, 0.541675, 4.0, 6.0, 4.0)
+light_color = Color(1, 0.89, 0.72, 1)
+light_energy = 1.45
+shadow_enabled = true
+shadow_bias = 0.04
+
+[node name="CounterWarmLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 2.55, 0.3)
+light_color = Color(1, 0.86, 0.64, 1)
+light_energy = 1.65
+omni_range = 7.0
+
+[node name="KitchenWorkLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 2.7, -2.1)
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 1.35
+omni_range = 6.5
+
+[node name="KarinderyaCameraRig" type="Node3D" parent="."]
+script = ExtResource("1_cam")
+
+[node name="Camera3D" type="Camera3D" parent="KarinderyaCameraRig"]
+current = true
+fov = 46.0
+
+[node name="Architecture" type="Node3D" parent="."]
+
+[node name="FloorTiles" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.06, 0)
+mesh = SubResource("BoxMesh_floor")
+surface_material_override/0 = ExtResource("4_floor")
+
+[node name="BackWall" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, -3.9)
+mesh = SubResource("BoxMesh_backwall")
+surface_material_override/0 = ExtResource("5_wall")
+
+[node name="LeftWall" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4, 1.8, 0)
+mesh = SubResource("BoxMesh_sidewall")
+surface_material_override/0 = ExtResource("5_wall")
+
+[node name="RightWall" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 1.8, 0)
+mesh = SubResource("BoxMesh_sidewall")
+surface_material_override/0 = ExtResource("5_wall")
+
+[node name="KitchenBacksplash" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.45, -3.77)
+mesh = SubResource("BoxMesh_backsplash")
+surface_material_override/0 = ExtResource("9_backsplash")
+
+[node name="RoofBeam1" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.45, -1.4)
+mesh = SubResource("BoxMesh_beam")
+surface_material_override/0 = ExtResource("10_beam")
+
+[node name="RoofBeam2" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.45, 1.2)
+mesh = SubResource("BoxMesh_beam")
+surface_material_override/0 = ExtResource("10_beam")
+
+[node name="CapizLamp1" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 2.75, 0.25)
+mesh = SubResource("CylinderMesh_lamp")
+surface_material_override/0 = ExtResource("11_lamp")
+
+[node name="CapizLamp2" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 2.75, 0.25)
+mesh = SubResource("CylinderMesh_lamp")
+surface_material_override/0 = ExtResource("11_lamp")
+
+[node name="ExteriorSidewalk" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.10, 6.4)
+mesh = SubResource("BoxMesh_sidewalk")
+surface_material_override/0 = ExtResource("12_concrete")
+
+[node name="ExteriorRoad" type="MeshInstance3D" parent="Architecture"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14, 10.6)
+mesh = SubResource("BoxMesh_road")
+surface_material_override/0 = ExtResource("13_asphalt")
+
+[node name="TuroTuroServiceCounter" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, 0.25)
+script = ExtResource("3_station")
+station_id = &"bain_marie_counter"
+station_type = 5
+
+[node name="WoodenCounterBase" type="MeshInstance3D" parent="TuroTuroServiceCounter"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47, 0)
+mesh = SubResource("BoxMesh_counter_base")
+surface_material_override/0 = ExtResource("6_wood")
+
+[node name="WoodenCounterTop" type="MeshInstance3D" parent="TuroTuroServiceCounter"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.975, 0)
+mesh = SubResource("BoxMesh_counter_top")
+surface_material_override/0 = ExtResource("6_wood")
+
+[node name="GlassDisplayCabinet" type="Node3D" parent="TuroTuroServiceCounter"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.01, 0.08)
+
+[node name="GlassFront" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet"]
+transform = Transform3D(1, 0, 0, 0, 0.965926, -0.258819, 0, 0.258819, 0.965926, 0, 0.27, 0.29)
+mesh = SubResource("BoxMesh_glass_front")
+surface_material_override/0 = ExtResource("7_glass")
+
+[node name="GlassTop" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0)
+mesh = SubResource("BoxMesh_glass_top")
+surface_material_override/0 = ExtResource("7_glass")
+
+[node name="GlassLeft" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.12, 0.28, 0)
+mesh = SubResource("BoxMesh_glass_side")
+surface_material_override/0 = ExtResource("7_glass")
+
+[node name="GlassRight" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.12, 0.28, 0)
+mesh = SubResource("BoxMesh_glass_side")
+surface_material_override/0 = ExtResource("7_glass")
+
+[node name="FoodTrays" type="Node3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet"]
+
+[node name="TrayAdobo" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 0.04, 0)
+mesh = SubResource("BoxMesh_tray")
+surface_material_override/0 = ExtResource("8_steel")
+
+[node name="DishAdobo" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays/TrayAdobo" instance=ExtResource("22_adobo")]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 0.05, 0)
+
+[node name="TraySinigang" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26, 0.04, 0)
+mesh = SubResource("BoxMesh_tray")
+surface_material_override/0 = ExtResource("8_steel")
+
+[node name="DishSinigang" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays/TraySinigang" instance=ExtResource("23_sinigang")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0, 0.04, 0)
+
+[node name="TrayFriedChicken" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0.04, 0)
+mesh = SubResource("BoxMesh_tray")
+surface_material_override/0 = ExtResource("8_steel")
+
+[node name="DishChicken" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays/TrayFriedChicken" instance=ExtResource("24_chicken")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0, 0.05, 0)
+
+[node name="TrayLumpia" type="MeshInstance3D" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0.04, 0)
+mesh = SubResource("BoxMesh_tray")
+surface_material_override/0 = ExtResource("8_steel")
+
+[node name="DishLumpia" parent="TuroTuroServiceCounter/GlassDisplayCabinet/FoodTrays/TrayLumpia" instance=ExtResource("25_lumpia")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.05, 0)
+
+[node name="ServiceBell" parent="TuroTuroServiceCounter" instance=ExtResource("34_bell")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 1.38, 1.01, 0.22)
+
+[node name="CounterMenu" parent="TuroTuroServiceCounter" instance=ExtResource("35_menu")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0.95, 1.01, 0.22)
+
+[node name="CounterPlateTorta" parent="TuroTuroServiceCounter" instance=ExtResource("26_torta")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0.72, 1.01, -0.18)
+
+[node name="CounterRice" parent="TuroTuroServiceCounter" instance=ExtResource("27_rice")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 1.05, 1.01, -0.22)
+
+[node name="CounterMascotFigurine" parent="TuroTuroServiceCounter" instance=ExtResource("36_figurine")]
+transform = Transform3D(0.24, 0, 0, 0, 0.24, 0, 0, 0, 0.24, 1.62, 1.24, -0.18)
+
+[node name="KitchenZone" type="Node3D" parent="."]
+
+[node name="StoveStation" type="Node3D" parent="KitchenZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0, -2.9)
+script = ExtResource("3_station")
+station_id = &"lpg_stove_main"
+station_type = 2
+
+[node name="StoveModel" parent="KitchenZone/StoveStation" instance=ExtResource("14_stove")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0, 0, 0)
+
+[node name="ExtractorHood" parent="KitchenZone/StoveStation" instance=ExtResource("15_hood")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0, 1.95, -0.15)
+
+[node name="PotStew" parent="KitchenZone/StoveStation" instance=ExtResource("20_pot_stew")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -0.35, 0.98, 0)
+
+[node name="FryingPan" parent="KitchenZone/StoveStation" instance=ExtResource("21_pan")]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0.38, 0.98, 0.05)
+
+[node name="SinkCounter" parent="KitchenZone" instance=ExtResource("17_sink")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 0.35, 0, -2.9)
+
+[node name="PrepCounter" parent="KitchenZone" instance=ExtResource("18_kcounter")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, -3.45, 0, -2.9)
+
+[node name="RiceSteamer" parent="KitchenZone" instance=ExtResource("19_steamer")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -3.45, 0.96, -2.85)
+
+[node name="KarinderyaFridge" parent="KitchenZone" instance=ExtResource("16_fridge")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 2.25, 0, -2.95)
+
+[node name="DiningArea" type="Node3D" parent="."]
+
+[node name="Table1" parent="DiningArea" instance=ExtResource("28_table")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 2.85, 0, 1.35)
+
+[node name="Chair1A" parent="DiningArea" instance=ExtResource("29_chair")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 2.85, 0, 0.45)
+
+[node name="Chair1B" parent="DiningArea" instance=ExtResource("29_chair")]
+transform = Transform3D(-0.9, 0, 0, 0, 0.9, 0, 0, 0, -0.9, 2.85, 0, 2.25)
+
+[node name="CounterStool1" parent="DiningArea" instance=ExtResource("30_stool")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -1.25, 0, 1.25)
+
+[node name="CounterStool2" parent="DiningArea" instance=ExtResource("30_stool")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -0.25, 0, 1.25)
+
+[node name="Decorations" type="Node3D" parent="."]
+
+[node name="PlantLeft" parent="Decorations" instance=ExtResource("31_plant")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -4.5, 0, 0.3)
+
+[node name="PlantRight" parent="Decorations" instance=ExtResource("31_plant")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 4.4, 0, -2.9)
+
+[node name="WallPainting" parent="Decorations" instance=ExtResource("33_painting")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -2.85, 0.96, -2.75)
+
+[node name="WallLight1" parent="Decorations" instance=ExtResource("32_walllight")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 1.15, 1.01, 0.22)
+
+[node name="WallLight2" parent="Decorations" instance=ExtResource("33_painting")]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, -3.2, 0.96, -2.75)
+
+[node name="Characters" type="Node3D" parent="."]
+
+[node name="CashierKatha" type="Node3D" parent="Characters"]
+transform = Transform3D(0.92, 0, 0, 0, 0.92, 0, 0, 0, 0.92, 0.72, 0, -0.62)
+script = ExtResource("2_rig")
+model_path = "res://assets/characters/mint/anime-girl-in-casual-clothes.glb"
+
+[node name="CustomerAmina" type="Node3D" parent="Characters"]
+transform = Transform3D(-0.78, 0, 0.25, 0, 0.82, 0, -0.25, 0, -0.78, 1.65, 0, 1.75)
+script = ExtResource("2_rig")
+model_path = "res://assets/characters/mint/anime-girl-in-hijab.glb"
+
+[node name="AssistantCookPanda" type="Node3D" parent="Characters"]
+transform = Transform3D(0.42, 0, 0, 0, 0.42, 0, 0, 0, 0.42, -2.55, 0, -1.65)
+script = ExtResource("2_rig")
+model_path = "res://assets/characters/quaternius_normal/Panda.gltf"
+initial_animation = &"Idle"

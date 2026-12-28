@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"carrot_karot"
+display_name_fil = "Karot"
+display_name_en = "Carrot"
+category = &"vegetable"
+unit_label = "kg"
+market_cost_centavos = 11000
+shelf_life_days = 7
+requires_washing = true
+requires_chopping = true
+raw_model_path = "res://assets/ingredients/kenney/carrot.glb"
+chopped_model_path = "res://assets/ingredients/kaykit/food_ingredient_carrot_chopped.gltf"
+cooked_model_path = "res://assets/ingredients/kaykit/food_ingredient_carrot_pieces.gltf"
+icon_path = "res://assets/icons/ingredients/carrot.png"

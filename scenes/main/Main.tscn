@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/restaurant/Karinderya_Main.tscn" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/ui/Restaurant_HUD.tscn" id="2_hud"]
+[ext_resource type="PackedScene" path="res://scenes/market/Supplier_Market.tscn" id="3_market"]
+[ext_resource type="PackedScene" path="res://scenes/ui/Inventory_UI.tscn" id="4_inv"]
+
+[node name="Main" type="Node"]
+
+[node name="Karinderya_Main" parent="." instance=ExtResource("1_world")]
+
+[node name="HUDLayer" type="CanvasLayer" parent="."]
+
+[node name="Restaurant_HUD" parent="HUDLayer" instance=ExtResource("2_hud")]
+
+[node name="Supplier_Market" parent="HUDLayer" instance=ExtResource("3_market")]
+visible = false
+
+[node name="Inventory_UI" parent="HUDLayer" instance=ExtResource("4_inv")]
+visible = false

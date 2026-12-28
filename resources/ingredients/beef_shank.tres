@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"beef_shank"
+display_name_fil = "Baka (Kenchi)"
+display_name_en = "Beef Shank"
+category = &"meat"
+unit_label = "kg"
+market_cost_centavos = 46000
+shelf_life_days = 3
+requires_washing = true
+requires_chopping = true
+raw_model_path = "res://assets/ingredients/kaykit/food_ingredient_steak.gltf"
+chopped_model_path = "res://assets/ingredients/kaykit/food_ingredient_steak_pieces.gltf"
+cooked_model_path = "res://assets/food/quaternius_food/Steak.fbx"
+icon_path = "res://assets/icons/ingredients/meat-ribs.png"

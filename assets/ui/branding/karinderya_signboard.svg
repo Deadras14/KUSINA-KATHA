@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256">
+  <defs>
+    <linearGradient id="woodbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B2B10"/>
+      <stop offset="100%" stop-color="#431808"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="1004" height="236" rx="26" fill="url(#woodbg)" stroke="#F4B23E" stroke-width="12"/>
+  <rect x="28" y="28" width="968" height="200" rx="16" fill="none" stroke="#FFE3A8" stroke-width="3" stroke-dasharray="14 8"/>
+  <text x="512" y="128" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="84" fill="#FFF8EB" letter-spacing="6">KUSINA KATHA</text>
+  <text x="512" y="186" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="34" fill="#F7BF4F" letter-spacing="10">BUHAY KARINDERYA • LUTONG BAHAY</text>
+</svg>

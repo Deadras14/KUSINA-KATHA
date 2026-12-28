@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmployeeProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/employee_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+employee_id = &"cashier_ate_maya"
+display_name = "Ate Maya (Kahera)"
+role = 1
+daily_salary_centavos = 52000
+speed_efficiency = 1.1
+character_model_path = "res://assets/characters/mint/anime-girl-in-casual-clothes.glb"
+has_skeletal_rig = false
+default_idle_animation = &"Idle"

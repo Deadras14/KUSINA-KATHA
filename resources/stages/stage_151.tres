@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinitionResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/stage_definition_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+stage_number = 151
+arc_index = 2
+stage_title = "Bagong Kabanata — Pangarap na Kainan"
+objective_summary = "Buksan ang mas malaking kainan sa pagsisimula ng Arc 2."
+required_orders = 22
+target_earnings_centavos = 300000
+star_2_earnings_centavos = 365000
+star_3_earnings_centavos = 440000
+min_avg_food_quality = 0.75
+min_customer_satisfaction = 0.78
+completion_reward_centavos = 130000
+featured_recipe_ids = PackedStringArray("beef_bulalo", "bicol_express", "sizzling_sisig")
+unlock_recipe_ids = PackedStringArray()
+unlock_upgrade_ids = PackedStringArray()

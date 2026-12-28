@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_suki_rabbit_green"
+display_name = "Tito Ramon (Animated Regular)"
+demographic = 4
+character_model_path = "res://assets/characters/quaternius_normal/Rabbit_Green.gltf"
+has_skeletal_rig = true
+base_patience_sec = 54.0
+preferred_recipe_ids = PackedStringArray("sinigang_na_baboy", "tortang_talong")
+budget_min_centavos = 8000
+budget_max_centavos = 20000
+large_bill_probability = 0.3
+order_greetings_fil = PackedStringArray("Mainit na sinigang po!")

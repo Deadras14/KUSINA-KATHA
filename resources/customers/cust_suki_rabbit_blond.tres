@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_suki_rabbit_blond"
+display_name = "Junjun (Animated Kid)"
+demographic = 5
+character_model_path = "res://assets/characters/quaternius_normal/Rabbit_Blond.gltf"
+has_skeletal_rig = true
+base_patience_sec = 42.0
+preferred_recipe_ids = PackedStringArray("pinoy_fried_chicken", "lumpiang_shanghai", "palamig_sago")
+budget_min_centavos = 6000
+budget_max_centavos = 14000
+large_bill_probability = 0.15
+order_greetings_fil = PackedStringArray("Pritong manok at palamig po!")

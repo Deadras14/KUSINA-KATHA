@@ -1,0 +1,1442 @@
+{
+  "kaykit__bowl": {
+    "asset_id": "kaykit__bowl",
+    "name": "bowl",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/bowl.gltf",
+    "icon_path": "res://assets/icons/kitchen/bowl.png",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__bowl_dirty": {
+    "asset_id": "kaykit__bowl_dirty",
+    "name": "bowl_dirty",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/bowl_dirty.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__bowl_small": {
+    "asset_id": "kaykit__bowl_small",
+    "name": "bowl_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/bowl_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__crate": {
+    "asset_id": "kaykit__crate",
+    "name": "crate",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/crate.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__crate_lid": {
+    "asset_id": "kaykit__crate_lid",
+    "name": "crate_lid",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/crate_lid.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__cuttingboard": {
+    "asset_id": "kaykit__cuttingboard",
+    "name": "cuttingboard",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/cuttingboard.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__dishrack": {
+    "asset_id": "kaykit__dishrack",
+    "name": "dishrack",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/dishrack.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__dishrack_plates": {
+    "asset_id": "kaykit__dishrack_plates",
+    "name": "dishrack_plates",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/dishrack_plates.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__extractorhood": {
+    "asset_id": "kaykit__extractorhood",
+    "name": "extractorhood",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/extractorhood.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__fridge_A": {
+    "asset_id": "kaykit__fridge_A",
+    "name": "fridge_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/fridge_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__fridge_A_decorated": {
+    "asset_id": "kaykit__fridge_A_decorated",
+    "name": "fridge_A_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/fridge_A_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__fridge_B": {
+    "asset_id": "kaykit__fridge_B",
+    "name": "fridge_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/fridge_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_A_large": {
+    "asset_id": "kaykit__jar_A_large",
+    "name": "jar_A_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_A_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_A_medium": {
+    "asset_id": "kaykit__jar_A_medium",
+    "name": "jar_A_medium",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_A_medium.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_A_small": {
+    "asset_id": "kaykit__jar_A_small",
+    "name": "jar_A_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_A_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_B_large": {
+    "asset_id": "kaykit__jar_B_large",
+    "name": "jar_B_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_B_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_B_medium": {
+    "asset_id": "kaykit__jar_B_medium",
+    "name": "jar_B_medium",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_B_medium.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_B_small": {
+    "asset_id": "kaykit__jar_B_small",
+    "name": "jar_B_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_B_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_C_large": {
+    "asset_id": "kaykit__jar_C_large",
+    "name": "jar_C_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_C_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_C_medium": {
+    "asset_id": "kaykit__jar_C_medium",
+    "name": "jar_C_medium",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_C_medium.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_C_small": {
+    "asset_id": "kaykit__jar_C_small",
+    "name": "jar_C_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_C_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_D_large": {
+    "asset_id": "kaykit__jar_D_large",
+    "name": "jar_D_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_D_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_D_medium": {
+    "asset_id": "kaykit__jar_D_medium",
+    "name": "jar_D_medium",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_D_medium.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__jar_D_small": {
+    "asset_id": "kaykit__jar_D_small",
+    "name": "jar_D_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/jar_D_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__ketchup": {
+    "asset_id": "kaykit__ketchup",
+    "name": "ketchup",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/ketchup.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencabinet": {
+    "asset_id": "kaykit__kitchencabinet",
+    "name": "kitchencabinet",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencabinet.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencabinet_corner": {
+    "asset_id": "kaykit__kitchencabinet_corner",
+    "name": "kitchencabinet_corner",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencabinet_corner.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencabinet_corner_half": {
+    "asset_id": "kaykit__kitchencabinet_corner_half",
+    "name": "kitchencabinet_corner_half",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencabinet_corner_half.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencabinet_half": {
+    "asset_id": "kaykit__kitchencabinet_half",
+    "name": "kitchencabinet_half",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencabinet_half.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_innercorner": {
+    "asset_id": "kaykit__kitchencounter_innercorner",
+    "name": "kitchencounter_innercorner",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_innercorner.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_innercorner_backsplash": {
+    "asset_id": "kaykit__kitchencounter_innercorner_backsplash",
+    "name": "kitchencounter_innercorner_backsplash",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_innercorner_backsplash.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_outercorner": {
+    "asset_id": "kaykit__kitchencounter_outercorner",
+    "name": "kitchencounter_outercorner",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_outercorner.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_outercorner_backsplash": {
+    "asset_id": "kaykit__kitchencounter_outercorner_backsplash",
+    "name": "kitchencounter_outercorner_backsplash",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_outercorner_backsplash.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_sink": {
+    "asset_id": "kaykit__kitchencounter_sink",
+    "name": "kitchencounter_sink",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_sink.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_sink_backsplash": {
+    "asset_id": "kaykit__kitchencounter_sink_backsplash",
+    "name": "kitchencounter_sink_backsplash",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_sink_backsplash.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_A": {
+    "asset_id": "kaykit__kitchencounter_straight_A",
+    "name": "kitchencounter_straight_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_A_backsplash": {
+    "asset_id": "kaykit__kitchencounter_straight_A_backsplash",
+    "name": "kitchencounter_straight_A_backsplash",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_A_backsplash.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_A_decorated": {
+    "asset_id": "kaykit__kitchencounter_straight_A_decorated",
+    "name": "kitchencounter_straight_A_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_A_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_B": {
+    "asset_id": "kaykit__kitchencounter_straight_B",
+    "name": "kitchencounter_straight_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_B_backsplash": {
+    "asset_id": "kaykit__kitchencounter_straight_B_backsplash",
+    "name": "kitchencounter_straight_B_backsplash",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_B_backsplash.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchencounter_straight_decorated": {
+    "asset_id": "kaykit__kitchencounter_straight_decorated",
+    "name": "kitchencounter_straight_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchencounter_straight_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_A": {
+    "asset_id": "kaykit__kitchentable_A",
+    "name": "kitchentable_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_A_large": {
+    "asset_id": "kaykit__kitchentable_A_large",
+    "name": "kitchentable_A_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_A_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_A_large_decorated": {
+    "asset_id": "kaykit__kitchentable_A_large_decorated",
+    "name": "kitchentable_A_large_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_A_large_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_B": {
+    "asset_id": "kaykit__kitchentable_B",
+    "name": "kitchentable_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_B_large": {
+    "asset_id": "kaykit__kitchentable_B_large",
+    "name": "kitchentable_B_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_B_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_sink": {
+    "asset_id": "kaykit__kitchentable_sink",
+    "name": "kitchentable_sink",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_sink.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_sink_large": {
+    "asset_id": "kaykit__kitchentable_sink_large",
+    "name": "kitchentable_sink_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_sink_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__kitchentable_sink_large_decorated": {
+    "asset_id": "kaykit__kitchentable_sink_large_decorated",
+    "name": "kitchentable_sink_large_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/kitchentable_sink_large_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__knife": {
+    "asset_id": "kaykit__knife",
+    "name": "knife",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/knife.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__lid_A": {
+    "asset_id": "kaykit__lid_A",
+    "name": "lid_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/lid_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__lid_B": {
+    "asset_id": "kaykit__lid_B",
+    "name": "lid_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/lid_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__lid_large": {
+    "asset_id": "kaykit__lid_large",
+    "name": "lid_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/lid_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__mustard": {
+    "asset_id": "kaykit__mustard",
+    "name": "mustard",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/mustard.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__oven": {
+    "asset_id": "kaykit__oven",
+    "name": "oven",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/oven.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pan_006": {
+    "asset_id": "kaykit__pan_006",
+    "name": "pan_006",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pan_006.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pan_A": {
+    "asset_id": "kaykit__pan_A",
+    "name": "pan_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pan_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pan_B": {
+    "asset_id": "kaykit__pan_B",
+    "name": "pan_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pan_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__papertowel": {
+    "asset_id": "kaykit__papertowel",
+    "name": "papertowel",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/papertowel.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__plate": {
+    "asset_id": "kaykit__plate",
+    "name": "plate",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/plate.gltf",
+    "icon_path": "res://assets/icons/kitchen/plate.png",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__plate_dirty": {
+    "asset_id": "kaykit__plate_dirty",
+    "name": "plate_dirty",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/plate_dirty.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__plate_small": {
+    "asset_id": "kaykit__plate_small",
+    "name": "plate_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/plate_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pot_A": {
+    "asset_id": "kaykit__pot_A",
+    "name": "pot_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pot_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pot_A_stew": {
+    "asset_id": "kaykit__pot_A_stew",
+    "name": "pot_A_stew",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pot_A_stew.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pot_B": {
+    "asset_id": "kaykit__pot_B",
+    "name": "pot_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pot_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pot_B_stew": {
+    "asset_id": "kaykit__pot_B_stew",
+    "name": "pot_B_stew",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pot_B_stew.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__pot_large": {
+    "asset_id": "kaykit__pot_large",
+    "name": "pot_large",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/pot_large.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__shelf_papertowel": {
+    "asset_id": "kaykit__shelf_papertowel",
+    "name": "shelf_papertowel",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/shelf_papertowel.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__shelf_papertowel_decorated": {
+    "asset_id": "kaykit__shelf_papertowel_decorated",
+    "name": "shelf_papertowel_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/shelf_papertowel_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stove_multi": {
+    "asset_id": "kaykit__stove_multi",
+    "name": "stove_multi",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/stove_multi.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stove_multi_countertop": {
+    "asset_id": "kaykit__stove_multi_countertop",
+    "name": "stove_multi_countertop",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/stove_multi_countertop.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stove_multi_decorated": {
+    "asset_id": "kaykit__stove_multi_decorated",
+    "name": "stove_multi_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/stove_multi_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stove_single": {
+    "asset_id": "kaykit__stove_single",
+    "name": "stove_single",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/stove_single.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stove_single_countertop": {
+    "asset_id": "kaykit__stove_single_countertop",
+    "name": "stove_single_countertop",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/stove_single_countertop.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__towelrail": {
+    "asset_id": "kaykit__towelrail",
+    "name": "towelrail",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kaykit/towelrail.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "quaternius_sushi__Environment_Bottle": {
+    "asset_id": "quaternius_sushi__Environment_Bottle",
+    "name": "Environment_Bottle",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Bottle.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Bottles": {
+    "asset_id": "quaternius_sushi__Environment_Bottles",
+    "name": "Environment_Bottles",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Bottles.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Bowl": {
+    "asset_id": "quaternius_sushi__Environment_Bowl",
+    "name": "Environment_Bowl",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Bowl.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Cabinet_Corner": {
+    "asset_id": "quaternius_sushi__Environment_Cabinet_Corner",
+    "name": "Environment_Cabinet_Corner",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Cabinet_Corner.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Cabinet_Doors": {
+    "asset_id": "quaternius_sushi__Environment_Cabinet_Doors",
+    "name": "Environment_Cabinet_Doors",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Cabinet_Doors.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Cabinet_Shelves": {
+    "asset_id": "quaternius_sushi__Environment_Cabinet_Shelves",
+    "name": "Environment_Cabinet_Shelves",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Cabinet_Shelves.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Cabinet_Shelves_2": {
+    "asset_id": "quaternius_sushi__Environment_Cabinet_Shelves_2",
+    "name": "Environment_Cabinet_Shelves_2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Cabinet_Shelves_2.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_ChukamanSteamer": {
+    "asset_id": "quaternius_sushi__Environment_ChukamanSteamer",
+    "name": "Environment_ChukamanSteamer",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_ChukamanSteamer.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Counter_Sink": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Sink",
+    "name": "Environment_Counter_Sink",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Counter_Sink.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_CuttingTable": {
+    "asset_id": "quaternius_sushi__Environment_CuttingTable",
+    "name": "Environment_CuttingTable",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_CuttingTable.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Fridge": {
+    "asset_id": "quaternius_sushi__Environment_Fridge",
+    "name": "Environment_Fridge",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Fridge.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_KitchenKnives": {
+    "asset_id": "quaternius_sushi__Environment_KitchenKnives",
+    "name": "Environment_KitchenKnives",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_KitchenKnives.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Oven": {
+    "asset_id": "quaternius_sushi__Environment_Oven",
+    "name": "Environment_Oven",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Oven.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Pan": {
+    "asset_id": "quaternius_sushi__Environment_Pan",
+    "name": "Environment_Pan",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Pan.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Plate": {
+    "asset_id": "quaternius_sushi__Environment_Plate",
+    "name": "Environment_Plate",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Plate.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Pot_1_Empty": {
+    "asset_id": "quaternius_sushi__Environment_Pot_1_Empty",
+    "name": "Environment_Pot_1_Empty",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Pot_1_Empty.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Pot_1_Filled": {
+    "asset_id": "quaternius_sushi__Environment_Pot_1_Filled",
+    "name": "Environment_Pot_1_Filled",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Pot_1_Filled.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Pot_2_Empty": {
+    "asset_id": "quaternius_sushi__Environment_Pot_2_Empty",
+    "name": "Environment_Pot_2_Empty",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Pot_2_Empty.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_Pot_2_Filled": {
+    "asset_id": "quaternius_sushi__Environment_Pot_2_Filled",
+    "name": "Environment_Pot_2_Filled",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_Pot_2_Filled.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Environment_WoodenBoard": {
+    "asset_id": "quaternius_sushi__Environment_WoodenBoard",
+    "name": "Environment_WoodenBoard",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_sushi/Environment_WoodenBoard.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_food__Bottle1": {
+    "asset_id": "quaternius_food__Bottle1",
+    "name": "Bottle1",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Bottle1.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Bottle2": {
+    "asset_id": "quaternius_food__Bottle2",
+    "name": "Bottle2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Bottle2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Chopsticks": {
+    "asset_id": "quaternius_food__Chopsticks",
+    "name": "Chopsticks",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Chopsticks.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__CookingPot": {
+    "asset_id": "quaternius_food__CookingPot",
+    "name": "CookingPot",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/CookingPot.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__CookingPot2": {
+    "asset_id": "quaternius_food__CookingPot2",
+    "name": "CookingPot2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/CookingPot2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Fork": {
+    "asset_id": "quaternius_food__Fork",
+    "name": "Fork",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Fork.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__FryingPan": {
+    "asset_id": "quaternius_food__FryingPan",
+    "name": "FryingPan",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/FryingPan.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Jar_Large": {
+    "asset_id": "quaternius_food__Jar_Large",
+    "name": "Jar_Large",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Jar_Large.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Knife": {
+    "asset_id": "quaternius_food__Knife",
+    "name": "Knife",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Knife.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Plate": {
+    "asset_id": "quaternius_food__Plate",
+    "name": "Plate",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Plate.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Plate2": {
+    "asset_id": "quaternius_food__Plate2",
+    "name": "Plate2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Plate2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Plate_Square": {
+    "asset_id": "quaternius_food__Plate_Square",
+    "name": "Plate_Square",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Plate_Square.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Spoon": {
+    "asset_id": "quaternius_food__Spoon",
+    "name": "Spoon",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/quaternius_food/Spoon.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "kenney__bowl": {
+    "asset_id": "kenney__bowl",
+    "name": "bowl",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/bowl.glb",
+    "icon_path": "res://assets/icons/kitchen/bowl.png",
+    "format": "GLB"
+  },
+  "kenney__cake-slicer": {
+    "asset_id": "kenney__cake-slicer",
+    "name": "cake-slicer",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cake-slicer.glb",
+    "icon_path": "res://assets/icons/kitchen/cake-slicer.png",
+    "format": "GLB"
+  },
+  "kenney__can-open": {
+    "asset_id": "kenney__can-open",
+    "name": "can-open",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/can-open.glb",
+    "icon_path": "res://assets/icons/kitchen/can-open.png",
+    "format": "GLB"
+  },
+  "kenney__can-small": {
+    "asset_id": "kenney__can-small",
+    "name": "can-small",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/can-small.glb",
+    "icon_path": "res://assets/icons/kitchen/can-small.png",
+    "format": "GLB"
+  },
+  "kenney__can": {
+    "asset_id": "kenney__can",
+    "name": "can",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/can.glb",
+    "icon_path": "res://assets/icons/kitchen/can.png",
+    "format": "GLB"
+  },
+  "kenney__cheese-slicer": {
+    "asset_id": "kenney__cheese-slicer",
+    "name": "cheese-slicer",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cheese-slicer.glb",
+    "icon_path": "res://assets/icons/kitchen/cheese-slicer.png",
+    "format": "GLB"
+  },
+  "kenney__chopstic-decorative": {
+    "asset_id": "kenney__chopstic-decorative",
+    "name": "chopstic-decorative",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/chopstic-decorative.glb",
+    "icon_path": "res://assets/icons/kitchen/chopstic-decorative.png",
+    "format": "GLB"
+  },
+  "kenney__chopstick": {
+    "asset_id": "kenney__chopstick",
+    "name": "chopstick",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/chopstick.glb",
+    "icon_path": "res://assets/icons/kitchen/chopstick.png",
+    "format": "GLB"
+  },
+  "kenney__cooking-fork": {
+    "asset_id": "kenney__cooking-fork",
+    "name": "cooking-fork",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cooking-fork.glb",
+    "icon_path": "res://assets/icons/kitchen/cooking-fork.png",
+    "format": "GLB"
+  },
+  "kenney__cooking-knife-chopping": {
+    "asset_id": "kenney__cooking-knife-chopping",
+    "name": "cooking-knife-chopping",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cooking-knife-chopping.glb",
+    "icon_path": "res://assets/icons/kitchen/cooking-knife-chopping.png",
+    "format": "GLB"
+  },
+  "kenney__cooking-knife": {
+    "asset_id": "kenney__cooking-knife",
+    "name": "cooking-knife",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cooking-knife.glb",
+    "icon_path": "res://assets/icons/kitchen/cooking-knife.png",
+    "format": "GLB"
+  },
+  "kenney__cooking-spatula": {
+    "asset_id": "kenney__cooking-spatula",
+    "name": "cooking-spatula",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cooking-spatula.glb",
+    "icon_path": "res://assets/icons/kitchen/cooking-spatula.png",
+    "format": "GLB"
+  },
+  "kenney__cooking-spoon": {
+    "asset_id": "kenney__cooking-spoon",
+    "name": "cooking-spoon",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cooking-spoon.glb",
+    "icon_path": "res://assets/icons/kitchen/cooking-spoon.png",
+    "format": "GLB"
+  },
+  "kenney__cup-saucer": {
+    "asset_id": "kenney__cup-saucer",
+    "name": "cup-saucer",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cup-saucer.glb",
+    "icon_path": "res://assets/icons/kitchen/cup-saucer.png",
+    "format": "GLB"
+  },
+  "kenney__cup": {
+    "asset_id": "kenney__cup",
+    "name": "cup",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cup.glb",
+    "icon_path": "res://assets/icons/kitchen/cup.png",
+    "format": "GLB"
+  },
+  "kenney__cutting-board-japanese": {
+    "asset_id": "kenney__cutting-board-japanese",
+    "name": "cutting-board-japanese",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cutting-board-japanese.glb",
+    "icon_path": "res://assets/icons/kitchen/cutting-board-japanese.png",
+    "format": "GLB"
+  },
+  "kenney__cutting-board-round": {
+    "asset_id": "kenney__cutting-board-round",
+    "name": "cutting-board-round",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cutting-board-round.glb",
+    "icon_path": "res://assets/icons/kitchen/cutting-board-round.png",
+    "format": "GLB"
+  },
+  "kenney__cutting-board": {
+    "asset_id": "kenney__cutting-board",
+    "name": "cutting-board",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/cutting-board.glb",
+    "icon_path": "res://assets/icons/kitchen/cutting-board.png",
+    "format": "GLB"
+  },
+  "kenney__egg-cup": {
+    "asset_id": "kenney__egg-cup",
+    "name": "egg-cup",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/egg-cup.glb",
+    "icon_path": "res://assets/icons/kitchen/egg-cup.png",
+    "format": "GLB"
+  },
+  "kenney__fries-empty": {
+    "asset_id": "kenney__fries-empty",
+    "name": "fries-empty",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/fries-empty.glb",
+    "icon_path": "res://assets/icons/kitchen/fries-empty.png",
+    "format": "GLB"
+  },
+  "kenney__frying-pan-lid": {
+    "asset_id": "kenney__frying-pan-lid",
+    "name": "frying-pan-lid",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/frying-pan-lid.glb",
+    "icon_path": "res://assets/icons/kitchen/frying-pan-lid.png",
+    "format": "GLB"
+  },
+  "kenney__frying-pan": {
+    "asset_id": "kenney__frying-pan",
+    "name": "frying-pan",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/frying-pan.glb",
+    "icon_path": "res://assets/icons/kitchen/frying-pan.png",
+    "format": "GLB"
+  },
+  "kenney__ginger-bread-cutter": {
+    "asset_id": "kenney__ginger-bread-cutter",
+    "name": "ginger-bread-cutter",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/ginger-bread-cutter.glb",
+    "icon_path": "res://assets/icons/kitchen/ginger-bread-cutter.png",
+    "format": "GLB"
+  },
+  "kenney__glass-wine": {
+    "asset_id": "kenney__glass-wine",
+    "name": "glass-wine",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/glass-wine.glb",
+    "icon_path": "res://assets/icons/kitchen/glass-wine.png",
+    "format": "GLB"
+  },
+  "kenney__glass": {
+    "asset_id": "kenney__glass",
+    "name": "glass",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/glass.glb",
+    "icon_path": "res://assets/icons/kitchen/glass.png",
+    "format": "GLB"
+  },
+  "kenney__knife-block": {
+    "asset_id": "kenney__knife-block",
+    "name": "knife-block",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/knife-block.glb",
+    "icon_path": "res://assets/icons/kitchen/knife-block.png",
+    "format": "GLB"
+  },
+  "kenney__meat-tenderizer": {
+    "asset_id": "kenney__meat-tenderizer",
+    "name": "meat-tenderizer",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/meat-tenderizer.glb",
+    "icon_path": "res://assets/icons/kitchen/meat-tenderizer.png",
+    "format": "GLB"
+  },
+  "kenney__mortar-pestle": {
+    "asset_id": "kenney__mortar-pestle",
+    "name": "mortar-pestle",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/mortar-pestle.glb",
+    "icon_path": "res://assets/icons/kitchen/mortar-pestle.png",
+    "format": "GLB"
+  },
+  "kenney__mortar": {
+    "asset_id": "kenney__mortar",
+    "name": "mortar",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/mortar.glb",
+    "icon_path": "res://assets/icons/kitchen/mortar.png",
+    "format": "GLB"
+  },
+  "kenney__mug": {
+    "asset_id": "kenney__mug",
+    "name": "mug",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/mug.glb",
+    "icon_path": "res://assets/icons/kitchen/mug.png",
+    "format": "GLB"
+  },
+  "kenney__pan": {
+    "asset_id": "kenney__pan",
+    "name": "pan",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pan.glb",
+    "icon_path": "res://assets/icons/kitchen/pan.png",
+    "format": "GLB"
+  },
+  "kenney__pepper-mill": {
+    "asset_id": "kenney__pepper-mill",
+    "name": "pepper-mill",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pepper-mill.glb",
+    "icon_path": "res://assets/icons/kitchen/pepper-mill.png",
+    "format": "GLB"
+  },
+  "kenney__pizza-cutter": {
+    "asset_id": "kenney__pizza-cutter",
+    "name": "pizza-cutter",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pizza-cutter.glb",
+    "icon_path": "res://assets/icons/kitchen/pizza-cutter.png",
+    "format": "GLB"
+  },
+  "kenney__plate-broken": {
+    "asset_id": "kenney__plate-broken",
+    "name": "plate-broken",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/plate-broken.glb",
+    "icon_path": "res://assets/icons/kitchen/plate-broken.png",
+    "format": "GLB"
+  },
+  "kenney__plate-deep": {
+    "asset_id": "kenney__plate-deep",
+    "name": "plate-deep",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/plate-deep.glb",
+    "icon_path": "res://assets/icons/kitchen/plate-deep.png",
+    "format": "GLB"
+  },
+  "kenney__plate-dinner": {
+    "asset_id": "kenney__plate-dinner",
+    "name": "plate-dinner",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/plate-dinner.glb",
+    "icon_path": "res://assets/icons/kitchen/plate-dinner.png",
+    "format": "GLB"
+  },
+  "kenney__plate-rectangle": {
+    "asset_id": "kenney__plate-rectangle",
+    "name": "plate-rectangle",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/plate-rectangle.glb",
+    "icon_path": "res://assets/icons/kitchen/plate-rectangle.png",
+    "format": "GLB"
+  },
+  "kenney__plate": {
+    "asset_id": "kenney__plate",
+    "name": "plate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/plate.glb",
+    "icon_path": "res://assets/icons/kitchen/plate.png",
+    "format": "GLB"
+  },
+  "kenney__pot-lid": {
+    "asset_id": "kenney__pot-lid",
+    "name": "pot-lid",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pot-lid.glb",
+    "icon_path": "res://assets/icons/kitchen/pot-lid.png",
+    "format": "GLB"
+  },
+  "kenney__pot-stew-lid": {
+    "asset_id": "kenney__pot-stew-lid",
+    "name": "pot-stew-lid",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pot-stew-lid.glb",
+    "icon_path": "res://assets/icons/kitchen/pot-stew-lid.png",
+    "format": "GLB"
+  },
+  "kenney__pot": {
+    "asset_id": "kenney__pot",
+    "name": "pot",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/pot.glb",
+    "icon_path": "res://assets/icons/kitchen/pot.png",
+    "format": "GLB"
+  },
+  "kenney__rollingPin": {
+    "asset_id": "kenney__rollingPin",
+    "name": "rollingPin",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/rollingPin.glb",
+    "icon_path": "res://assets/icons/kitchen/rollingPin.png",
+    "format": "GLB"
+  },
+  "kenney__shaker-pepper": {
+    "asset_id": "kenney__shaker-pepper",
+    "name": "shaker-pepper",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/shaker-pepper.glb",
+    "icon_path": "res://assets/icons/kitchen/shaker-pepper.png",
+    "format": "GLB"
+  },
+  "kenney__shaker-salt": {
+    "asset_id": "kenney__shaker-salt",
+    "name": "shaker-salt",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/shaker-salt.glb",
+    "icon_path": "res://assets/icons/kitchen/shaker-salt.png",
+    "format": "GLB"
+  },
+  "kenney__soda-can-crushed": {
+    "asset_id": "kenney__soda-can-crushed",
+    "name": "soda-can-crushed",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/soda-can-crushed.glb",
+    "icon_path": "res://assets/icons/kitchen/soda-can-crushed.png",
+    "format": "GLB"
+  },
+  "kenney__steamer": {
+    "asset_id": "kenney__steamer",
+    "name": "steamer",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/steamer.glb",
+    "icon_path": "res://assets/icons/kitchen/steamer.png",
+    "format": "GLB"
+  },
+  "kenney__tajine-lid": {
+    "asset_id": "kenney__tajine-lid",
+    "name": "tajine-lid",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/tajine-lid.glb",
+    "icon_path": "res://assets/icons/kitchen/tajine-lid.png",
+    "format": "GLB"
+  },
+  "kenney__tajine": {
+    "asset_id": "kenney__tajine",
+    "name": "tajine",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/tajine.glb",
+    "icon_path": "res://assets/icons/kitchen/tajine.png",
+    "format": "GLB"
+  },
+  "kenney__utensil-fork": {
+    "asset_id": "kenney__utensil-fork",
+    "name": "utensil-fork",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/utensil-fork.glb",
+    "icon_path": "res://assets/icons/kitchen/utensil-fork.png",
+    "format": "GLB"
+  },
+  "kenney__utensil-knife": {
+    "asset_id": "kenney__utensil-knife",
+    "name": "utensil-knife",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/utensil-knife.glb",
+    "icon_path": "res://assets/icons/kitchen/utensil-knife.png",
+    "format": "GLB"
+  },
+  "kenney__utensil-spoon": {
+    "asset_id": "kenney__utensil-spoon",
+    "name": "utensil-spoon",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/utensil-spoon.glb",
+    "icon_path": "res://assets/icons/kitchen/utensil-spoon.png",
+    "format": "GLB"
+  },
+  "kenney__whisk": {
+    "asset_id": "kenney__whisk",
+    "name": "whisk",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/kitchen/kenney/whisk.glb",
+    "icon_path": "res://assets/icons/kitchen/whisk.png",
+    "format": "GLB"
+  }
+}

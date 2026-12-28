@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"tinolang_manok"
+dish_name_fil = "Tinolang Manok"
+dish_name_en = "Chicken Ginger Soup"
+dish_category = &"sabaw"
+regional_note = "Aromatic ginger chicken broth with greens"
+selling_price_centavos = 7500
+servings_per_batch = 8
+target_temp_celsius = 95.0
+cook_duration_sec = 26.0
+unlock_stage = 3
+required_ingredients = {"chicken_cuts": 0.8, "onion_sibuyas": 0.2, "cabbage_repolyo": 0.25, "cooking_oil_mantika": 0.1}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasan ang manok at dahon ng gulay."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 3.5, "instruction": "Hiwain ang luya, sibuyas, at manok."}, {"action": "FRY", "station": "LPG_STOVE", "duration_sec": 4.0, "instruction": "Igisa ang luya, bawang, at manok sa patis."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 14.0, "instruction": "Sabawan at pakuluin hanggang maluto ang manok."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa mainit na kaldero sa display."}])
+plated_model_path = "res://assets/food/kenney/bowl-broth.glb"
+pot_or_tray_model_path = "res://assets/food/quaternius_food/CookingPot_Soup.fbx"
+icon_path = "res://assets/icons/food/bowl-broth.png"

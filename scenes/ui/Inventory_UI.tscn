@@ -1,0 +1,276 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/inventory_ui.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_header"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.247059, 0.121569, 0.054902, 0.96)
+border_width_bottom = 3
+border_color = Color(0.956863, 0.662745, 0.184314, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_tab_sel"]
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+bg_color = Color(0.956863, 0.662745, 0.184314, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Inventory_UI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.11, 0.06, 0.03, 0.72)
+
+[node name="OuterMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 36
+theme_override_constants/margin_bottom = 28
+
+[node name="MainPanel" type="PanelContainer" parent="OuterMargin"]
+layout_mode = 2
+
+[node name="RootVBox" type="VBoxContainer" parent="OuterMargin/MainPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderBar" type="PanelContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_header")
+
+[node name="HeaderHBox" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox/HeaderBar"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
+theme_override_font_sizes/font_size = 22
+text = "INVENTORY & STORAGE"
+
+[node name="TabAllStock" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "All"
+
+[node name="TabFridge" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(132, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Refrigerator"
+
+[node name="TabFreezer" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(106, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Freezer"
+
+[node name="TabDryStorage" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Dry Storage"
+
+[node name="TabKitchenPrep" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "Kitchen"
+
+[node name="TabPurchaseHistory" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(106, 44)
+layout_mode = 2
+toggle_mode = true
+theme_override_styles/pressed = SubResource("StyleBox_tab_sel")
+text = "History"
+
+[node name="Spacer" type="Control" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BtnCloseInventory" type="Button" parent="OuterMargin/MainPanel/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(92, 44)
+layout_mode = 2
+text = "Close"
+
+[node name="StatusRow" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ValuationLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/StatusRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "Cash: ₱2,500.00  |  Stock Value: ₱0.00  |  Waste: ₱0.00"
+
+[node name="CapacityLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/StatusRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 16
+text = "Total Batches: 0"
+
+[node name="FilterRow" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="InvSearchInput" type="LineEdit" parent="OuterMargin/MainPanel/RootVBox/FilterRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Search stored ingredients..."
+
+[node name="InvCategoryFilter" type="OptionButton" parent="OuterMargin/MainPanel/RootVBox/FilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 42)
+layout_mode = 2
+
+[node name="InvSortOption" type="OptionButton" parent="OuterMargin/MainPanel/RootVBox/FilterRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 42)
+layout_mode = 2
+
+[node name="BodyHBox" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="GridScroll" type="ScrollContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="InventoryGrid" type="GridContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/GridScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="DetailPanel" type="PanelContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DetailVBox" type="VBoxContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="DetailTitleLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
+theme_override_font_sizes/font_size = 20
+text = "Select an Ingredient"
+
+[node name="DetailFreshnessBar" type="ProgressBar" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="DetailBodyLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 16
+text = "Tap an ingredient batch to inspect."
+autowrap_mode = 2
+
+[node name="MoveLabel" type="Label" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Move To Storage:"
+
+[node name="MoveGrid" type="GridContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="BtnMoveFridge" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/MoveGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Refrigerator"
+
+[node name="BtnMoveFreezer" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/MoveGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Freezer"
+
+[node name="BtnMoveDry" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/MoveGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Dry Storage"
+
+[node name="BtnMoveKitchen" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/MoveGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Kitchen Prep"
+
+[node name="BottomActions" type="HBoxContainer" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnDiscardSlot" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/BottomActions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Discard"
+
+[node name="BtnBuyMore" type="Button" parent="OuterMargin/MainPanel/RootVBox/BodyHBox/DetailPanel/DetailVBox/BottomActions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Buy More"

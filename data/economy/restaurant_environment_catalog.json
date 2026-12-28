@@ -1,0 +1,871 @@
+{
+  "mint_props__anime-boy-figurine": {
+    "asset_id": "mint_props__anime-boy-figurine",
+    "name": "anime-boy-figurine",
+    "source": "Mint.gg Anime & Chibi Characters",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/mint_props/anime-boy-figurine.glb",
+    "icon_path": "",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kaykit__chair_A": {
+    "asset_id": "kaykit__chair_A",
+    "name": "chair_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/chair_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__chair_B": {
+    "asset_id": "kaykit__chair_B",
+    "name": "chair_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/chair_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__chair_stool": {
+    "asset_id": "kaykit__chair_stool",
+    "name": "chair_stool",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/chair_stool.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__door_A": {
+    "asset_id": "kaykit__door_A",
+    "name": "door_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/door_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__door_B": {
+    "asset_id": "kaykit__door_B",
+    "name": "door_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/door_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__floor_kitchen": {
+    "asset_id": "kaykit__floor_kitchen",
+    "name": "floor_kitchen",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/floor_kitchen.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__floor_kitchen_small": {
+    "asset_id": "kaykit__floor_kitchen_small",
+    "name": "floor_kitchen_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/floor_kitchen_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__menu": {
+    "asset_id": "kaykit__menu",
+    "name": "menu",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kaykit/menu.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Decorations"
+  },
+  "kaykit__pillar_A": {
+    "asset_id": "kaykit__pillar_A",
+    "name": "pillar_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/pillar_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__pillar_B": {
+    "asset_id": "kaykit__pillar_B",
+    "name": "pillar_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/pillar_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__table_round_A": {
+    "asset_id": "kaykit__table_round_A",
+    "name": "table_round_A",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/table_round_A.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__table_round_A_decorated": {
+    "asset_id": "kaykit__table_round_A_decorated",
+    "name": "table_round_A_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/table_round_A_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__table_round_A_small": {
+    "asset_id": "kaykit__table_round_A_small",
+    "name": "table_round_A_small",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/table_round_A_small.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__table_round_A_small_decorated": {
+    "asset_id": "kaykit__table_round_A_small_decorated",
+    "name": "table_round_A_small_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/table_round_A_small_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__table_round_B": {
+    "asset_id": "kaykit__table_round_B",
+    "name": "table_round_B",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/kaykit/table_round_B.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Furniture"
+  },
+  "kaykit__wall": {
+    "asset_id": "kaykit__wall",
+    "name": "wall",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_decorated": {
+    "asset_id": "kaykit__wall_decorated",
+    "name": "wall_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_doorway": {
+    "asset_id": "kaykit__wall_doorway",
+    "name": "wall_doorway",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_doorway.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_half": {
+    "asset_id": "kaykit__wall_half",
+    "name": "wall_half",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_half.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_orderwindow": {
+    "asset_id": "kaykit__wall_orderwindow",
+    "name": "wall_orderwindow",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_orderwindow.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_orderwindow_decorated": {
+    "asset_id": "kaykit__wall_orderwindow_decorated",
+    "name": "wall_orderwindow_decorated",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_orderwindow_decorated.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_window_closed": {
+    "asset_id": "kaykit__wall_window_closed",
+    "name": "wall_window_closed",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_window_closed.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "kaykit__wall_window_open": {
+    "asset_id": "kaykit__wall_window_open",
+    "name": "wall_window_open",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/kaykit/wall_window_open.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Decoration_Bamboo": {
+    "asset_id": "quaternius_sushi__Decoration_Bamboo",
+    "name": "Decoration_Bamboo",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Bamboo.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Bell": {
+    "asset_id": "quaternius_sushi__Decoration_Bell",
+    "name": "Decoration_Bell",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Bell.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Carpet": {
+    "asset_id": "quaternius_sushi__Decoration_Carpet",
+    "name": "Decoration_Carpet",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Carpet.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Fish": {
+    "asset_id": "quaternius_sushi__Decoration_Fish",
+    "name": "Decoration_Fish",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Fish.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Light": {
+    "asset_id": "quaternius_sushi__Decoration_Light",
+    "name": "Decoration_Light",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Light.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Painting": {
+    "asset_id": "quaternius_sushi__Decoration_Painting",
+    "name": "Decoration_Painting",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Painting.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Painting_Small": {
+    "asset_id": "quaternius_sushi__Decoration_Painting_Small",
+    "name": "Decoration_Painting_Small",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Painting_Small.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Plant1": {
+    "asset_id": "quaternius_sushi__Decoration_Plant1",
+    "name": "Decoration_Plant1",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Plant1.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Plant2": {
+    "asset_id": "quaternius_sushi__Decoration_Plant2",
+    "name": "Decoration_Plant2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Plant2.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_SakuraFlower": {
+    "asset_id": "quaternius_sushi__Decoration_SakuraFlower",
+    "name": "Decoration_SakuraFlower",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_SakuraFlower.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_SakuraTree": {
+    "asset_id": "quaternius_sushi__Decoration_SakuraTree",
+    "name": "Decoration_SakuraTree",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_SakuraTree.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Sign": {
+    "asset_id": "quaternius_sushi__Decoration_Sign",
+    "name": "Decoration_Sign",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Sign.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Sign_2": {
+    "asset_id": "quaternius_sushi__Decoration_Sign_2",
+    "name": "Decoration_Sign_2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Sign_2.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_Sign_3": {
+    "asset_id": "quaternius_sushi__Decoration_Sign_3",
+    "name": "Decoration_Sign_3",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_Sign_3.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Decoration_WallLight": {
+    "asset_id": "quaternius_sushi__Decoration_WallLight",
+    "name": "Decoration_WallLight",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Decoration_WallLight.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Decorations"
+  },
+  "quaternius_sushi__Environment_Arch": {
+    "asset_id": "quaternius_sushi__Environment_Arch",
+    "name": "Environment_Arch",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Environment_Arch.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Bench": {
+    "asset_id": "quaternius_sushi__Environment_Bench",
+    "name": "Environment_Bench",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Bench.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_CanFridge": {
+    "asset_id": "quaternius_sushi__Environment_CanFridge",
+    "name": "Environment_CanFridge",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_CanFridge.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Chair1": {
+    "asset_id": "quaternius_sushi__Environment_Chair1",
+    "name": "Environment_Chair1",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Chair1.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_Chair2": {
+    "asset_id": "quaternius_sushi__Environment_Chair2",
+    "name": "Environment_Chair2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Chair2.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_Counter_Corner": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Corner",
+    "name": "Environment_Counter_Corner",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Corner.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_Door": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Door",
+    "name": "Environment_Counter_Door",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Door.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_Doors": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Doors",
+    "name": "Environment_Counter_Doors",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Doors.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_Drawers": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Drawers",
+    "name": "Environment_Counter_Drawers",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Drawers.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_End": {
+    "asset_id": "quaternius_sushi__Environment_Counter_End",
+    "name": "Environment_Counter_End",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_End.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_Straight": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Straight",
+    "name": "Environment_Counter_Straight",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Straight.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Counter_Straight_2": {
+    "asset_id": "quaternius_sushi__Environment_Counter_Straight_2",
+    "name": "Environment_Counter_Straight_2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/quaternius_sushi/Environment_Counter_Straight_2.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_Sofa": {
+    "asset_id": "quaternius_sushi__Environment_Sofa",
+    "name": "Environment_Sofa",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Sofa.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_Stool": {
+    "asset_id": "quaternius_sushi__Environment_Stool",
+    "name": "Environment_Stool",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Stool.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_Table": {
+    "asset_id": "quaternius_sushi__Environment_Table",
+    "name": "Environment_Table",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/furniture/quaternius_sushi/Environment_Table.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Furniture"
+  },
+  "quaternius_sushi__Environment_ToriiGate": {
+    "asset_id": "quaternius_sushi__Environment_ToriiGate",
+    "name": "Environment_ToriiGate",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Environment_ToriiGate.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Environment_WoodenBeam": {
+    "asset_id": "quaternius_sushi__Environment_WoodenBeam",
+    "name": "Environment_WoodenBeam",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Environment_WoodenBeam.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Floor_Kitchen1": {
+    "asset_id": "quaternius_sushi__Floor_Kitchen1",
+    "name": "Floor_Kitchen1",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Floor_Kitchen1.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Floor_Kitchen2": {
+    "asset_id": "quaternius_sushi__Floor_Kitchen2",
+    "name": "Floor_Kitchen2",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Floor_Kitchen2.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Floor_Tiles": {
+    "asset_id": "quaternius_sushi__Floor_Tiles",
+    "name": "Floor_Tiles",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Floor_Tiles.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Floor_Wood": {
+    "asset_id": "quaternius_sushi__Floor_Wood",
+    "name": "Floor_Wood",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Floor_Wood.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Floor_Wood_Broken": {
+    "asset_id": "quaternius_sushi__Floor_Wood_Broken",
+    "name": "Floor_Wood_Broken",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Floor_Wood_Broken.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Truck": {
+    "asset_id": "quaternius_sushi__Truck",
+    "name": "Truck",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Truck.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Door": {
+    "asset_id": "quaternius_sushi__Wall_Door",
+    "name": "Wall_Door",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Door.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Normal": {
+    "asset_id": "quaternius_sushi__Wall_Normal",
+    "name": "Wall_Normal",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Normal.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_RedWood": {
+    "asset_id": "quaternius_sushi__Wall_RedWood",
+    "name": "Wall_RedWood",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_RedWood.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Shelves": {
+    "asset_id": "quaternius_sushi__Wall_Shelves",
+    "name": "Wall_Shelves",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Shelves.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Shoji": {
+    "asset_id": "quaternius_sushi__Wall_Shoji",
+    "name": "Wall_Shoji",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Shoji.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Shoji_Interior": {
+    "asset_id": "quaternius_sushi__Wall_Shoji_Interior",
+    "name": "Wall_Shoji_Interior",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Shoji_Interior.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "quaternius_sushi__Wall_Stains": {
+    "asset_id": "quaternius_sushi__Wall_Stains",
+    "name": "Wall_Stains",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/environment/quaternius_sushi/Wall_Stains.gltf",
+    "icon_path": "",
+    "format": "GLTF",
+    "sub_category": "Restaurant environments"
+  },
+  "kenney__bag-flat": {
+    "asset_id": "kenney__bag-flat",
+    "name": "bag-flat",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/bag-flat.glb",
+    "icon_path": "res://assets/icons/restaurant/bag-flat.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__bag": {
+    "asset_id": "kenney__bag",
+    "name": "bag",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/bag.glb",
+    "icon_path": "res://assets/icons/restaurant/bag.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__barrel": {
+    "asset_id": "kenney__barrel",
+    "name": "barrel",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/barrel.glb",
+    "icon_path": "res://assets/icons/restaurant/barrel.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__carton-small": {
+    "asset_id": "kenney__carton-small",
+    "name": "carton-small",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/carton-small.glb",
+    "icon_path": "res://assets/icons/restaurant/carton-small.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__carton": {
+    "asset_id": "kenney__carton",
+    "name": "carton",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/carton.glb",
+    "icon_path": "res://assets/icons/restaurant/carton.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__pizza-box": {
+    "asset_id": "kenney__pizza-box",
+    "name": "pizza-box",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/pizza-box.glb",
+    "icon_path": "res://assets/icons/restaurant/pizza-box.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__styrofoam-dinner": {
+    "asset_id": "kenney__styrofoam-dinner",
+    "name": "styrofoam-dinner",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/styrofoam-dinner.glb",
+    "icon_path": "res://assets/icons/restaurant/styrofoam-dinner.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "kenney__styrofoam": {
+    "asset_id": "kenney__styrofoam",
+    "name": "styrofoam",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/restaurant/kenney/styrofoam.glb",
+    "icon_path": "res://assets/icons/restaurant/styrofoam.png",
+    "format": "GLB",
+    "sub_category": "Decorations"
+  },
+  "swatch__Asphalt001": {
+    "asset_id": "swatch__Asphalt001",
+    "name": "Asphalt001",
+    "source": "ambientCG (Asphalt001)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Asphalt001.png",
+    "material_path": "res://assets/materials/ambientcg/mat_asphalt001.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Concrete047A": {
+    "asset_id": "swatch__Concrete047A",
+    "name": "Concrete047A",
+    "source": "ambientCG (Concrete047A)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Concrete047A.png",
+    "material_path": "res://assets/materials/ambientcg/mat_concrete047a.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Fabric001": {
+    "asset_id": "swatch__Fabric001",
+    "name": "Fabric001",
+    "source": "ambientCG (Fabric001)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Fabric001.png",
+    "material_path": "res://assets/materials/ambientcg/mat_fabric001.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Metal010": {
+    "asset_id": "swatch__Metal010",
+    "name": "Metal010",
+    "source": "ambientCG (Metal010)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Metal010.png",
+    "material_path": "res://assets/materials/ambientcg/mat_metal010.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Paper004": {
+    "asset_id": "swatch__Paper004",
+    "name": "Paper004",
+    "source": "ambientCG (Paper004)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Paper004.png",
+    "material_path": "res://assets/materials/ambientcg/mat_paper004.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Plaster001": {
+    "asset_id": "swatch__Plaster001",
+    "name": "Plaster001",
+    "source": "ambientCG (Plaster001)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Plaster001.png",
+    "material_path": "res://assets/materials/ambientcg/mat_plaster001.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Plastic001": {
+    "asset_id": "swatch__Plastic001",
+    "name": "Plastic001",
+    "source": "ambientCG (Plastic001)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Plastic001.png",
+    "material_path": "res://assets/materials/ambientcg/mat_plastic001.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Tiles101": {
+    "asset_id": "swatch__Tiles101",
+    "name": "Tiles101",
+    "source": "ambientCG (Tiles101)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Tiles101.png",
+    "material_path": "res://assets/materials/ambientcg/mat_tiles101.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Tiles139": {
+    "asset_id": "swatch__Tiles139",
+    "name": "Tiles139",
+    "source": "ambientCG (Tiles139)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Tiles139.png",
+    "material_path": "res://assets/materials/ambientcg/mat_tiles139.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Wood049": {
+    "asset_id": "swatch__Wood049",
+    "name": "Wood049",
+    "source": "ambientCG (Wood049)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Wood049.png",
+    "material_path": "res://assets/materials/ambientcg/mat_wood049.tres",
+    "sub_category": "Material Swatch"
+  },
+  "swatch__Wood091A": {
+    "asset_id": "swatch__Wood091A",
+    "name": "Wood091A",
+    "source": "ambientCG (Wood091A)",
+    "license": "CC0 1.0 Universal",
+    "icon_path": "res://assets/textures/swatches/Wood091A.png",
+    "material_path": "res://assets/materials/ambientcg/mat_wood091a.tres",
+    "sub_category": "Material Swatch"
+  }
+}

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_office_sir_marco"
+display_name = "Sir Marco"
+demographic = 3
+character_model_path = "res://assets/characters/mint/anime-man-in-business-suit.glb"
+has_skeletal_rig = false
+base_patience_sec = 36.0
+preferred_recipe_ids = PackedStringArray("sizzling_sisig", "beef_bulalo", "sinaing_na_kanin")
+budget_min_centavos = 12000
+budget_max_centavos = 35000
+large_bill_probability = 0.6
+order_greetings_fil = PackedStringArray("Isang Sisig at dalawang kanin, boss!")

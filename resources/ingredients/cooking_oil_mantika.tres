@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"cooking_oil_mantika"
+display_name_fil = "Mantika"
+display_name_en = "Cooking Oil"
+category = &"condiment"
+unit_label = "bottle"
+market_cost_centavos = 9500
+shelf_life_days = 90
+requires_washing = false
+requires_chopping = false
+raw_model_path = "res://assets/ingredients/kenney/bottle-oil.glb"
+chopped_model_path = "res://assets/ingredients/kenney/bottle-oil.glb"
+cooked_model_path = "res://assets/ingredients/kenney/bottle-oil.glb"
+icon_path = "res://assets/icons/ingredients/bottle-oil.png"

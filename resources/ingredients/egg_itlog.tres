@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"egg_itlog"
+display_name_fil = "Itlog"
+display_name_en = "Chicken Egg"
+category = &"dairy"
+unit_label = "tray"
+market_cost_centavos = 900
+shelf_life_days = 14
+requires_washing = false
+requires_chopping = false
+raw_model_path = "res://assets/ingredients/kenney/egg.glb"
+chopped_model_path = "res://assets/ingredients/kenney/egg-half.glb"
+cooked_model_path = "res://assets/food/kenney/egg-cooked.glb"
+icon_path = "res://assets/icons/ingredients/egg.png"

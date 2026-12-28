@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_darkskin_bea"
+display_name = "Bea"
+demographic = 0
+character_model_path = "res://assets/characters/mint/anime-girl-with-dark-skin.glb"
+has_skeletal_rig = false
+base_patience_sec = 50.0
+preferred_recipe_ids = PackedStringArray("sinigang_na_baboy", "tortang_talong", "sinaing_na_kanin")
+budget_min_centavos = 7500
+budget_max_centavos = 20000
+large_bill_probability = 0.25
+order_greetings_fil = PackedStringArray("Isang Sinigang na Baboy at kanin po!")

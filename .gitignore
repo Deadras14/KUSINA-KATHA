@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# macOS metadata
+.DS_Store
+
+# Raw original asset backup archives (extracted runtime assets are tracked in assets/)
+assets/_archives/

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmployeeProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/employee_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+employee_id = &"cook_chef_green"
+display_name = "Chef Lito (Soup Master)"
+role = 2
+daily_salary_centavos = 58000
+speed_efficiency = 1.15
+character_model_path = "res://assets/characters/quaternius_chef/Rabbit_Green_Chef.gltf"
+has_skeletal_rig = true
+default_idle_animation = &"Idle"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_schoolboy_paolo"
+display_name = "Paolo (Estudyante)"
+demographic = 2
+character_model_path = "res://assets/characters/mint/anime-schoolboy-in-blazer-uniform.glb"
+has_skeletal_rig = false
+base_patience_sec = 50.0
+preferred_recipe_ids = PackedStringArray("lumpiang_shanghai", "tortang_talong", "pancit_bihon")
+budget_min_centavos = 5500
+budget_max_centavos = 12000
+large_bill_probability = 0.1
+order_greetings_fil = PackedStringArray("Ate, isang Tortang Talong at lumpia po!")

@@ -1,0 +1,1406 @@
+{
+  "kaykit__food_burger": {
+    "asset_id": "kaykit__food_burger",
+    "name": "food_burger",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_burger.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_dinner": {
+    "asset_id": "kaykit__food_dinner",
+    "name": "food_dinner",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_dinner.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_ingredient_burger_cooked": {
+    "asset_id": "kaykit__food_ingredient_burger_cooked",
+    "name": "food_ingredient_burger_cooked",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_ingredient_burger_cooked.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_ingredient_ham_cooked": {
+    "asset_id": "kaykit__food_ingredient_ham_cooked",
+    "name": "food_ingredient_ham_cooked",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_ingredient_ham_cooked.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_ingredient_vegetableburger_cooked": {
+    "asset_id": "kaykit__food_ingredient_vegetableburger_cooked",
+    "name": "food_ingredient_vegetableburger_cooked",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_ingredient_vegetableburger_cooked.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_stew": {
+    "asset_id": "kaykit__food_stew",
+    "name": "food_stew",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_stew.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__food_vegetableburger": {
+    "asset_id": "kaykit__food_vegetableburger",
+    "name": "food_vegetableburger",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/food_vegetableburger.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stew_bowl": {
+    "asset_id": "kaykit__stew_bowl",
+    "name": "stew_bowl",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/stew_bowl.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "kaykit__stew_pot": {
+    "asset_id": "kaykit__stew_pot",
+    "name": "stew_pot",
+    "source": "KayKit Restaurant Bits 1.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kaykit/stew_pot.gltf",
+    "icon_path": "",
+    "format": "GLTF+BIN"
+  },
+  "quaternius_sushi__Food_Chukaman": {
+    "asset_id": "quaternius_sushi__Food_Chukaman",
+    "name": "Food_Chukaman",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Chukaman.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Dango": {
+    "asset_id": "quaternius_sushi__Food_Dango",
+    "name": "Food_Dango",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Dango.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_EbiNigiri": {
+    "asset_id": "quaternius_sushi__Food_EbiNigiri",
+    "name": "Food_EbiNigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_EbiNigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Gyoza": {
+    "asset_id": "quaternius_sushi__Food_Gyoza",
+    "name": "Food_Gyoza",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Gyoza.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_MaguroNigiri": {
+    "asset_id": "quaternius_sushi__Food_MaguroNigiri",
+    "name": "Food_MaguroNigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_MaguroNigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_OctopusNigiri": {
+    "asset_id": "quaternius_sushi__Food_OctopusNigiri",
+    "name": "Food_OctopusNigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_OctopusNigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Onigiri": {
+    "asset_id": "quaternius_sushi__Food_Onigiri",
+    "name": "Food_Onigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Onigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Ramen": {
+    "asset_id": "quaternius_sushi__Food_Ramen",
+    "name": "Food_Ramen",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Ramen.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Roll": {
+    "asset_id": "quaternius_sushi__Food_Roll",
+    "name": "Food_Roll",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Roll.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_SalmonNigiri": {
+    "asset_id": "quaternius_sushi__Food_SalmonNigiri",
+    "name": "Food_SalmonNigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_SalmonNigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_SalmonRoll": {
+    "asset_id": "quaternius_sushi__Food_SalmonRoll",
+    "name": "Food_SalmonRoll",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_SalmonRoll.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_SeaUrchinRoll": {
+    "asset_id": "quaternius_sushi__Food_SeaUrchinRoll",
+    "name": "Food_SeaUrchinRoll",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_SeaUrchinRoll.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_TamagoNigiri": {
+    "asset_id": "quaternius_sushi__Food_TamagoNigiri",
+    "name": "Food_TamagoNigiri",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_TamagoNigiri.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Udon": {
+    "asset_id": "quaternius_sushi__Food_Udon",
+    "name": "Food_Udon",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Udon.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_sushi__Food_Wasabi": {
+    "asset_id": "quaternius_sushi__Food_Wasabi",
+    "name": "Food_Wasabi",
+    "source": "Quaternius Sushi Restaurant Kit",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_sushi/Food_Wasabi.gltf",
+    "icon_path": "",
+    "format": "GLTF"
+  },
+  "quaternius_food__Bacon_Burned": {
+    "asset_id": "quaternius_food__Bacon_Burned",
+    "name": "Bacon_Burned",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Bacon_Burned.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Bacon_Cooked": {
+    "asset_id": "quaternius_food__Bacon_Cooked",
+    "name": "Bacon_Cooked",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Bacon_Cooked.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Bread": {
+    "asset_id": "quaternius_food__Bread",
+    "name": "Bread",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Bread.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Bread_Slice": {
+    "asset_id": "quaternius_food__Bread_Slice",
+    "name": "Bread_Slice",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Bread_Slice.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Burger": {
+    "asset_id": "quaternius_food__Burger",
+    "name": "Burger",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Burger.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__BurgerLarge": {
+    "asset_id": "quaternius_food__BurgerLarge",
+    "name": "BurgerLarge",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/BurgerLarge.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__BurgerPatty_Burned": {
+    "asset_id": "quaternius_food__BurgerPatty_Burned",
+    "name": "BurgerPatty_Burned",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/BurgerPatty_Burned.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__BurgerPatty_Cooked": {
+    "asset_id": "quaternius_food__BurgerPatty_Cooked",
+    "name": "BurgerPatty_Cooked",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/BurgerPatty_Cooked.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Cheeseburger": {
+    "asset_id": "quaternius_food__Cheeseburger",
+    "name": "Cheeseburger",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Cheeseburger.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__ChocolateBar": {
+    "asset_id": "quaternius_food__ChocolateBar",
+    "name": "ChocolateBar",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/ChocolateBar.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__CookingPot2_Soup": {
+    "asset_id": "quaternius_food__CookingPot2_Soup",
+    "name": "CookingPot2_Soup",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/CookingPot2_Soup.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__CookingPot_Soup": {
+    "asset_id": "quaternius_food__CookingPot_Soup",
+    "name": "CookingPot_Soup",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/CookingPot_Soup.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Corndog": {
+    "asset_id": "quaternius_food__Corndog",
+    "name": "Corndog",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Corndog.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Croissant": {
+    "asset_id": "quaternius_food__Croissant",
+    "name": "Croissant",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Croissant.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Cupcake": {
+    "asset_id": "quaternius_food__Cupcake",
+    "name": "Cupcake",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Cupcake.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Donut1": {
+    "asset_id": "quaternius_food__Donut1",
+    "name": "Donut1",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Donut1.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Donut2": {
+    "asset_id": "quaternius_food__Donut2",
+    "name": "Donut2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Donut2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Donut3": {
+    "asset_id": "quaternius_food__Donut3",
+    "name": "Donut3",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Donut3.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Donut4": {
+    "asset_id": "quaternius_food__Donut4",
+    "name": "Donut4",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Donut4.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__DoubleCheeseburger": {
+    "asset_id": "quaternius_food__DoubleCheeseburger",
+    "name": "DoubleCheeseburger",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/DoubleCheeseburger.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Egg_Burned": {
+    "asset_id": "quaternius_food__Egg_Burned",
+    "name": "Egg_Burned",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Egg_Burned.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Egg_Fried": {
+    "asset_id": "quaternius_food__Egg_Fried",
+    "name": "Egg_Fried",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Egg_Fried.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__FishBone": {
+    "asset_id": "quaternius_food__FishBone",
+    "name": "FishBone",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/FishBone.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Fries": {
+    "asset_id": "quaternius_food__Fries",
+    "name": "Fries",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Fries.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Hotdog": {
+    "asset_id": "quaternius_food__Hotdog",
+    "name": "Hotdog",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Hotdog.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_1": {
+    "asset_id": "quaternius_food__IceCream_1",
+    "name": "IceCream_1",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_1.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_2": {
+    "asset_id": "quaternius_food__IceCream_2",
+    "name": "IceCream_2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_3": {
+    "asset_id": "quaternius_food__IceCream_3",
+    "name": "IceCream_3",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_3.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_4": {
+    "asset_id": "quaternius_food__IceCream_4",
+    "name": "IceCream_4",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_4.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_Cone": {
+    "asset_id": "quaternius_food__IceCream_Cone",
+    "name": "IceCream_Cone",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_Cone.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__IceCream_Cone2": {
+    "asset_id": "quaternius_food__IceCream_Cone2",
+    "name": "IceCream_Cone2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/IceCream_Cone2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Pancake": {
+    "asset_id": "quaternius_food__Pancake",
+    "name": "Pancake",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Pancake.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Pancakes_Stack": {
+    "asset_id": "quaternius_food__Pancakes_Stack",
+    "name": "Pancakes_Stack",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Pancakes_Stack.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Pizza": {
+    "asset_id": "quaternius_food__Pizza",
+    "name": "Pizza",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Pizza.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Pizza_Burned": {
+    "asset_id": "quaternius_food__Pizza_Burned",
+    "name": "Pizza_Burned",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Pizza_Burned.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Pizza_Slice": {
+    "asset_id": "quaternius_food__Pizza_Slice",
+    "name": "Pizza_Slice",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Pizza_Slice.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Popsicle_Chocolate": {
+    "asset_id": "quaternius_food__Popsicle_Chocolate",
+    "name": "Popsicle_Chocolate",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Popsicle_Chocolate.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Popsicle_Multiple": {
+    "asset_id": "quaternius_food__Popsicle_Multiple",
+    "name": "Popsicle_Multiple",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Popsicle_Multiple.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Popsicle_Strawberry": {
+    "asset_id": "quaternius_food__Popsicle_Strawberry",
+    "name": "Popsicle_Strawberry",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Popsicle_Strawberry.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sashimi_Salmon": {
+    "asset_id": "quaternius_food__Sashimi_Salmon",
+    "name": "Sashimi_Salmon",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sashimi_Salmon.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sashimi_Salmon2": {
+    "asset_id": "quaternius_food__Sashimi_Salmon2",
+    "name": "Sashimi_Salmon2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sashimi_Salmon2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sausage_Cooked": {
+    "asset_id": "quaternius_food__Sausage_Cooked",
+    "name": "Sausage_Cooked",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sausage_Cooked.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Soda": {
+    "asset_id": "quaternius_food__Soda",
+    "name": "Soda",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Soda.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Steak": {
+    "asset_id": "quaternius_food__Steak",
+    "name": "Steak",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Steak.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Steak_burned": {
+    "asset_id": "quaternius_food__Steak_burned",
+    "name": "Steak_burned",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Steak_burned.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sushi_Nigiri1": {
+    "asset_id": "quaternius_food__Sushi_Nigiri1",
+    "name": "Sushi_Nigiri1",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sushi_Nigiri1.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sushi_Nigiri2": {
+    "asset_id": "quaternius_food__Sushi_Nigiri2",
+    "name": "Sushi_Nigiri2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sushi_Nigiri2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sushi_NigiriOctopus": {
+    "asset_id": "quaternius_food__Sushi_NigiriOctopus",
+    "name": "Sushi_NigiriOctopus",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sushi_NigiriOctopus.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sushi_Roll1": {
+    "asset_id": "quaternius_food__Sushi_Roll1",
+    "name": "Sushi_Roll1",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sushi_Roll1.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Sushi_Roll2": {
+    "asset_id": "quaternius_food__Sushi_Roll2",
+    "name": "Sushi_Roll2",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Sushi_Roll2.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "quaternius_food__Waffle": {
+    "asset_id": "quaternius_food__Waffle",
+    "name": "Waffle",
+    "source": "Quaternius Ultimate Food Pack",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/quaternius_food/Waffle.fbx",
+    "icon_path": "",
+    "format": "FBX"
+  },
+  "kenney__bacon": {
+    "asset_id": "kenney__bacon",
+    "name": "bacon",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/bacon.glb",
+    "icon_path": "res://assets/icons/food/bacon.png",
+    "format": "GLB"
+  },
+  "kenney__bowl-broth": {
+    "asset_id": "kenney__bowl-broth",
+    "name": "bowl-broth",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/bowl-broth.glb",
+    "icon_path": "res://assets/icons/food/bowl-broth.png",
+    "format": "GLB"
+  },
+  "kenney__bowl-cereal": {
+    "asset_id": "kenney__bowl-cereal",
+    "name": "bowl-cereal",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/bowl-cereal.glb",
+    "icon_path": "res://assets/icons/food/bowl-cereal.png",
+    "format": "GLB"
+  },
+  "kenney__bowl-soup": {
+    "asset_id": "kenney__bowl-soup",
+    "name": "bowl-soup",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/bowl-soup.glb",
+    "icon_path": "res://assets/icons/food/bowl-soup.png",
+    "format": "GLB"
+  },
+  "kenney__bread": {
+    "asset_id": "kenney__bread",
+    "name": "bread",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/bread.glb",
+    "icon_path": "res://assets/icons/food/bread.png",
+    "format": "GLB"
+  },
+  "kenney__burger-cheese-double": {
+    "asset_id": "kenney__burger-cheese-double",
+    "name": "burger-cheese-double",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/burger-cheese-double.glb",
+    "icon_path": "res://assets/icons/food/burger-cheese-double.png",
+    "format": "GLB"
+  },
+  "kenney__burger-cheese": {
+    "asset_id": "kenney__burger-cheese",
+    "name": "burger-cheese",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/burger-cheese.glb",
+    "icon_path": "res://assets/icons/food/burger-cheese.png",
+    "format": "GLB"
+  },
+  "kenney__burger-double": {
+    "asset_id": "kenney__burger-double",
+    "name": "burger-double",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/burger-double.glb",
+    "icon_path": "res://assets/icons/food/burger-double.png",
+    "format": "GLB"
+  },
+  "kenney__burger": {
+    "asset_id": "kenney__burger",
+    "name": "burger",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/burger.glb",
+    "icon_path": "res://assets/icons/food/burger.png",
+    "format": "GLB"
+  },
+  "kenney__cake-birthday": {
+    "asset_id": "kenney__cake-birthday",
+    "name": "cake-birthday",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cake-birthday.glb",
+    "icon_path": "res://assets/icons/food/cake-birthday.png",
+    "format": "GLB"
+  },
+  "kenney__cake": {
+    "asset_id": "kenney__cake",
+    "name": "cake",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cake.glb",
+    "icon_path": "res://assets/icons/food/cake.png",
+    "format": "GLB"
+  },
+  "kenney__candy-bar-wrapper": {
+    "asset_id": "kenney__candy-bar-wrapper",
+    "name": "candy-bar-wrapper",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/candy-bar-wrapper.glb",
+    "icon_path": "res://assets/icons/food/candy-bar-wrapper.png",
+    "format": "GLB"
+  },
+  "kenney__candy-bar": {
+    "asset_id": "kenney__candy-bar",
+    "name": "candy-bar",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/candy-bar.glb",
+    "icon_path": "res://assets/icons/food/candy-bar.png",
+    "format": "GLB"
+  },
+  "kenney__chinese": {
+    "asset_id": "kenney__chinese",
+    "name": "chinese",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/chinese.glb",
+    "icon_path": "res://assets/icons/food/chinese.png",
+    "format": "GLB"
+  },
+  "kenney__chocolate-wrapper": {
+    "asset_id": "kenney__chocolate-wrapper",
+    "name": "chocolate-wrapper",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/chocolate-wrapper.glb",
+    "icon_path": "res://assets/icons/food/chocolate-wrapper.png",
+    "format": "GLB"
+  },
+  "kenney__chocolate": {
+    "asset_id": "kenney__chocolate",
+    "name": "chocolate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/chocolate.glb",
+    "icon_path": "res://assets/icons/food/chocolate.png",
+    "format": "GLB"
+  },
+  "kenney__cocktail": {
+    "asset_id": "kenney__cocktail",
+    "name": "cocktail",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cocktail.glb",
+    "icon_path": "res://assets/icons/food/cocktail.png",
+    "format": "GLB"
+  },
+  "kenney__cookie-chocolate": {
+    "asset_id": "kenney__cookie-chocolate",
+    "name": "cookie-chocolate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cookie-chocolate.glb",
+    "icon_path": "res://assets/icons/food/cookie-chocolate.png",
+    "format": "GLB"
+  },
+  "kenney__cookie": {
+    "asset_id": "kenney__cookie",
+    "name": "cookie",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cookie.glb",
+    "icon_path": "res://assets/icons/food/cookie.png",
+    "format": "GLB"
+  },
+  "kenney__corn-dog": {
+    "asset_id": "kenney__corn-dog",
+    "name": "corn-dog",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/corn-dog.glb",
+    "icon_path": "res://assets/icons/food/corn-dog.png",
+    "format": "GLB"
+  },
+  "kenney__croissant": {
+    "asset_id": "kenney__croissant",
+    "name": "croissant",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/croissant.glb",
+    "icon_path": "res://assets/icons/food/croissant.png",
+    "format": "GLB"
+  },
+  "kenney__cup-coffee": {
+    "asset_id": "kenney__cup-coffee",
+    "name": "cup-coffee",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cup-coffee.glb",
+    "icon_path": "res://assets/icons/food/cup-coffee.png",
+    "format": "GLB"
+  },
+  "kenney__cup-tea": {
+    "asset_id": "kenney__cup-tea",
+    "name": "cup-tea",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cup-tea.glb",
+    "icon_path": "res://assets/icons/food/cup-tea.png",
+    "format": "GLB"
+  },
+  "kenney__cupcake": {
+    "asset_id": "kenney__cupcake",
+    "name": "cupcake",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/cupcake.glb",
+    "icon_path": "res://assets/icons/food/cupcake.png",
+    "format": "GLB"
+  },
+  "kenney__dim-sum": {
+    "asset_id": "kenney__dim-sum",
+    "name": "dim-sum",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/dim-sum.glb",
+    "icon_path": "res://assets/icons/food/dim-sum.png",
+    "format": "GLB"
+  },
+  "kenney__donut-chocolate": {
+    "asset_id": "kenney__donut-chocolate",
+    "name": "donut-chocolate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/donut-chocolate.glb",
+    "icon_path": "res://assets/icons/food/donut-chocolate.png",
+    "format": "GLB"
+  },
+  "kenney__donut-sprinkles": {
+    "asset_id": "kenney__donut-sprinkles",
+    "name": "donut-sprinkles",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/donut-sprinkles.glb",
+    "icon_path": "res://assets/icons/food/donut-sprinkles.png",
+    "format": "GLB"
+  },
+  "kenney__donut": {
+    "asset_id": "kenney__donut",
+    "name": "donut",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/donut.glb",
+    "icon_path": "res://assets/icons/food/donut.png",
+    "format": "GLB"
+  },
+  "kenney__egg-cooked": {
+    "asset_id": "kenney__egg-cooked",
+    "name": "egg-cooked",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/egg-cooked.glb",
+    "icon_path": "res://assets/icons/food/egg-cooked.png",
+    "format": "GLB"
+  },
+  "kenney__fish-bones": {
+    "asset_id": "kenney__fish-bones",
+    "name": "fish-bones",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/fish-bones.glb",
+    "icon_path": "res://assets/icons/food/fish-bones.png",
+    "format": "GLB"
+  },
+  "kenney__frappe": {
+    "asset_id": "kenney__frappe",
+    "name": "frappe",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/frappe.glb",
+    "icon_path": "res://assets/icons/food/frappe.png",
+    "format": "GLB"
+  },
+  "kenney__fries": {
+    "asset_id": "kenney__fries",
+    "name": "fries",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/fries.glb",
+    "icon_path": "res://assets/icons/food/fries.png",
+    "format": "GLB"
+  },
+  "kenney__frikandel-speciaal": {
+    "asset_id": "kenney__frikandel-speciaal",
+    "name": "frikandel-speciaal",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/frikandel-speciaal.glb",
+    "icon_path": "res://assets/icons/food/frikandel-speciaal.png",
+    "format": "GLB"
+  },
+  "kenney__ginger-bread": {
+    "asset_id": "kenney__ginger-bread",
+    "name": "ginger-bread",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ginger-bread.glb",
+    "icon_path": "res://assets/icons/food/ginger-bread.png",
+    "format": "GLB"
+  },
+  "kenney__hot-dog": {
+    "asset_id": "kenney__hot-dog",
+    "name": "hot-dog",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/hot-dog.glb",
+    "icon_path": "res://assets/icons/food/hot-dog.png",
+    "format": "GLB"
+  },
+  "kenney__ice-cream-cne": {
+    "asset_id": "kenney__ice-cream-cne",
+    "name": "ice-cream-cne",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ice-cream-cne.glb",
+    "icon_path": "res://assets/icons/food/ice-cream-cne.png",
+    "format": "GLB"
+  },
+  "kenney__ice-cream-cup": {
+    "asset_id": "kenney__ice-cream-cup",
+    "name": "ice-cream-cup",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ice-cream-cup.glb",
+    "icon_path": "res://assets/icons/food/ice-cream-cup.png",
+    "format": "GLB"
+  },
+  "kenney__ice-cream-scoop-chocolate": {
+    "asset_id": "kenney__ice-cream-scoop-chocolate",
+    "name": "ice-cream-scoop-chocolate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ice-cream-scoop-chocolate.glb",
+    "icon_path": "res://assets/icons/food/ice-cream-scoop-chocolate.png",
+    "format": "GLB"
+  },
+  "kenney__ice-cream-scoop-mint": {
+    "asset_id": "kenney__ice-cream-scoop-mint",
+    "name": "ice-cream-scoop-mint",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ice-cream-scoop-mint.glb",
+    "icon_path": "res://assets/icons/food/ice-cream-scoop-mint.png",
+    "format": "GLB"
+  },
+  "kenney__ice-cream": {
+    "asset_id": "kenney__ice-cream",
+    "name": "ice-cream",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/ice-cream.glb",
+    "icon_path": "res://assets/icons/food/ice-cream.png",
+    "format": "GLB"
+  },
+  "kenney__loaf-baguette": {
+    "asset_id": "kenney__loaf-baguette",
+    "name": "loaf-baguette",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/loaf-baguette.glb",
+    "icon_path": "res://assets/icons/food/loaf-baguette.png",
+    "format": "GLB"
+  },
+  "kenney__loaf-round": {
+    "asset_id": "kenney__loaf-round",
+    "name": "loaf-round",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/loaf-round.glb",
+    "icon_path": "res://assets/icons/food/loaf-round.png",
+    "format": "GLB"
+  },
+  "kenney__loaf": {
+    "asset_id": "kenney__loaf",
+    "name": "loaf",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/loaf.glb",
+    "icon_path": "res://assets/icons/food/loaf.png",
+    "format": "GLB"
+  },
+  "kenney__lollypop": {
+    "asset_id": "kenney__lollypop",
+    "name": "lollypop",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/lollypop.glb",
+    "icon_path": "res://assets/icons/food/lollypop.png",
+    "format": "GLB"
+  },
+  "kenney__maki-roe": {
+    "asset_id": "kenney__maki-roe",
+    "name": "maki-roe",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/maki-roe.glb",
+    "icon_path": "res://assets/icons/food/maki-roe.png",
+    "format": "GLB"
+  },
+  "kenney__maki-salmon": {
+    "asset_id": "kenney__maki-salmon",
+    "name": "maki-salmon",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/maki-salmon.glb",
+    "icon_path": "res://assets/icons/food/maki-salmon.png",
+    "format": "GLB"
+  },
+  "kenney__maki-vegetable": {
+    "asset_id": "kenney__maki-vegetable",
+    "name": "maki-vegetable",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/maki-vegetable.glb",
+    "icon_path": "res://assets/icons/food/maki-vegetable.png",
+    "format": "GLB"
+  },
+  "kenney__meat-cooked": {
+    "asset_id": "kenney__meat-cooked",
+    "name": "meat-cooked",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/meat-cooked.glb",
+    "icon_path": "res://assets/icons/food/meat-cooked.png",
+    "format": "GLB"
+  },
+  "kenney__meat-patty": {
+    "asset_id": "kenney__meat-patty",
+    "name": "meat-patty",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/meat-patty.glb",
+    "icon_path": "res://assets/icons/food/meat-patty.png",
+    "format": "GLB"
+  },
+  "kenney__meat-sausage": {
+    "asset_id": "kenney__meat-sausage",
+    "name": "meat-sausage",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/meat-sausage.glb",
+    "icon_path": "res://assets/icons/food/meat-sausage.png",
+    "format": "GLB"
+  },
+  "kenney__mincemeat-pie": {
+    "asset_id": "kenney__mincemeat-pie",
+    "name": "mincemeat-pie",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/mincemeat-pie.glb",
+    "icon_path": "res://assets/icons/food/mincemeat-pie.png",
+    "format": "GLB"
+  },
+  "kenney__muffin": {
+    "asset_id": "kenney__muffin",
+    "name": "muffin",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/muffin.glb",
+    "icon_path": "res://assets/icons/food/muffin.png",
+    "format": "GLB"
+  },
+  "kenney__pan-stew": {
+    "asset_id": "kenney__pan-stew",
+    "name": "pan-stew",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pan-stew.glb",
+    "icon_path": "res://assets/icons/food/pan-stew.png",
+    "format": "GLB"
+  },
+  "kenney__pancakes": {
+    "asset_id": "kenney__pancakes",
+    "name": "pancakes",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pancakes.glb",
+    "icon_path": "res://assets/icons/food/pancakes.png",
+    "format": "GLB"
+  },
+  "kenney__pie": {
+    "asset_id": "kenney__pie",
+    "name": "pie",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pie.glb",
+    "icon_path": "res://assets/icons/food/pie.png",
+    "format": "GLB"
+  },
+  "kenney__pizza": {
+    "asset_id": "kenney__pizza",
+    "name": "pizza",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pizza.glb",
+    "icon_path": "res://assets/icons/food/pizza.png",
+    "format": "GLB"
+  },
+  "kenney__plate-sauerkraut": {
+    "asset_id": "kenney__plate-sauerkraut",
+    "name": "plate-sauerkraut",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/plate-sauerkraut.glb",
+    "icon_path": "res://assets/icons/food/plate-sauerkraut.png",
+    "format": "GLB"
+  },
+  "kenney__popsicle-chocolate": {
+    "asset_id": "kenney__popsicle-chocolate",
+    "name": "popsicle-chocolate",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/popsicle-chocolate.glb",
+    "icon_path": "res://assets/icons/food/popsicle-chocolate.png",
+    "format": "GLB"
+  },
+  "kenney__popsicle-stick": {
+    "asset_id": "kenney__popsicle-stick",
+    "name": "popsicle-stick",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/popsicle-stick.glb",
+    "icon_path": "res://assets/icons/food/popsicle-stick.png",
+    "format": "GLB"
+  },
+  "kenney__popsicle": {
+    "asset_id": "kenney__popsicle",
+    "name": "popsicle",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/popsicle.glb",
+    "icon_path": "res://assets/icons/food/popsicle.png",
+    "format": "GLB"
+  },
+  "kenney__pot-stew": {
+    "asset_id": "kenney__pot-stew",
+    "name": "pot-stew",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pot-stew.glb",
+    "icon_path": "res://assets/icons/food/pot-stew.png",
+    "format": "GLB"
+  },
+  "kenney__pudding": {
+    "asset_id": "kenney__pudding",
+    "name": "pudding",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/pudding.glb",
+    "icon_path": "res://assets/icons/food/pudding.png",
+    "format": "GLB"
+  },
+  "kenney__rice-ball": {
+    "asset_id": "kenney__rice-ball",
+    "name": "rice-ball",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/rice-ball.glb",
+    "icon_path": "res://assets/icons/food/rice-ball.png",
+    "format": "GLB"
+  },
+  "kenney__salad": {
+    "asset_id": "kenney__salad",
+    "name": "salad",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/salad.glb",
+    "icon_path": "res://assets/icons/food/salad.png",
+    "format": "GLB"
+  },
+  "kenney__sandwich": {
+    "asset_id": "kenney__sandwich",
+    "name": "sandwich",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sandwich.glb",
+    "icon_path": "res://assets/icons/food/sandwich.png",
+    "format": "GLB"
+  },
+  "kenney__sausage-half": {
+    "asset_id": "kenney__sausage-half",
+    "name": "sausage-half",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sausage-half.glb",
+    "icon_path": "res://assets/icons/food/sausage-half.png",
+    "format": "GLB"
+  },
+  "kenney__sausage": {
+    "asset_id": "kenney__sausage",
+    "name": "sausage",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sausage.glb",
+    "icon_path": "res://assets/icons/food/sausage.png",
+    "format": "GLB"
+  },
+  "kenney__skewer-vegetables": {
+    "asset_id": "kenney__skewer-vegetables",
+    "name": "skewer-vegetables",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/skewer-vegetables.glb",
+    "icon_path": "res://assets/icons/food/skewer-vegetables.png",
+    "format": "GLB"
+  },
+  "kenney__soda-bottle": {
+    "asset_id": "kenney__soda-bottle",
+    "name": "soda-bottle",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/soda-bottle.glb",
+    "icon_path": "res://assets/icons/food/soda-bottle.png",
+    "format": "GLB"
+  },
+  "kenney__soda-can": {
+    "asset_id": "kenney__soda-can",
+    "name": "soda-can",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/soda-can.glb",
+    "icon_path": "res://assets/icons/food/soda-can.png",
+    "format": "GLB"
+  },
+  "kenney__soda-glass": {
+    "asset_id": "kenney__soda-glass",
+    "name": "soda-glass",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/soda-glass.glb",
+    "icon_path": "res://assets/icons/food/soda-glass.png",
+    "format": "GLB"
+  },
+  "kenney__soda": {
+    "asset_id": "kenney__soda",
+    "name": "soda",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/soda.glb",
+    "icon_path": "res://assets/icons/food/soda.png",
+    "format": "GLB"
+  },
+  "kenney__sub": {
+    "asset_id": "kenney__sub",
+    "name": "sub",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sub.glb",
+    "icon_path": "res://assets/icons/food/sub.png",
+    "format": "GLB"
+  },
+  "kenney__sundae": {
+    "asset_id": "kenney__sundae",
+    "name": "sundae",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sundae.glb",
+    "icon_path": "res://assets/icons/food/sundae.png",
+    "format": "GLB"
+  },
+  "kenney__sushi-egg": {
+    "asset_id": "kenney__sushi-egg",
+    "name": "sushi-egg",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sushi-egg.glb",
+    "icon_path": "res://assets/icons/food/sushi-egg.png",
+    "format": "GLB"
+  },
+  "kenney__sushi-salmon": {
+    "asset_id": "kenney__sushi-salmon",
+    "name": "sushi-salmon",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/sushi-salmon.glb",
+    "icon_path": "res://assets/icons/food/sushi-salmon.png",
+    "format": "GLB"
+  },
+  "kenney__taco": {
+    "asset_id": "kenney__taco",
+    "name": "taco",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/taco.glb",
+    "icon_path": "res://assets/icons/food/taco.png",
+    "format": "GLB"
+  },
+  "kenney__turkey": {
+    "asset_id": "kenney__turkey",
+    "name": "turkey",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/turkey.glb",
+    "icon_path": "res://assets/icons/food/turkey.png",
+    "format": "GLB"
+  },
+  "kenney__waffle": {
+    "asset_id": "kenney__waffle",
+    "name": "waffle",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/waffle.glb",
+    "icon_path": "res://assets/icons/food/waffle.png",
+    "format": "GLB"
+  },
+  "kenney__wine-red": {
+    "asset_id": "kenney__wine-red",
+    "name": "wine-red",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/wine-red.glb",
+    "icon_path": "res://assets/icons/food/wine-red.png",
+    "format": "GLB"
+  },
+  "kenney__wine-white": {
+    "asset_id": "kenney__wine-white",
+    "name": "wine-white",
+    "source": "Kenney Food Kit 2.0",
+    "license": "CC0 1.0 Universal",
+    "model_path": "res://assets/food/kenney/wine-white.glb",
+    "icon_path": "res://assets/icons/food/wine-white.png",
+    "format": "GLB"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "arc_1": {
+    "title_prefix": "Arc 1 \u2014 Munting Karinderya sa Kanto",
+    "start_stage": 1,
+    "end_stage": 150,
+    "base_orders": 6,
+    "orders_per_stage": 0.11,
+    "avg_ticket_centavos": 7500,
+    "ticket_growth_centavos": 38,
+    "description": "Start from a humble neighborhood turo-turo stall, master classic lutong-bahay dishes, manage daily kaha change and palengke budgets."
+  },
+  "arc_2": {
+    "title_prefix": "Arc 2 \u2014 Pangarap na Kainan",
+    "start_stage": 151,
+    "end_stage": 300,
+    "base_orders": 22,
+    "orders_per_stage": 0.14,
+    "avg_ticket_centavos": 13500,
+    "ticket_growth_centavos": 55,
+    "description": "Expand into a bustling beloved Filipino dining hall with hired kitchen staff, specialty fiesta dishes, and peak lunch rush management."
+  }
+}

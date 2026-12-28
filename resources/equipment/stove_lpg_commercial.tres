@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EquipmentResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrades/equipment_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+equipment_id = &"stove_lpg_commercial"
+display_name = "Heavy-Duty Karinderya Range"
+station_type = 2
+tier = 2
+purchase_cost_centavos = 750000
+speed_multiplier = 1.35
+quality_bonus = 0.08
+daily_electricity_centavos = 0
+daily_lpg_centavos = 18500
+unlock_stage = 15
+model_path = "res://assets/kitchen/kaykit/stove_multi_decorated.gltf"
+icon_path = "res://assets/icons/kitchen/pot-lid.png"

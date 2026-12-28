@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinitionResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/stage_definition_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+stage_number = 150
+arc_index = 1
+stage_title = "Hari ng Kanto — Finale ng Arc 1"
+objective_summary = "Pagsilbihan ang tanghalian ng buong barangay (22 order) nang may mataas na kalidad."
+required_orders = 22
+target_earnings_centavos = 290000
+star_2_earnings_centavos = 355000
+star_3_earnings_centavos = 425000
+min_avg_food_quality = 0.76
+min_customer_satisfaction = 0.78
+completion_reward_centavos = 120000
+featured_recipe_ids = PackedStringArray("adobo_manok_baboy", "sinigang_na_baboy", "sizzling_sisig", "beef_bulalo")
+unlock_recipe_ids = PackedStringArray()
+unlock_upgrade_ids = PackedStringArray("stove_lpg_commercial")

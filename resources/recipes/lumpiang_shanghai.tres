@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"lumpiang_shanghai"
+dish_name_fil = "Lumpiang Shanghai"
+dish_name_en = "Crispy Filipino Pork Spring Rolls"
+dish_category = &"ulam"
+regional_note = "Beloved crispy rolls served with sweet chili sauce"
+selling_price_centavos = 6000
+servings_per_batch = 10
+target_temp_celsius = 180.0
+cook_duration_sec = 18.0
+unlock_stage = 1
+required_ingredients = {"pork_belly": 0.5, "carrot_karot": 0.2, "onion_sibuyas": 0.2, "egg_itlog": 1.0, "cooking_oil_mantika": 0.3}
+preparation_steps = Array[Dictionary]([{"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 4.0, "instruction": "Tadtarin nang pino ang baboy, karot, at sibuyas."}, {"action": "MEASURE", "station": "CHOPPING_BOARD", "duration_sec": 3.0, "instruction": "Ibalot nang mahigpit sa lumpia wrapper."}, {"action": "FRY", "station": "LPG_STOVE", "duration_sec": 9.0, "instruction": "Iprito hanggang malutong at ginintuan."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Ihain nang hiwa-hiwa kasama ang sawsawan."}])
+plated_model_path = "res://assets/food/quaternius_sushi/Food_Gyoza.gltf"
+pot_or_tray_model_path = "res://assets/kitchen/kaykit/pan_B.gltf"
+icon_path = "res://assets/icons/food/dim-sum.png"

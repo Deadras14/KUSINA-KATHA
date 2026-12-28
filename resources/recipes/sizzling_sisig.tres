@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"sizzling_sisig"
+dish_name_fil = "Sizzling Pork Sisig"
+dish_name_en = "Kapampangan Crispy Chopped Pork"
+dish_category = &"ulam"
+regional_note = "Pampanga crispy pork with onion, chili, and egg"
+selling_price_centavos = 9500
+servings_per_batch = 6
+target_temp_celsius = 185.0
+cook_duration_sec = 24.0
+unlock_stage = 10
+required_ingredients = {"pork_belly": 0.8, "onion_sibuyas": 0.3, "pepper_sili": 0.15, "egg_itlog": 1.0, "soy_sauce_toyo": 0.15}
+preparation_steps = Array[Dictionary]([{"action": "BOIL", "station": "LPG_STOVE", "duration_sec": 8.0, "instruction": "Pakuluin muna ang baboy hanggang lumambot."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 5.0, "instruction": "Tadtarin nang pino ang baboy, sibuyas, at sili."}, {"action": "FRY", "station": "LPG_STOVE", "duration_sec": 9.0, "instruction": "Isangag sa mainit na sizzling plate at lagyan ng itlog."}, {"action": "SERVE", "station": "PLATING_COUNTER", "duration_sec": 2.0, "instruction": "Ihain habang umuusok at may kalamansi."}])
+plated_model_path = "res://assets/food/kenney/plate-sauerkraut.glb"
+pot_or_tray_model_path = "res://assets/kitchen/kenney/frying-pan.glb"
+icon_path = "res://assets/icons/food/plate-sauerkraut.png"

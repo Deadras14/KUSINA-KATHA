@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"coconut_milk_gata"
+display_name_fil = "Gata ng Niyog"
+display_name_en = "Coconut Milk"
+category = &"condiment"
+unit_label = "pc"
+market_cost_centavos = 5500
+shelf_life_days = 3
+requires_washing = false
+requires_chopping = false
+raw_model_path = "res://assets/ingredients/kenney/coconut.glb"
+chopped_model_path = "res://assets/ingredients/kenney/coconut-half.glb"
+cooked_model_path = "res://assets/ingredients/kenney/coconut-half.glb"
+icon_path = "res://assets/icons/ingredients/coconut.png"

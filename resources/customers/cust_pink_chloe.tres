@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CustomerProfileResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_profile_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+customer_id = &"cust_pink_chloe"
+display_name = "Chloe"
+demographic = 0
+character_model_path = "res://assets/characters/mint/anime-girl-with-pink-hair.glb"
+has_skeletal_rig = false
+base_patience_sec = 44.0
+preferred_recipe_ids = PackedStringArray("pork_menudo", "chicken_afritada", "palamig_sago")
+budget_min_centavos = 8000
+budget_max_centavos = 20000
+large_bill_probability = 0.3
+order_greetings_fil = PackedStringArray("Ang bango ng Menudo! Isa po niyan.")

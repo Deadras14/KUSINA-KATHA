@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinitionResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/stage_definition_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+stage_number = 1
+arc_index = 1
+stage_title = "Unang Araw sa Kanto"
+objective_summary = "Magbukas ng karinderya, maghain ng 6 order, at kumita ng ₱450."
+required_orders = 6
+target_earnings_centavos = 45000
+star_2_earnings_centavos = 58000
+star_3_earnings_centavos = 72000
+min_avg_food_quality = 0.6
+min_customer_satisfaction = 0.65
+completion_reward_centavos = 15000
+featured_recipe_ids = PackedStringArray("adobo_manok_baboy", "sinaing_na_kanin", "tortang_talong", "lumpiang_shanghai")
+unlock_recipe_ids = PackedStringArray("sinigang_na_baboy", "palamig_sago")
+unlock_upgrade_ids = PackedStringArray()

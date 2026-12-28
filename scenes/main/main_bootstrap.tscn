@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/restaurant/karinderya_interior.tscn" id="1_world"]
+[ext_resource type="PackedScene" path="res://scenes/ui/Restaurant_HUD.tscn" id="2_hud"]
+
+[node name="MainBootstrap" type="Node"]
+
+[node name="KarinderyaInterior" parent="." instance=ExtResource("1_world")]
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+
+[node name="RestaurantHUD" parent="UILayer" instance=ExtResource("2_hud")]

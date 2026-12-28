@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"rice_bigas"
+display_name_fil = "Bigas (Sinandomeng)"
+display_name_en = "Jasmine Rice"
+category = &"grain"
+unit_label = "kg"
+market_cost_centavos = 5800
+shelf_life_days = 30
+requires_washing = true
+requires_chopping = false
+raw_model_path = "res://assets/ingredients/quaternius_sushi/FoodIngredient_Rice.gltf"
+chopped_model_path = "res://assets/ingredients/quaternius_sushi/FoodIngredient_Rice.gltf"
+cooked_model_path = "res://assets/food/kenney/rice-ball.glb"
+icon_path = "res://assets/icons/food/rice-ball.png"

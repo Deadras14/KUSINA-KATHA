@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/recipe_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+recipe_id = &"chicken_afritada"
+dish_name_fil = "Chicken Afritada"
+dish_name_en = "Braised Chicken in Tomato Sauce"
+dish_category = &"ulam"
+regional_note = "Home-style tomato braised chicken"
+selling_price_centavos = 8000
+servings_per_batch = 8
+target_temp_celsius = 92.0
+cook_duration_sec = 28.0
+unlock_stage = 6
+required_ingredients = {"chicken_cuts": 0.8, "potato_patatas": 0.35, "carrot_karot": 0.3, "tomato_kamatis": 0.35, "pepper_sili": 0.15}
+preparation_steps = Array[Dictionary]([{"action": "WASH", "station": "PREP_SINK", "duration_sec": 3.0, "instruction": "Hugasan ang manok at mga gulay."}, {"action": "CHOP", "station": "CHOPPING_BOARD", "duration_sec": 4.0, "instruction": "Hiwain ang patatas, karot, at bell pepper."}, {"action": "SIMMER", "station": "LPG_STOVE", "duration_sec": 17.0, "instruction": "Pakuluin ang manok sa tomato sauce at patatas."}, {"action": "PLATE", "station": "BAIN_MARIE_DISPLAY", "duration_sec": 2.0, "instruction": "Isalin sa display tray."}])
+plated_model_path = "res://assets/food/kenney/pan-stew.glb"
+pot_or_tray_model_path = "res://assets/kitchen/kaykit/pot_B_stew.gltf"
+icon_path = "res://assets/icons/food/pan-stew.png"

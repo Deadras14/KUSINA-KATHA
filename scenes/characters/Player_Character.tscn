@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/player_controller.gd" id="1_ctrl"]
+[ext_resource type="Script" path="res://scripts/characters/player_animation_controller.gd" id="2_anim"]
+[ext_resource type="Script" path="res://scripts/gameplay/interaction/interaction_detector.gd" id="3_det"]
+[ext_resource type="Script" path="res://scripts/gameplay/interaction/object_pickup.gd" id="4_pick"]
+[ext_resource type="Script" path="res://scripts/gameplay/interaction/interaction_manager.gd" id="5_mgr"]
+[ext_resource type="Material" path="res://assets/materials/karinderya/mat_cashier_apron.tres" id="6_apron"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
+radius = 0.30
+height = 1.66
+
+[sub_resource type="BoxMesh" id="BoxMesh_player_apron"]
+size = Vector3(0.32, 0.54, 0.04)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_detect"]
+radius = 1.95
+
+[node name="Player_Character" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_ctrl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83, 0)
+shape = SubResource("CapsuleShape3D_player")
+
+[node name="VisualPivot" type="Node3D" parent="."]
+
+[node name="ModelMount" type="Node3D" parent="VisualPivot"]
+transform = Transform3D(0.88, 0, 0, 0, 0.88, 0, 0, 0, 0.88, 0, 0, 0)
+
+[node name="PlayerApron" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0.145)
+mesh = SubResource("BoxMesh_player_apron")
+surface_material_override/0 = ExtResource("6_apron")
+
+[node name="HandCarryPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.02, 0.44)
+
+[node name="InteractionOrigin" type="Marker3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0.45)
+
+[node name="PlayerAnimationController" type="Node" parent="."]
+script = ExtResource("2_anim")
+visual_pivot_path = NodePath("../VisualPivot")
+
+[node name="InteractionDetector" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0.35)
+script = ExtResource("3_det")
+
+[node name="DetectorShape" type="CollisionShape3D" parent="InteractionDetector"]
+shape = SubResource("SphereShape3D_detect")
+
+[node name="ObjectPickup" type="Node" parent="."]
+script = ExtResource("4_pick")
+hand_attach_path = NodePath("../HandCarryPoint")
+
+[node name="InteractionManager" type="Node" parent="."]
+script = ExtResource("5_mgr")
+actor_path = NodePath("..")
+detector_path = NodePath("../InteractionDetector")
+pickup_path = NodePath("../ObjectPickup")

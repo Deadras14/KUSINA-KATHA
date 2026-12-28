@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cooking/ingredient_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+ingredient_id = &"pepper_sili"
+display_name_fil = "Siling Labuyo / Bell Pepper"
+display_name_en = "Chili & Pepper"
+category = &"vegetable"
+unit_label = "pack"
+market_cost_centavos = 5000
+shelf_life_days = 5
+requires_washing = true
+requires_chopping = true
+raw_model_path = "res://assets/ingredients/kenney/pepper.glb"
+chopped_model_path = "res://assets/ingredients/kenney/paprika-slice.glb"
+cooked_model_path = "res://assets/ingredients/kenney/paprika.glb"
+icon_path = "res://assets/icons/ingredients/pepper.png"

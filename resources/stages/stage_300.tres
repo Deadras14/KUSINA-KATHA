@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="StageDefinitionResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/stage_definition_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+stage_number = 300
+arc_index = 2
+stage_title = "Pangarap na Kainan — Grand Fiesta Finale"
+objective_summary = "Ipagdiwang ang tagumpay ng Kusina Katha sa 42 masayang suki!"
+required_orders = 42
+target_earnings_centavos = 910000
+star_2_earnings_centavos = 1100000
+star_3_earnings_centavos = 1320000
+min_avg_food_quality = 0.85
+min_customer_satisfaction = 0.86
+completion_reward_centavos = 500000
+featured_recipe_ids = PackedStringArray("adobo_manok_baboy", "sinigang_na_baboy", "beef_bulalo", "sizzling_sisig", "bicol_express")
+unlock_recipe_ids = PackedStringArray()
+unlock_upgrade_ids = PackedStringArray()

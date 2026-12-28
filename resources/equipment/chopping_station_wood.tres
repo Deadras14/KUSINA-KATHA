@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EquipmentResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrades/equipment_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+equipment_id = &"chopping_station_wood"
+display_name = "Sangkalang Kahoy & Knife Block"
+station_type = 1
+tier = 1
+purchase_cost_centavos = 120000
+speed_multiplier = 1.15
+quality_bonus = 0.05
+daily_electricity_centavos = 0
+daily_lpg_centavos = 0
+unlock_stage = 1
+model_path = "res://assets/kitchen/quaternius_sushi/Environment_CuttingTable.gltf"
+icon_path = "res://assets/icons/kitchen/cutting-board.png"
