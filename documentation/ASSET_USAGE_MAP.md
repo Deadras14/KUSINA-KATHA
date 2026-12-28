@@ -934,3 +934,13 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 | Custom Procedural 3D Cash Register, Sliding Drawer, Bill & Coin Meshes | `res://scenes/economy/Cash_Register.tscn`, `Cash_Drawer.tscn`, `Cash_Bill.tscn`, `Cash_Coin.tscn` | `Karinderya_Main.tscn` serving counter (`Interactable_CashRegister`) | Integrated & Active |
 | Stainless Material (`mat_stainless_tray.tres`) & UI Theme (`kusina_katha_theme.tres`) | `res://assets/materials/karinderya/`, `res://assets/ui/` | `Cash_Register.tscn`, `Cash_Register_UI.tscn`, `Receipt_UI.tscn`, `Daily_Accounting_UI.tscn` | Integrated & Active |
 | Register Chime & UI Tap SFX (`register_chime.wav`, `ui_tap.wav`) | `res://assets/audio/sfx/`, `res://assets/audio/ui/` | `PaymentProcessor`, `CashRegisterUI`, `DailyAccountingUI` | Integrated & Active |
+
+
+---
+
+## Phase 7 Asset Integrations (Business Management Dashboard)
+
+| Asset / Resource | Location | Phase 7 Target Scene / System | Status |
+|---|---|---|---|
+| Kusina Katha UI Theme (`kusina_katha_theme.tres`) & Audio (`ui_tap.wav`, `register_chime.wav`) | `res://assets/ui/`, `res://assets/audio/` | `Business_Management_UI.tscn` (9-tab dashboard) | Integrated & Active |
+| Existing Phase 1 Kitchen Appliances (Fridge, Stove, Rice Cooker, Capiz Lamps, Glass Display) | `res://scenes/restaurant/Karinderya_Main.tscn` | Linked to `ElectricityManager`, `LPGManager`, and `MaintenanceManager` | Integrated & Active |

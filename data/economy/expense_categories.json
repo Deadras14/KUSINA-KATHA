@@ -1,0 +1,58 @@
+{
+  "supplies": [
+    {
+      "id": "dishwashing_liquid",
+      "name": "Dishwashing Liquid (500mL)",
+      "unit": "uses",
+      "starting_qty": 40,
+      "pack_qty": 40,
+      "pack_cost_centavos": 8500,
+      "low_threshold": 8
+    },
+    {
+      "id": "cleaning_materials",
+      "name": "Floor & Counter Sanitizer",
+      "unit": "uses",
+      "starting_qty": 25,
+      "pack_qty": 25,
+      "pack_cost_centavos": 11000,
+      "low_threshold": 5
+    },
+    {
+      "id": "trash_bags",
+      "name": "Heavy-Duty Trash Bags",
+      "unit": "pcs",
+      "starting_qty": 30,
+      "pack_qty": 30,
+      "pack_cost_centavos": 7500,
+      "low_threshold": 6
+    },
+    {
+      "id": "paper_packaging",
+      "name": "Kraft Paper Takeaway Bags",
+      "unit": "pcs",
+      "starting_qty": 40,
+      "pack_qty": 50,
+      "pack_cost_centavos": 12000,
+      "low_threshold": 10
+    },
+    {
+      "id": "takeaway_containers",
+      "name": "Microwavable Ulam Containers",
+      "unit": "pcs",
+      "starting_qty": 35,
+      "pack_qty": 50,
+      "pack_cost_centavos": 19500,
+      "low_threshold": 10
+    },
+    {
+      "id": "tissue",
+      "name": "Table Napkin Packs",
+      "unit": "uses",
+      "starting_qty": 50,
+      "pack_qty": 50,
+      "pack_cost_centavos": 6500,
+      "low_threshold": 10
+    }
+  ]
+}

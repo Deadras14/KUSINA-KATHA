@@ -1,0 +1,24 @@
+{
+  "bill_types": [
+    {
+      "category": "electricity",
+      "label": "Electricity Utility Bill",
+      "cycle_days": 30
+    },
+    {
+      "category": "water",
+      "label": "Water Utility Bill",
+      "cycle_days": 30
+    },
+    {
+      "category": "rent",
+      "label": "Karinderya Stall Rent",
+      "cycle_days": 30
+    },
+    {
+      "category": "payroll",
+      "label": "Employee Payroll",
+      "cycle_days": 15
+    }
+  ]
+}

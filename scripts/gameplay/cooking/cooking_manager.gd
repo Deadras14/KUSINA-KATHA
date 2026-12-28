@@ -102,6 +102,8 @@ func perform_action(action_code: String) -> Dictionary:
 
 	match action_code:
 		"WASH":
+			if BusinessFinance != null:
+				BusinessFinance.water.record_activity("vegetable_washing", 1)
 			prep.prepare_all_of_kind("WASH")
 			AudioManager.play_ui_tap()
 		"CHOP":

@@ -1,0 +1,74 @@
+{
+  "appliances": [
+    {
+      "id": "refrigerator",
+      "name": "Karinderya Refrigerator",
+      "watts": 150.0,
+      "default_on": true,
+      "essential": true,
+      "upgrade_name": "Inverter Energy-Saver Fridge",
+      "upgrade_watts": 95.0,
+      "upgrade_cost_centavos": 450000
+    },
+    {
+      "id": "freezer",
+      "name": "Chest Freezer",
+      "watts": 180.0,
+      "default_on": true,
+      "essential": true,
+      "upgrade_name": "Eco Chest Freezer",
+      "upgrade_watts": 115.0,
+      "upgrade_cost_centavos": 480000
+    },
+    {
+      "id": "rice_cooker",
+      "name": "Commercial Rice Cooker",
+      "watts": 400.0,
+      "default_on": false,
+      "essential": false,
+      "upgrade_name": "Insulated Quick Rice Cooker",
+      "upgrade_watts": 280.0,
+      "upgrade_cost_centavos": 220000
+    },
+    {
+      "id": "electric_fan",
+      "name": "Dining Wall Electric Fan",
+      "watts": 60.0,
+      "default_on": true,
+      "essential": false,
+      "upgrade_name": "DC Brushless Stand Fan",
+      "upgrade_watts": 32.0,
+      "upgrade_cost_centavos": 120000
+    },
+    {
+      "id": "dining_lights",
+      "name": "Capiz LED Dining Lights",
+      "watts": 36.0,
+      "default_on": true,
+      "essential": false,
+      "upgrade_name": "High-Efficiency Warm LEDs",
+      "upgrade_watts": 20.0,
+      "upgrade_cost_centavos": 95000
+    },
+    {
+      "id": "display_light",
+      "name": "Glass Display Cabinet Light",
+      "watts": 24.0,
+      "default_on": true,
+      "essential": false,
+      "upgrade_name": "Low-Watt Showcase LED Strip",
+      "upgrade_watts": 12.0,
+      "upgrade_cost_centavos": 75000
+    },
+    {
+      "id": "water_dispenser",
+      "name": "Counter Water Dispenser",
+      "watts": 120.0,
+      "default_on": false,
+      "essential": false,
+      "upgrade_name": "Eco Thermal Water Dispenser",
+      "upgrade_watts": 70.0,
+      "upgrade_cost_centavos": 160000
+    }
+  ]
+}

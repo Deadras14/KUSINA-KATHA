@@ -179,6 +179,9 @@ func serve_order(order: CustomerOrder) -> Dictionary:
 
 	order.served_quality_score = int(round(float(total_qual) / float(maxi(1, count_q))))
 	order.status = CustomerOrder.OrderStatus.SERVED
+	if BusinessFinance != null and order.order_type == CustomerOrder.OrderType.TAKEAWAY:
+		BusinessFinance.consume_supply("takeaway_containers", 1)
+		BusinessFinance.consume_supply("paper_packaging", 1)
 	AudioManager.play_cue(&"service_bell", &"SFX")
 	menu_stock_changed.emit()
 	order_served.emit(order)

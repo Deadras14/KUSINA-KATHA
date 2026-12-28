@@ -1,0 +1,52 @@
+{
+  "equipment": [
+    {
+      "id": "refrigerator",
+      "name": "Karinderya Refrigerator",
+      "condition": 100.0,
+      "wear_per_day": 2.2,
+      "full_repair_cost_centavos": 120000,
+      "linked_system": "cold_storage"
+    },
+    {
+      "id": "freezer",
+      "name": "Chest Freezer",
+      "condition": 100.0,
+      "wear_per_day": 1.8,
+      "full_repair_cost_centavos": 135000,
+      "linked_system": "frozen_storage"
+    },
+    {
+      "id": "gas_stove",
+      "name": "4-Burner LPG Gas Stove",
+      "condition": 100.0,
+      "wear_per_use": 1.5,
+      "full_repair_cost_centavos": 95000,
+      "linked_system": "cooking_stove"
+    },
+    {
+      "id": "rice_cooker",
+      "name": "Commercial Rice Cooker",
+      "condition": 100.0,
+      "wear_per_use": 1.0,
+      "full_repair_cost_centavos": 65000,
+      "linked_system": "cooking_rice"
+    },
+    {
+      "id": "dining_furniture",
+      "name": "Dining Tables & Chairs",
+      "condition": 100.0,
+      "wear_per_day": 1.2,
+      "full_repair_cost_centavos": 80000,
+      "linked_system": "dining_hall"
+    },
+    {
+      "id": "lighting",
+      "name": "Interior & Capiz Lighting",
+      "condition": 100.0,
+      "wear_per_day": 1.0,
+      "full_repair_cost_centavos": 45000,
+      "linked_system": "lighting"
+    }
+  ]
+}

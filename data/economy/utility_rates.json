@@ -1,0 +1,47 @@
+{
+  "electricity_tariff_centavos_per_kwh": 1200,
+  "water_tariff_centavos_per_cubic_meter": 4500,
+  "water_actions_liters": {
+    "handwashing": 2.5,
+    "vegetable_washing": 8.0,
+    "meat_washing": 10.0,
+    "dishwashing": 15.0,
+    "floor_cleaning": 20.0,
+    "general_cleaning": 12.0
+  },
+  "lpg_refill_11kg_centavos": 95000,
+  "monthly_rent_centavos": 1050000,
+  "rent_cycle_days": 30,
+  "rent_grace_days": 5,
+  "operating_schedule": {
+    "prep_hour": 6.0,
+    "open_hour": 7.0,
+    "lunch_rush_hour": 11.0,
+    "afternoon_hour": 14.0,
+    "dinner_hour": 17.0,
+    "close_hour": 21.0
+  },
+  "difficulty_profiles": {
+    "relaxed": {
+      "label": "Relaxed",
+      "utility_multiplier": 0.75,
+      "wear_multiplier": 0.70,
+      "rent_multiplier": 0.80,
+      "grace_days": 7
+    },
+    "standard": {
+      "label": "Standard",
+      "utility_multiplier": 1.0,
+      "wear_multiplier": 1.0,
+      "rent_multiplier": 1.0,
+      "grace_days": 5
+    },
+    "business_challenge": {
+      "label": "Business Challenge",
+      "utility_multiplier": 1.25,
+      "wear_multiplier": 1.25,
+      "rent_multiplier": 1.15,
+      "grace_days": 3
+    }
+  }
+}

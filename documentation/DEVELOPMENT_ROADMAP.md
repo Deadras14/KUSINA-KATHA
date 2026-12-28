@@ -44,3 +44,10 @@
 - Implemented `CurrencyManager`, `ChangeCalculator`, `CashDrawerController`, `TransactionManager`, `ReceiptManager`, `DailyAccountingManager`, and `PaymentProcessor` autoload.
 - Built 3D `Cash_Register.tscn`, `Cash_Drawer.tscn`, `Cash_Bill.tscn`, `Cash_Coin.tscn` and placed on the Karinderya serving counter with `Interactable.Category.CASH_REGISTER`.
 - Built `Cash_Register_UI.tscn`, `Receipt_UI.tscn`, and `Daily_Accounting_UI.tscn` integrated with Phase 5 orders and Save v5.
+
+
+---
+
+## Phase 7 — Restaurant Operating Expenses, Utilities, Profit & Loss and Business Management (COMPLETED)
+- Implemented `BusinessFinance` autoload orchestrating `ElectricityManager`, `WaterManager`, `LPGManager`, `RentManager`, `EmployeePayrollManager`, `MaintenanceManager`, and `ProfitLossManager`.
+- Built unified 9-tab `Business_Management_UI.tscn` connected to `BtnUpgrade` in `Restaurant_HUD` and Save v6.

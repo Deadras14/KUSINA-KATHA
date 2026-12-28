@@ -85,3 +85,10 @@ res://
 ## Phase 6 Payment & Accounting Architecture
 - **Autoload Added:** `PaymentProcessor` (`res://scripts/economy/payment_processor.gd`) orchestrating `CurrencyManager`, `ChangeCalculator`, `CashDrawerController`, `TransactionManager`, `ReceiptManager`, and `DailyAccountingManager`.
 - **Save Schema:** Upgraded to `SAVE_VERSION = 5` in `res://scripts/save/save_manager.gd`, persisting physical cash drawer denomination counts, transaction ledger, receipts, and daily accounting safely across restarts.
+
+
+---
+
+## Phase 7 Operating Expenses & Business Finance Architecture
+- **Autoload Added:** `BusinessFinance` (`res://scripts/economy/business_finance_manager.gd`) connecting Phase 4 cooking (LPG, Water, COGS), Phase 5 takeaway orders (Packaging supplies), and Phase 6 revenue ledger into Daily/Weekly/Monthly Profit & Loss.
+- **Save Schema:** Upgraded to `SAVE_VERSION = 6` in `res://scripts/save/save_manager.gd`.

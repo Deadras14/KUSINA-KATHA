@@ -20,6 +20,7 @@ var _dialogue_ui: CustomerDialogueUI = null
 var _register_ui: CashRegisterUI = null
 var _receipt_ui: ReceiptUI = null
 var _accounting_ui: DailyAccountingUI = null
+var _business_ui: BusinessManagementUI = null
 
 
 func _ready() -> void:
@@ -39,6 +40,8 @@ func _ready() -> void:
 		btn_inventory.pressed.connect(func() -> void: open_inventory_modal(&"ALL"))
 	if btn_market != null:
 		btn_market.pressed.connect(func() -> void: open_market_modal(&"wet_market"))
+	if btn_upgrade != null:
+		btn_upgrade.pressed.connect(func() -> void: open_business_modal("Overview"))
 	if btn_restaurant != null:
 		btn_restaurant.button_pressed = true
 		btn_restaurant.pressed.connect(close_all_modals)
@@ -63,6 +66,7 @@ func _bind_modals_and_storage_interactables() -> void:
 		_register_ui = hud_layer.get_node_or_null("Cash_Register_UI") as CashRegisterUI
 		_receipt_ui = hud_layer.get_node_or_null("Receipt_UI") as ReceiptUI
 		_accounting_ui = hud_layer.get_node_or_null("Daily_Accounting_UI") as DailyAccountingUI
+		_business_ui = hud_layer.get_node_or_null("Business_Management_UI") as BusinessManagementUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
@@ -83,6 +87,8 @@ func _bind_modals_and_storage_interactables() -> void:
 		_register_ui.open_accounting_requested.connect(func() -> void: open_accounting_modal())
 	if _accounting_ui != null:
 		_accounting_ui.accounting_closed.connect(func() -> void: _set_player_controls(true))
+	if _business_ui != null:
+		_business_ui.business_closed.connect(func() -> void: _set_player_controls(true))
 
 	# Connect physical Refrigerator, Dry Storage Shelf, Gas Stove, Food Display, Dining Table & Cash Register!
 	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
@@ -164,6 +170,13 @@ func open_accounting_modal() -> void:
 		_set_player_controls(false)
 
 
+func open_business_modal(tab_name: String = "Overview") -> void:
+	close_all_modals()
+	if _business_ui != null:
+		_business_ui.open_dashboard(tab_name)
+		_set_player_controls(false)
+
+
 func close_all_modals() -> void:
 	if _market_ui != null:
 		_market_ui.visible = false
@@ -179,6 +192,8 @@ func close_all_modals() -> void:
 		_receipt_ui.visible = false
 	if _accounting_ui != null:
 		_accounting_ui.visible = false
+	if _business_ui != null:
+		_business_ui.visible = false
 	_set_player_controls(true)
 
 
