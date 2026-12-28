@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/customers/customer_spawner.gd" id="1_spawner"]
+[ext_resource type="PackedScene" path="res://scenes/customers/Customer_Queue.tscn" id="2_queue"]
+[ext_resource type="Script" path="res://scripts/customers/dining_table_manager.gd" id="3_table_mgr"]
+[ext_resource type="PackedScene" path="res://scenes/customers/Customer_Seat.tscn" id="4_seat"]
+
+[sub_resource type="NavigationMesh" id="NavMesh_karinderya"]
+vertices = PackedVector3Array(-4.6, 0.02, 0.75, 4.6, 0.02, 0.75, 4.6, 0.02, 4.35, -4.6, 0.02, 4.35, -1.8, 0.02, 4.35, 1.8, 0.02, 4.35, 1.8, 0.02, 6.8, -1.8, 0.02, 6.8)
+polygons = [PackedInt32Array(0, 1, 2, 3), PackedInt32Array(4, 5, 6, 7)]
+agent_radius = 0.32
+agent_height = 1.65
+
+[node name="Customer_Manager" type="Node3D"]
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavMesh_karinderya")
+
+[node name="Customer_Queue" parent="." instance=ExtResource("2_queue")]
+
+[node name="DiningTableManager" type="Node3D" parent="."]
+script = ExtResource("3_table_mgr")
+
+[node name="Seat_T1_A" parent="DiningTableManager" instance=ExtResource("4_seat")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 2.55, 0, 1.45)
+table_id = &"dining_table_1"
+seat_id = &"seat_t1_a"
+table_center_offset = Vector3(0.7, 0.82, 0)
+
+[node name="Seat_T1_B" parent="DiningTableManager" instance=ExtResource("4_seat")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 3.95, 0, 1.45)
+table_id = &"dining_table_1"
+seat_id = &"seat_t1_b"
+table_center_offset = Vector3(-0.7, 0.82, 0)
+
+[node name="Seat_T2_A" parent="DiningTableManager" instance=ExtResource("4_seat")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -4.25, 0, 2.35)
+table_id = &"dining_table_2"
+seat_id = &"seat_t2_a"
+table_center_offset = Vector3(0.7, 0.82, 0)
+
+[node name="Seat_T2_B" parent="DiningTableManager" instance=ExtResource("4_seat")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -2.85, 0, 2.35)
+table_id = &"dining_table_2"
+seat_id = &"seat_t2_b"
+table_center_offset = Vector3(-0.7, 0.82, 0)
+
+[node name="CustomerSpawner" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.2)
+script = ExtResource("1_spawner")
+max_simultaneous_customers = 6
+auto_spawn_enabled = false
+spawn_interval_sec = 12.0
+queue_manager_path = NodePath("../Customer_Queue")
+table_manager_path = NodePath("../DiningTableManager")

@@ -108,3 +108,18 @@
 - **14 Modular Cooking Scripts:** `res://scripts/gameplay/cooking/` (`cooking_manager.gd`, `cooking_station.gd`, `stove_controller.gd`, `burner_controller.gd`, `pan_controller.gd`, `pot_controller.gd`, `ingredient_preparation.gd`, `chopping_controller.gd`, `cooking_temperature.gd`, `cooking_timer.gd`, `cooking_quality.gd`, `plating_controller.gd`, `recipe_validator.gd`, `food_state_manager.gd`).
 - **10 Reusable Kitchen Scenes:** `res://scenes/kitchen/{Cooking_Station,Gas_Stove,Stove_Burner,Wok,Frying_Pan,Cooking_Pot,Cutting_Board,Kitchen_Sink,Ingredient_Preparation_Table,Plate_Station}.tscn` + mobile `res://scenes/ui/Cooking_UI.tscn`.
 - **Save System v3:** Persists LPG Gasul tank grams, unlocked recipes, completed dishes, and best quality scores per recipe.
+
+
+---
+
+## Phase 5 Update — Customer AI, Order Management, Waiting Queues & Restaurant Service
+
+- **Customer AI & Service Scenes Added/Updated:**
+  - `res://scenes/customers/Customer_Base.tscn` (upgraded to `CustomerAIAgent` 18-state FSM + `NavigationAgent3D` + 3D `PatienceIndicator3D` + `ServedMealMount`)
+  - `res://scenes/customers/Customer_Manager.tscn` (includes `NavigationRegion3D` walkable customer navmesh, `CustomerSpawner`, `Customer_Queue`, and `DiningTableManager`)
+  - `res://scenes/customers/Customer_Queue.tscn` (5 orderly `Marker3D` queue slots + `TakeawayPickupSpot`)
+  - `res://scenes/customers/Customer_Seat.tscn` (4 reusable dining seats across `DiningTable_1` and `DiningTable_2` with `TableMealMount`)
+  - `res://scenes/ui/Customer_Dialogue.tscn` (mobile-friendly Filipino/English customer dialogue, order summary, patience bar, active kitchen orders, queue/table/reputation stats, Cook & Serve actions)
+- **Customer & Order Scripts Added:** `customer_order.gd`, `customer_archetype_db.gd` (6 archetypes), `order_manager.gd` (Autoload), `customer_seat.gd`, `dining_table_manager.gd`, `queue_manager.gd`, `customer_ai_agent.gd`, `customer_spawner.gd`, `customer_dialogue_ui.gd`.
+- **Save System:** Upgraded to `SAVE_VERSION = 4` persisting restaurant reputation, customer loyalty, service statistics, display stock, and completed order history.
+- **No duplicate assets downloaded:** Reused existing Phase 1–4 Mint.gg customer `.glb` models, KayKit/Quaternius served plate/bowl meshes, dining tables/chairs, glass food display, and UI theme/audio.

@@ -1,6 +1,7 @@
-[gd_scene load_steps=120 format=3]
+[gd_scene load_steps=121 format=3]
 
 [ext_resource type="Script" path="res://scripts/gameplay/time_of_day_lighting.gd" id="script_tod"]
+[ext_resource type="PackedScene" path="res://scenes/customers/Customer_Manager.tscn" id="scn_customer_mgr"]
 [ext_resource type="Script" path="res://scripts/cooking/cooking_station_controller.gd" id="script_station"]
 [ext_resource type="PackedScene" path="res://scenes/restaurant/Restaurant_Camera.tscn" id="scn_camera"]
 [ext_resource type="PackedScene" path="res://scenes/characters/Player_Camera.tscn" id="scn_player_cam"]
@@ -927,3 +928,5 @@ target_visual_path = NodePath("..")
 
 [node name="Shape" type="CollisionShape3D" parent="PickableProps/Pickable_IngredientContainer/Interactable"]
 shape = SubResource("IntShape_Pickup")
+
+[node name="Customer_Manager" parent="." instance=ExtResource("scn_customer_mgr")]

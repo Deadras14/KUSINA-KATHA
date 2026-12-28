@@ -16,11 +16,14 @@ extends Control
 var _market_ui: SupplierMarketUI = null
 var _inventory_ui: InventoryUI = null
 var _cooking_ui: CookingUI = null
+var _dialogue_ui: CustomerDialogueUI = null
 
 
 func _ready() -> void:
 	_refresh_top_bar()
 	EventBus.wallet_balance_changed.connect(_on_wallet_changed)
+	OrderManager.order_created.connect(func(_o: CustomerOrder) -> void: _refresh_top_bar())
+	OrderManager.orders_changed.connect(_refresh_top_bar)
 
 	var main_buttons: Array[Button] = [btn_inventory, btn_restaurant, btn_upgrade, btn_market, btn_settings]
 	for b: Button in main_buttons:
@@ -53,6 +56,7 @@ func _bind_modals_and_storage_interactables() -> void:
 		_market_ui = hud_layer.get_node_or_null("Supplier_Market") as SupplierMarketUI
 		_inventory_ui = hud_layer.get_node_or_null("Inventory_UI") as InventoryUI
 		_cooking_ui = hud_layer.get_node_or_null("Cooking_UI") as CookingUI
+		_dialogue_ui = hud_layer.get_node_or_null("Customer_Dialogue") as CustomerDialogueUI
 
 	if _market_ui != null:
 		_market_ui.market_closed.connect(func() -> void: _set_player_controls(true))
@@ -61,8 +65,11 @@ func _bind_modals_and_storage_interactables() -> void:
 		_inventory_ui.open_market_requested.connect(func() -> void: open_market_modal(&"wet_market"))
 	if _cooking_ui != null:
 		_cooking_ui.cooking_closed.connect(func() -> void: _set_player_controls(true))
+	if _dialogue_ui != null:
+		_dialogue_ui.dialogue_closed.connect(func() -> void: _set_player_controls(true))
+		_dialogue_ui.cook_order_requested.connect(func(rid: String) -> void: open_cooking_modal(rid))
 
-	# Connect physical Refrigerator, Dry Storage Shelf, and Gas Stove interactables!
+	# Connect physical Refrigerator, Dry Storage Shelf, Gas Stove, Food Display & Dining Table interactables!
 	for node: Node in get_tree().get_nodes_in_group(&"interactables"):
 		if node is Interactable:
 			var inter: Interactable = node as Interactable
@@ -77,6 +84,10 @@ func _bind_modals_and_storage_interactables() -> void:
 			elif inter.category == Interactable.Category.STOVE:
 				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
 					open_cooking_modal("chicken_adobo")
+				)
+			elif inter.category == Interactable.Category.FOOD_DISPLAY or inter.category == Interactable.Category.DINING_TABLE:
+				inter.interacted.connect(func(_actor: Node3D, _i: Interactable) -> void:
+					open_dialogue_modal()
 				)
 
 
@@ -101,8 +112,22 @@ func open_cooking_modal(recipe_id: String = "chicken_adobo") -> void:
 		_market_ui.visible = false
 	if _inventory_ui != null:
 		_inventory_ui.visible = false
+	if _dialogue_ui != null:
+		_dialogue_ui.visible = false
 	if _cooking_ui != null:
 		_cooking_ui.open_cooking(recipe_id)
+		_set_player_controls(false)
+
+
+func open_dialogue_modal(agent: CustomerAIAgent = null) -> void:
+	if _market_ui != null:
+		_market_ui.visible = false
+	if _inventory_ui != null:
+		_inventory_ui.visible = false
+	if _cooking_ui != null:
+		_cooking_ui.visible = false
+	if _dialogue_ui != null:
+		_dialogue_ui.open_for_customer(agent)
 		_set_player_controls(false)
 
 
@@ -113,6 +138,8 @@ func close_all_modals() -> void:
 		_inventory_ui.visible = false
 	if _cooking_ui != null:
 		_cooking_ui.visible = false
+	if _dialogue_ui != null:
+		_dialogue_ui.visible = false
 	_set_player_controls(true)
 
 

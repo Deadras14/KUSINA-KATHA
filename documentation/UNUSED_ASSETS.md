@@ -49,3 +49,11 @@ To keep mobile APK/IPA bundle sizes lean and prevent duplicate GPU imports in Go
 ## Phase 4 Culinary Visual & Animation Honesty Notes
 - **Cooking Animations:** Rigged Quaternius characters play native `Chop_Loop`, `Pan_Loop`, and `Assembly_Loop` animations; static Mint anime player models use procedural interaction motion + knife/vessel tween animations until humanoid skeletons are added.
 - **Dish Visuals:** All 20 recipes map to distinct compatible CC0 3D models (`food_stew`, `bowl-soup`, `bowl-broth`, `turkey`, `egg-cooked`, `Food_Gyoza`, `Food_Ramen`, `salad`, `pan-stew`, `rice-ball`, `Steak_burned.fbx`). Bespoke hero meshes for regional dishes like *Pinakbet*, *Ginisang Ampalaya*, and *Paksiw na Bangus* remain slated for future art polish.
+
+
+---
+
+## Phase 5 Notes on Unintegrated / Missing Animations
+
+- **Seated & Eating Skeletal Animations:** As audited in Phases 0–4, the 17 Mint.gg anime human `.glb` models have `0` embedded skeleton bones/clips. Therefore, `CustomerAIAgent` uses clean procedural posture offsets (seated height adjustment facing the table, subtle rhythmic eating/nodding motion, and visible 3D served meal on `TableMealMount`) rather than attaching incompatible skeletons. Quaternius animal rigs retain their 30-clip `AnimationLibrary` where used.
+- **Original Archives:** Still preserved untouched in `res://assets/_archives/`.

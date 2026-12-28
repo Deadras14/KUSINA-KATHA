@@ -910,3 +910,16 @@ Every single one of the **844 usable extracted assets** is mapped below to its e
 | 3D Chopped & Cooked Food States | `food_ingredient_carrot_chopped`, `tomato-slice`, `food_ingredient_onion_chopped`, `food_ingredient_potato_chopped`, `food_ingredient_lettuce_chopped`, `food_ingredient_steak_pieces`, `Steak_burned.fbx`, `food_stew`, `bowl-soup`, `turkey`, `Food_Gyoza`, `rice-ball` | `ChoppingController`, `FoodStateManager`, `PlatingController` | Active |
 | Mobile Cooking VFX | `CPUParticles3D` Steam, Boiling, Frying Sizzle, Overheat Smoke + Glowing LPG Burner Flame Torus | `Cooking_Pot`, `Frying_Pan`, `Wok`, `Stove_Burner` | Active |
 | Mobile Cooking UI | `res://scenes/ui/Cooking_UI.tscn` (`cooking_ui.gd`) | `Main.tscn` (wired to `Interactable_GasStove`) | Active |
+
+
+---
+
+## Phase 5 Asset Integrations (Customer AI, Queues, Dining & Service)
+
+| Asset / Resource | Location | Phase 5 Target Scene / System | Status |
+|---|---|---|---|
+| Mint.gg Anime Customer Models (`AdultMale`, `AdultFemale`, `ElderlyMale`, `ElderlyFemale`, `YoungCustomer`, `DeliveryRider`) | `res://assets/characters/mint/` | `Customer_Base.tscn` via `CustomerArchetypeDB` & `CustomerSpawner` (6 archetypes) | Integrated & Active |
+| KayKit Dining Chairs & Tables (`chair_A.gltf`, `DiningTable_1/2`) | `res://scenes/restaurant/Karinderya_Main.tscn` | Mapped to 4 `Customer_Seat.tscn` nodes under `DiningTableManager` | Integrated & Active |
+| Served Meal 3D Props (`plate.glb`, `bowl.glb`, `food_dish_*.glb`) | `res://assets/kitchen/kenney/` & `res://assets/food/` | Mounted on `Customer_Base/ServedMealMount` and `Customer_Seat/TableMealMount` during Receiving & Eating | Integrated & Active |
+| Glass Food Display (`Food_Display_Cabinet.tscn`) | `res://scenes/restaurant/Food_Display_Cabinet.tscn` | Connected to `OrderManager.display_menu_stock` & `Interactable_FoodDisplay` -> `Customer_Dialogue.tscn` | Integrated & Active |
+| Kusina Katha UI Theme (`kusina_katha_theme.tres`) & UI Tap Audio | `res://assets/ui/`, `res://assets/audio/` | `Customer_Dialogue.tscn` (`CustomerDialogueUI`) | Integrated & Active |
