@@ -1,0 +1,5 @@
+# PHASE 8.9 — BUG REPORT (PRE-IMPLEMENTATION)
+
+1. **Default Characters Changed to Rabbits/Pandas in Phase 8.5:** User explicitly requested their actual Mint.gg anime human character models (`res://assets/characters/mint/*.glb`) for Player and Customers, not bunny characters. -> **Fixed in Phase 8.9** across `PlayerController`, `CustomerCharacterController`, `CharacterCustomizationUI`, and `StreetTrafficController`.
+2. **No Dedicated Rice Cooker / Rice Scooping Portion Tracking:** Steamed rice was previously cooked only as a generic pot recipe without a rice-cooker batch & scoop-per-serving counter. -> **Fixed in Phase 8.9** via `RiceServingManager` (`measure -> wash -> add_water -> start_cooker -> scoop_serving`).
+3. **No End-of-Day Closing Routine / Cleaning Score / Streaks / Optional Pet:** Tables flagged `needs_cleaning` had no interactive closing cleanup routine or cleanliness impact on satisfaction. -> **Fixed in Phase 8.9** via `DailyRoutineManager`, `RestaurantPetController`, and `End_Of_Day_Summary_UI.tscn`.

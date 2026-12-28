@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3]
+[gd_scene load_steps=16 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/restaurant/Karinderya_Main.tscn" id="1_world"]
 [ext_resource type="PackedScene" path="res://scenes/ui/Restaurant_HUD.tscn" id="2_hud"]
@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" path="res://scenes/ui/Developer_Debug_HUD.tscn" id="12_dbg"]
 [ext_resource type="PackedScene" path="res://scenes/ui/economy/Utang_Ledger_UI.tscn" id="13_utang"]
 [ext_resource type="PackedScene" path="res://scenes/ui/Character_Customization_UI.tscn" id="14_custom"]
+[ext_resource type="PackedScene" path="res://scenes/ui/Karinderya_Daily_Ops_UI.tscn" id="15_ops"]
 
 [node name="Main" type="Node"]
 
@@ -57,4 +58,7 @@ visible = false
 visible = false
 
 [node name="Character_Customization_UI" parent="HUDLayer" instance=ExtResource("14_custom")]
+visible = false
+
+[node name="Karinderya_Daily_Ops_UI" parent="HUDLayer" instance=ExtResource("15_ops")]
 visible = false

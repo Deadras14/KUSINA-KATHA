@@ -6,8 +6,8 @@ extends Node3D
 
 const TRUCK_MODEL: String = "res://assets/environment/quaternius_sushi/Truck.gltf"
 const PED_MODELS: Array[String] = [
-	"res://assets/characters/quaternius_normal/Rabbit_Green.gltf",
-	"res://assets/characters/quaternius_normal/Rabbit_Bald.gltf",
+	"res://assets/characters/mint/anime-gamer-boy.glb",
+	"res://assets/characters/mint/anime-girl-in-casual-clothes.glb",
 ]
 const SHARED_ANIM_LIB: String = "res://assets/animations/quaternius_restaurant_anims.tres"
 
@@ -46,7 +46,8 @@ func _spawn_bounded_street_life() -> void:
 			var ps: PackedScene = load(PED_MODELS[j]) as PackedScene
 			if ps != null:
 				var inst: Node3D = ps.instantiate() as Node3D
-				inst.scale = Vector3.ONE * 0.43
+				inst.scale = Vector3.ONE * 0.85
+				inst.position.y = 0.82
 				p_root.add_child(inst)
 				var ap: AnimationPlayer = _find_ap(inst)
 				if ap != null and ResourceLoader.exists(SHARED_ANIM_LIB):

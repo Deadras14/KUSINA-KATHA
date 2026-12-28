@@ -37,7 +37,7 @@ const RIGGED_MALE_CHEFS: Array[String] = [
 @export_group("Appearance & Customization")
 @export var gender_variant: GenderVariant = GenderVariant.FEMALE
 @export_range(0, 2) var style_index: int = 0
-@export var use_rigged_skeletal_chef: bool = true
+@export var use_rigged_skeletal_chef: bool = false
 @export var show_apron: bool = true
 @export var apron_color: Color = Color(0.84, 0.36, 0.16, 1.0)
 

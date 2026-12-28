@@ -10,12 +10,12 @@ const TABS: PackedStringArray = ["Ikaw", "Buhok", "Damit", "Dagdag"]
 
 const CATALOG: Dictionary = {
 	"Ikaw": [
-		{"id": "ikaw_ate_pink", "name": "Ate Pink Chef", "gender": 0, "style": 0, "price": 0},
-		{"id": "ikaw_ate_blond", "name": "Ate Blond Chef", "gender": 0, "style": 1, "price": 15000},
-		{"id": "ikaw_ate_purple", "name": "Ate Ube Chef", "gender": 0, "style": 2, "price": 20000},
-		{"id": "ikaw_kuya_panda", "name": "Kuya Panda Chef", "gender": 1, "style": 0, "price": 0},
-		{"id": "ikaw_kuya_cyan", "name": "Kuya Cyan Chef", "gender": 1, "style": 1, "price": 15000},
-		{"id": "ikaw_kuya_green", "name": "Kuya Pandan Chef", "gender": 1, "style": 2, "price": 20000},
+		{"id": "ikaw_ate_pink", "name": "Ate Katha (Classic)", "gender": 0, "style": 0, "price": 0},
+		{"id": "ikaw_ate_blond", "name": "Ate Morenang Chef", "gender": 0, "style": 1, "price": 15000},
+		{"id": "ikaw_ate_purple", "name": "Ate Pink Hair", "gender": 0, "style": 2, "price": 20000},
+		{"id": "ikaw_kuya_panda", "name": "Kuya Marco (Classic)", "gender": 1, "style": 0, "price": 0},
+		{"id": "ikaw_kuya_cyan", "name": "Kuya Hoodie Style", "gender": 1, "style": 1, "price": 15000},
+		{"id": "ikaw_kuya_green", "name": "Kuya Moreno Style", "gender": 1, "style": 2, "price": 20000},
 	],
 	"Buhok": [
 		{"id": "buhok_classic", "name": "Classic Chef Hat", "price": 0},
@@ -202,13 +202,14 @@ func _rebuild_3d_preview() -> void:
 	var ikaw_item: Dictionary = _find_item("Ikaw", ikaw_id)
 	var gender: int = int(ikaw_item.get("gender", 0))
 	var style: int = int(ikaw_item.get("style", 0))
-	var pool: Array[String] = PlayerController.RIGGED_FEMALE_CHEFS if gender == 0 else PlayerController.RIGGED_MALE_CHEFS
+	var pool: Array[String] = PlayerController.FEMALE_MODELS if gender == 0 else PlayerController.MALE_MODELS
 	var mpath: String = pool[clampi(style, 0, pool.size() - 1)]
 	if ResourceLoader.exists(mpath):
 		var ps: PackedScene = load(mpath) as PackedScene
 		if ps != null:
 			var inst: Node3D = ps.instantiate() as Node3D
-			inst.scale = Vector3.ONE * 0.48
+			inst.scale = Vector3.ONE * 0.88
+			inst.position.y = 0.85
 			preview_mount.add_child(inst)
 			preview_mount.rotation.y = _preview_yaw
 

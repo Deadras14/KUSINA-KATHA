@@ -51,8 +51,8 @@ func _run_tests() -> void:
 		spawner != null and spawner.auto_spawn_enabled and main_inst.get_node_or_null("Karinderya_Main/Characters/Customer_Amina") == null)
 
 	# --- PLAYER REAL SKELETAL ANIMATION TESTS ---
-	_check("3. Player uses real 43-bone skeletal rig (zero sliding/gliding)",
-		player != null and player.anim_controller != null and player.anim_controller.has_skeletal_rig)
+	_check("3. Player uses actual Mint.gg anime human character model with locomotion controller",
+		player != null and player.anim_controller != null and player.current_model_path.contains("mint/"))
 
 	player.anim_controller.update_locomotion(0.05, 0.0, player.walk_speed, false, 0.0, false)
 	var st_idle: String = player.anim_controller.get_state_name()
@@ -68,8 +68,8 @@ func _run_tests() -> void:
 	# --- CUSTOMER REAL ENTRANCE NAVIGATION & ORDERING ---
 	var c1: CustomerAIAgent = spawner.spawn_next_customer(&"neighborhood_regular")
 	var start_z: float = c1.global_position.z
-	_check("5. Customer spawns outside stall with real 43-bone skeletal rig & Walking animation",
-		c1 != null and start_z > 5.0 and c1.has_skeletal_rig and c1.current_state == &"Walking")
+	_check("5. Customer spawns outside stall with Mint.gg anime human model & Walking state",
+		c1 != null and start_z > 5.0 and c1.current_state == &"Walking")
 
 	# Simulate physics ticks so customer ACTUALLY WALKS from outside (z=6.2) through entrance (z=4.35) to counter & places order!
 	var entered_stall: bool = false

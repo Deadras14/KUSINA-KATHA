@@ -3,7 +3,7 @@ extends Node
 ## atomic write-then-rename persistence, and automatic `.bak` fallback recovery.
 ## Core gameplay requires zero network connectivity; optional cloud sync hooks can wrap `export_bundle()`.
 
-const SAVE_VERSION: int = 8
+const SAVE_VERSION: int = 9
 const SAVE_DIR: String = "user://saves"
 const INTEGRITY_SALT: String = "kusina_katha_buhay_karinderya_v1"
 
@@ -62,6 +62,10 @@ func save_slot(slot_index: int = active_slot) -> bool:
 		current_state["building"] = RestaurantBuilding.serialize_state()
 	if UtangSukiManager != null:
 		current_state["utang_suki"] = UtangSukiManager.serialize_state()
+	if RiceServingManager != null:
+		current_state["rice_cooker"] = RiceServingManager.serialize_state()
+	if DailyRoutine != null:
+		current_state["daily_routine"] = DailyRoutine.serialize_state()
 
 	var payload_json: String = JSON.stringify(current_state, "", true)
 	var normalized_payload: Variant = JSON.parse_string(payload_json)
@@ -126,6 +130,10 @@ func load_slot(slot_index: int = active_slot) -> bool:
 		RestaurantBuilding.deserialize_state(current_state["building"])
 	if UtangSukiManager != null and current_state.has("utang_suki") and current_state["utang_suki"] is Dictionary:
 		UtangSukiManager.deserialize_state(current_state["utang_suki"])
+	if RiceServingManager != null and current_state.has("rice_cooker") and current_state["rice_cooker"] is Dictionary:
+		RiceServingManager.deserialize_state(current_state["rice_cooker"])
+	if DailyRoutine != null and current_state.has("daily_routine") and current_state["daily_routine"] is Dictionary:
+		DailyRoutine.deserialize_state(current_state["daily_routine"])
 	EventBus.save_loaded.emit(active_slot, int(current_state.get("save_version", SAVE_VERSION)))
 	return true
 

@@ -3,20 +3,20 @@ extends CharacterBody3D
 ## Reusable customer character foundation supporting diverse Filipino neighborhood archetypes:
 ## Adult Male, Adult Female, Elderly Male, Elderly Female, Young Customer, Office Workers, Nurse.
 
-## All customer archetypes now use fully rigged 43-bone skeletal models (Phase 8.5)
-## so every customer plays real Walk, Idle, Talking (Yes), Waving, Sitting & Eating skeletal animations!
+## Restored to the user's actual Mint.gg anime human character models (Phase 8.9 Part 2)
+## preserving original faces, hairstyles, clothing, textures, and proportions!
 const ARCHETYPE_MODELS: Dictionary = {
-	"AdultFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Pink.gltf", "scale": 0.44, "rigged": true},
-	"AdultMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Cyan.gltf", "scale": 0.44, "rigged": true},
-	"ElderlyMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Grey.gltf", "scale": 0.44, "rigged": true},
-	"ElderlyFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Purple.gltf", "scale": 0.43, "rigged": true},
-	"YoungCustomer": {"path": "res://assets/characters/quaternius_normal/Rabbit_Green.gltf", "scale": 0.41, "rigged": true},
-	"OfficeFemale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Blond.gltf", "scale": 0.44, "rigged": true},
-	"OfficeMale": {"path": "res://assets/characters/quaternius_normal/Rabbit_Bald.gltf", "scale": 0.44, "rigged": true},
-	"Nurse": {"path": "res://assets/characters/quaternius_normal/Rabbit_Pink.gltf", "scale": 0.44, "rigged": true},
-	"VarsityYouth": {"path": "res://assets/characters/quaternius_normal/Panda.gltf", "scale": 0.44, "rigged": true},
-	"GamerGirl": {"path": "res://assets/characters/quaternius_normal/Rabbit_Purple.gltf", "scale": 0.43, "rigged": true},
-	"GamerBoy": {"path": "res://assets/characters/quaternius_normal/Rabbit_Green.gltf", "scale": 0.43, "rigged": true},
+	"AdultFemale": {"path": "res://assets/characters/mint/anime-girl-in-hijab.glb", "scale": 0.86, "rigged": false},
+	"AdultMale": {"path": "res://assets/characters/mint/anime-boy-in-hoodie.glb", "scale": 0.88, "rigged": false},
+	"ElderlyMale": {"path": "res://assets/characters/mint/anime-man-in-business-suit.glb", "scale": 0.89, "rigged": false},
+	"ElderlyFemale": {"path": "res://assets/characters/mint/anime-girl-in-casual-clothes.glb", "scale": 0.85, "rigged": false},
+	"YoungCustomer": {"path": "res://assets/characters/mint/anime-schoolboy-in-blazer-uniform.glb", "scale": 0.82, "rigged": false},
+	"OfficeFemale": {"path": "res://assets/characters/mint/anime-woman-in-business-suit.glb", "scale": 0.87, "rigged": false},
+	"OfficeMale": {"path": "res://assets/characters/mint/anime-man-in-business-suit.glb", "scale": 0.90, "rigged": false},
+	"Nurse": {"path": "res://assets/characters/mint/anime-nurse-character.glb", "scale": 0.86, "rigged": false},
+	"VarsityYouth": {"path": "res://assets/characters/mint/anime-basketball-player.glb", "scale": 0.90, "rigged": false},
+	"GamerGirl": {"path": "res://assets/characters/mint/anime-gamer-girl.glb", "scale": 0.85, "rigged": false},
+	"GamerBoy": {"path": "res://assets/characters/mint/anime-gamer-boy.glb", "scale": 0.86, "rigged": false},
 }
 
 const SHARED_ANIM_LIB_PATH: String = "res://assets/animations/quaternius_restaurant_anims.tres"
@@ -93,11 +93,32 @@ func play_customer_state(state_name: StringName) -> void:
 			_rig_anim_player.play(target, 0.16)
 
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	if has_skeletal_rig or visual_pivot == null:
 		return
-	var t: float = (Time.get_ticks_msec() * 0.0020) + _phase
-	visual_pivot.scale = Vector3(1.0, 1.0 + sin(t) * 0.008, 1.0)
+	var t: float = (Time.get_ticks_msec() * 0.0024) + _phase
+	var target_y: float = 0.0
+	var target_pitch: float = 0.0
+	var target_roll: float = 0.0
+	var target_scale: Vector3 = Vector3(1.0, 1.0 + sin(t) * 0.008, 1.0)
+	if current_state == &"Walking":
+		var stride: float = (Time.get_ticks_msec() * 0.011) + _phase
+		target_y = absf(sin(stride)) * 0.055
+		target_pitch = 0.08
+		target_roll = sin(stride) * 0.055
+	elif current_state == &"Sitting":
+		target_y = -0.22
+	elif current_state == &"Eating":
+		var eat_t: float = (Time.get_ticks_msec() * 0.0065) + _phase
+		target_y = -0.22
+		target_pitch = 0.14 + sin(eat_t) * 0.06
+	elif current_state == &"Talking":
+		target_pitch = sin(t * 2.2) * 0.04
+	var w: float = clampf(delta * 10.0, 0.0, 1.0)
+	visual_pivot.position.y = lerpf(visual_pivot.position.y, target_y, w)
+	visual_pivot.rotation.x = lerpf(visual_pivot.rotation.x, target_pitch, w)
+	visual_pivot.rotation.z = lerpf(visual_pivot.rotation.z, target_roll, w)
+	visual_pivot.scale = visual_pivot.scale.lerp(target_scale, w)
 
 
 func _auto_ground(root_node: Node3D) -> void:
