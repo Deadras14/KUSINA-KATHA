@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://scripts/ui/cooking_ui.gd" id="1_script"]
 [ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
@@ -13,6 +13,86 @@ border_width_bottom = 3
 border_color = Color(0.956863, 0.662745, 0.184314, 1)
 corner_radius_top_left = 18
 corner_radius_top_right = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_order_bar"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.99, 0.94, 0.82, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.88, 0.56, 0.18, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_guided_btn"]
+content_margin_left = 20.0
+content_margin_top = 14.0
+content_margin_right = 20.0
+content_margin_bottom = 14.0
+bg_color = Color(0.18, 0.56, 0.30, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.10, 0.38, 0.19, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_guided_btn_hover"]
+content_margin_left = 20.0
+content_margin_top = 14.0
+content_margin_right = 20.0
+content_margin_bottom = 14.0
+bg_color = Color(0.22, 0.64, 0.35, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(0.12, 0.42, 0.22, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_step_card"]
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+bg_color = Color(0.98, 0.95, 0.89, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.82, 0.66, 0.46, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_modal"]
+content_margin_left = 22.0
+content_margin_top = 20.0
+content_margin_right = 22.0
+content_margin_bottom = 20.0
+bg_color = Color(0.99, 0.96, 0.90, 0.99)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.18, 0.56, 0.30, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
 
 [node name="Cooking_UI" type="Control"]
 layout_mode = 3
@@ -29,7 +109,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-color = Color(0.10, 0.05, 0.02, 0.68)
+color = Color(0.09, 0.05, 0.02, 0.62)
 
 [node name="Margin" type="MarginContainer" parent="."]
 layout_mode = 1
@@ -37,16 +117,16 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_constants/margin_left = 36
-theme_override_constants/margin_top = 26
+theme_override_constants/margin_top = 22
 theme_override_constants/margin_right = 36
-theme_override_constants/margin_bottom = 26
+theme_override_constants/margin_bottom = 22
 
 [node name="MainCard" type="PanelContainer" parent="Margin"]
 layout_mode = 2
 
 [node name="RootVBox" type="VBoxContainer" parent="Margin/MainCard"]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 10
 
 [node name="HeaderBar" type="PanelContainer" parent="Margin/MainCard/RootVBox"]
 layout_mode = 2
@@ -54,49 +134,144 @@ theme_override_styles/panel = SubResource("StyleBox_header")
 
 [node name="HeaderHBox" type="HBoxContainer" parent="Margin/MainCard/RootVBox/HeaderBar"]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 10
 
 [node name="Title" type="Label" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.96, 0.88, 1)
-theme_override_font_sizes/font_size = 22
-text = "KUSINA COOKING SIMULATOR"
+theme_override_font_sizes/font_size = 21
+text = "KUSINA — EASY COOKING"
 
 [node name="RecipeSelector" type="OptionButton" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(360, 44)
+custom_minimum_size = Vector2(320, 44)
 layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="BtnStartRecipe" type="Button" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(138, 46)
+custom_minimum_size = Vector2(130, 44)
 layout_mode = 2
 text = "Start Recipe"
 
 [node name="BtnCancelRecipe" type="Button" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(96, 46)
+custom_minimum_size = Vector2(88, 44)
 layout_mode = 2
 text = "Cancel"
 
+[node name="BtnBackToOrders" type="Button" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(118, 44)
+layout_mode = 2
+text = "Orders"
+
 [node name="BtnCloseCooking" type="Button" parent="Margin/MainCard/RootVBox/HeaderBar/HeaderHBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(88, 46)
+custom_minimum_size = Vector2(82, 44)
 layout_mode = 2
 text = "Close"
 
-[node name="StepGuideLabel" type="Label" parent="Margin/MainCard/RootVBox"]
+[node name="ActiveOrdersBar" type="PanelContainer" parent="Margin/MainCard/RootVBox"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.85098, 0.364706, 0.141176, 1)
-theme_override_font_sizes/font_size = 18
-text = "Select a recipe and tap Start Recipe."
+theme_override_styles/panel = SubResource("StyleBox_order_bar")
+
+[node name="OrdersBarHBox" type="HBoxContainer" parent="Margin/MainCard/RootVBox/ActiveOrdersBar"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="OrdersBarLabel" type="Label" parent="Margin/MainCard/RootVBox/ActiveOrdersBar/OrdersBarHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.48, 0.22, 0.06, 1)
+theme_override_font_sizes/font_size = 15
+text = "Needed by Customers:"
+
+[node name="OrderQuickChips" type="HBoxContainer" parent="Margin/MainCard/RootVBox/ActiveOrdersBar/OrdersBarHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="GuidedHeroCard" type="PanelContainer" parent="Margin/MainCard/RootVBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_step_card")
+
+[node name="GuidedVBox" type="VBoxContainer" parent="Margin/MainCard/RootVBox/GuidedHeroCard"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StepPillsRow" type="HBoxContainer" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StepPill1" type="Label" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/StepPillsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "1. Prep Ingredients"
+horizontal_alignment = 1
+
+[node name="StepPill2" type="Label" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/StepPillsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "2. Pot & Stove"
+horizontal_alignment = 1
+
+[node name="StepPill3" type="Label" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/StepPillsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "3. Cook & Stir"
+horizontal_alignment = 1
+
+[node name="StepPill4" type="Label" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/StepPillsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "4. Plate & Serve"
+horizontal_alignment = 1
+
+[node name="StepGuideLabel" type="Label" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.30, 0.08, 1)
+theme_override_font_sizes/font_size = 17
+text = "Pick a dish above or tap the big green button to start cooking!"
+horizontal_alignment = 1
+
+[node name="GuidedActionRow" type="HBoxContainer" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnGuidedNext" type="Button" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/GuidedActionRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBox_guided_btn")
+theme_override_styles/hover = SubResource("StyleBox_guided_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBox_guided_btn")
+text = "▶  START COOKING"
+
+[node name="BtnToggleManual" type="Button" parent="Margin/MainCard/RootVBox/GuidedHeroCard/GuidedVBox/GuidedActionRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 62)
+layout_mode = 2
+text = "Manual Controls ▾"
 
 [node name="ColumnsHBox" type="HBoxContainer" parent="Margin/MainCard/RootVBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 16
+theme_override_constants/separation = 14
 
 [node name="PrepPanel" type="PanelContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox"]
 layout_mode = 2
@@ -104,12 +279,12 @@ size_flags_horizontal = 3
 
 [node name="PrepVBox" type="VBoxContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel"]
 layout_mode = 2
-theme_override_constants/separation = 10
+theme_override_constants/separation = 8
 
 [node name="PrepHeader" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "1. INGREDIENTS & PREPARATION"
+theme_override_font_sizes/font_size = 17
+text = "RECIPE INGREDIENTS & STOCK"
 
 [node name="IngScroll" type="ScrollContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox"]
 layout_mode = 2
@@ -122,6 +297,8 @@ size_flags_horizontal = 3
 theme_override_constants/separation = 6
 
 [node name="PrepBtns" type="GridContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox"]
+unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 8
@@ -129,28 +306,28 @@ columns = 2
 
 [node name="BtnWashIng" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox/PrepBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Wash at Sink"
 
 [node name="BtnChopVeg" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox/PrepBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Chop / Mince Veg"
 
 [node name="BtnPrepMeat" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox/PrepBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Portion / Season Meat"
 
 [node name="BtnMeasure" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/PrepPanel/PrepVBox/PrepBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 48)
+custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Measure Liquids"
@@ -161,34 +338,30 @@ size_flags_horizontal = 3
 
 [node name="StoveVBox" type="VBoxContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel"]
 layout_mode = 2
-theme_override_constants/separation = 10
+theme_override_constants/separation = 8
 
 [node name="StoveHeader" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "2. GAS STOVE, HEAT & PLATING"
+theme_override_font_sizes/font_size = 17
+text = "GAS STOVE & COOKING PROGRESS"
 
 [node name="VesselInfoLabel" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 15
-text = "Vessel: None"
+text = "Vessel: Ready  |  Burner Ready"
 
-[node name="BurnerHeatRow" type="HBoxContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
-layout_mode = 2
-theme_override_constants/separation = 10
-
-[node name="BurnerSelector" type="OptionButton" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/BurnerHeatRow"]
+[node name="CookStateLabel" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(150, 44)
 layout_mode = 2
-size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "Status: Raw"
 
-[node name="HeatSelector" type="OptionButton" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/BurnerHeatRow"]
+[node name="CookProgressBar" type="ProgressBar" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(180, 44)
+custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
-size_flags_horizontal = 3
+value = 0.0
 
 [node name="LPGTankLabel" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 unique_name_in_owner = true
@@ -203,77 +376,84 @@ layout_mode = 2
 value = 100.0
 show_percentage = false
 
-[node name="CookStateLabel" type="Label" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
+[node name="BurnerHeatRow" type="HBoxContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
-theme_override_font_sizes/font_size = 16
-text = "Status: Raw"
+theme_override_constants/separation = 10
 
-[node name="CookProgressBar" type="ProgressBar" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
+[node name="BurnerSelector" type="OptionButton" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/BurnerHeatRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 20)
+custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
-value = 0.0
-show_percentage = false
+size_flags_horizontal = 3
+
+[node name="HeatSelector" type="OptionButton" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/BurnerHeatRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+size_flags_horizontal = 3
 
 [node name="CookBtns" type="GridContainer" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox"]
+unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_constants/h_separation = 8
-theme_override_constants/v_separation = 8
+theme_override_constants/v_separation = 6
 columns = 2
 
 [node name="BtnPlaceVessel" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Place Vessel"
 
 [node name="BtnPourLiquid" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Pour Oil / Sauce"
 
 [node name="BtnAddIng" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Add Ingredients"
 
 [node name="BtnStir" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Stir"
 
 [node name="BtnFlip" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Flip"
 
 [node name="BtnCover" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Cover Pot"
 
 [node name="BtnCookAction" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Simmer / Boil / Fry"
 
 [node name="BtnPlateDish" type="Button" parent="Margin/MainCard/RootVBox/ColumnsHBox/StovePanel/StoveVBox/CookBtns"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 46)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Plate & Finish"
@@ -287,12 +467,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -280.0
+offset_left = -300.0
 offset_top = -230.0
-offset_right = 280.0
+offset_right = 300.0
 offset_bottom = 230.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBox_modal")
 
 [node name="QualityVBox" type="VBoxContainer" parent="QualityModal"]
 layout_mode = 2
@@ -302,7 +483,7 @@ theme_override_constants/separation = 12
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.180392, 0.545098, 0.341176, 1)
-theme_override_font_sizes/font_size = 21
+theme_override_font_sizes/font_size = 22
 text = "Chicken Adobo — 96 / 100 (Perfect)"
 horizontal_alignment = 1
 
@@ -314,8 +495,24 @@ theme_override_font_sizes/font_size = 16
 text = "Quality Breakdown..."
 autowrap_mode = 2
 
-[node name="BtnQualityDone" type="Button" parent="QualityModal/QualityVBox"]
+[node name="QualityBtnsRow" type="HBoxContainer" parent="QualityModal/QualityVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnQualityDone" type="Button" parent="QualityModal/QualityVBox/QualityBtnsRow"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 52)
 layout_mode = 2
-text = "Serve to Display"
+size_flags_horizontal = 3
+text = "Cook Another Dish"
+
+[node name="BtnQualityGoOrders" type="Button" parent="QualityModal/QualityVBox/QualityBtnsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBox_guided_btn")
+theme_override_styles/hover = SubResource("StyleBox_guided_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBox_guided_btn")
+text = "Serve to Customer →"

@@ -32,6 +32,9 @@ func _ready() -> void:
 	EventBus.wallet_balance_changed.connect(_on_wallet_changed)
 	OrderManager.order_created.connect(func(_o: CustomerOrder) -> void: _refresh_top_bar())
 	OrderManager.orders_changed.connect(_refresh_top_bar)
+	OrderManager.menu_stock_changed.connect(_refresh_top_bar)
+	if PaymentProcessor != null and PaymentProcessor.has_signal("pending_payments_changed"):
+		PaymentProcessor.pending_payments_changed.connect(_refresh_top_bar)
 
 	var main_buttons: Array[Button] = [btn_inventory, btn_restaurant, btn_upgrade, btn_market, btn_settings]
 	for b: Button in main_buttons:
@@ -139,9 +142,11 @@ func _bind_modals_and_storage_interactables() -> void:
 		_inventory_ui.open_market_requested.connect(func() -> void: open_market_modal(&"wet_market"))
 	if _cooking_ui != null:
 		_cooking_ui.cooking_closed.connect(func() -> void: _set_player_controls(true))
+		_cooking_ui.open_orders_requested.connect(func() -> void: open_dialogue_modal())
 	if _dialogue_ui != null:
 		_dialogue_ui.dialogue_closed.connect(func() -> void: _set_player_controls(true))
 		_dialogue_ui.cook_order_requested.connect(func(rid: String) -> void: open_cooking_modal(rid))
+		_dialogue_ui.open_register_requested.connect(func(ord: CustomerOrder) -> void: open_cash_register_modal(ord))
 	if _register_ui != null:
 		_register_ui.register_closed.connect(func() -> void: _set_player_controls(true))
 		_register_ui.open_receipt_requested.connect(func(rec: Dictionary) -> void:
@@ -330,6 +335,28 @@ func _refresh_top_bar() -> void:
 		var live_cnt: int = spawner.active_customers.size() if spawner != null else get_tree().get_nodes_in_group(&"customers").size()
 		var cap: int = RestaurantBuilding.get_total_seating_capacity() if RestaurantBuilding != null else 4
 		lbl_customers.text = "%d / %d" % [live_cnt, cap]
+
+	# Live-update Orders & Register HUD button badges so the player never misses an order or payment!
+	var btn_ord_q: Button = get_node_or_null("BottomMargin/BottomHBox/MainActionsRow/BtnOrdersQuick") as Button
+	if btn_ord_q != null:
+		var ready_cnt: int = 0
+		for ao: CustomerOrder in OrderManager.active_orders:
+			if OrderManager.can_serve_order(ao):
+				ready_cnt += 1
+		if ready_cnt > 0:
+			btn_ord_q.text = "Orders (%d ✓)" % ready_cnt
+		elif not OrderManager.active_orders.is_empty():
+			btn_ord_q.text = "Orders (%d)" % OrderManager.active_orders.size()
+		else:
+			btn_ord_q.text = "Orders"
+
+	var btn_reg_q: Button = get_node_or_null("BottomMargin/BottomHBox/MainActionsRow/BtnRegisterQuick") as Button
+	if btn_reg_q != null:
+		var pay_cnt: int = 0
+		for ao: CustomerOrder in OrderManager.active_orders:
+			if ao.status == CustomerOrder.OrderStatus.SERVED:
+				pay_cnt += 1
+		btn_reg_q.text = "Register (%d ₱)" % pay_cnt if pay_cnt > 0 else "Register"
 
 	# Live-sync bottom-left CustomerDialoguePanel with actual OrderManager active orders!
 	var cust_name_lbl: Label = get_node_or_null("BottomMargin/BottomHBox/CustomerDialoguePanel/DialogueHBox/TextVBox/HeaderRow/CustName") as Label

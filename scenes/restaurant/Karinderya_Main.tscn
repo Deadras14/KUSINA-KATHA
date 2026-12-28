@@ -674,19 +674,8 @@ transform = Transform3D(0, 0, 0.85, 0, 0.85, 0, -0.85, 0, 0, -5.8, -0.08, 9.6)
 
 [node name="Characters" type="Node3D" parent="."]
 
-[node name="Female_Cashier" parent="Characters" instance=ExtResource("scn_cashier")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0, -0.68)
-
 [node name="Player_Character" parent="Characters" instance=ExtResource("scn_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0.02, -1.55)
-
-[node name="Employee_Cook" parent="Characters" instance=ExtResource("scn_employee")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.55, 0, -2.35)
-staff_role = "Cook"
-
-[node name="Employee_Server" parent="Characters" instance=ExtResource("scn_employee")]
-transform = Transform3D(-0.86, 0, 0.50, 0, 1, 0, -0.50, 0, -0.86, 2.25, 0, -0.95)
-staff_role = "Server"
 
 [node name="Player_Camera" parent="." instance=ExtResource("scn_player_cam")]
 target_path = NodePath("../Characters/Player_Character")

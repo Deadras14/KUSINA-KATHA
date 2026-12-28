@@ -85,14 +85,19 @@ func _run_tests() -> void:
 	_check("7. Customer automatically reaches counter & places real order into OrderManager",
 		placed_order and c1.current_order != null and OrderManager.active_orders.has(c1.current_order))
 
-	# --- STAFF PATROL & SKELETAL ANIMATION ---
-	var emp_cook: EmployeeCharacterController = main_inst.get_node_or_null("Karinderya_Main/Characters/Employee_Cook") as EmployeeCharacterController
+	# --- STAFF PREFAB PATROL & SKELETAL ANIMATION (stall kept clean of extra NPCs by default) ---
+	var emp_scene: PackedScene = load("res://scenes/characters/Employee_Base.tscn") as PackedScene
+	var emp_cook: EmployeeCharacterController = emp_scene.instantiate() as EmployeeCharacterController
+	emp_cook.staff_role = "Cook"
+	main_inst.get_node("Karinderya_Main/Characters").add_child(emp_cook)
+	emp_cook.global_position = Vector3(-2.55, 0.0, -2.35)
 	emp_cook._work_timer = 0.01
 	var emp_start_x: float = emp_cook.global_position.x
 	for _t: int in range(30):
 		emp_cook._physics_process(0.05)
-	_check("8. Staff (Cook) patrols kitchen station with real skeletal Walk animation",
+	_check("8. Staff (Cook) prefab patrols kitchen station with real skeletal Walk animation",
 		emp_cook != null and absf(emp_cook.global_position.x - emp_start_x) > 0.1)
+	emp_cook.queue_free()
 
 	# --- COOKING UI BUTTONS & ACTUAL COOKING WORKFLOW ---
 	cooking_ui.open_cooking("chicken_adobo")

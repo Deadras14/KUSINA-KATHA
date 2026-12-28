@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://scripts/ui/customer_dialogue_ui.gd" id="1_script"]
 [ext_resource type="Theme" path="res://assets/ui/kusina_katha_theme.tres" id="2_theme"]
@@ -38,6 +38,54 @@ content_margin_top = 12.0
 content_margin_right = 14.0
 content_margin_bottom = 12.0
 
+[sub_resource type="StyleBoxFlat" id="Style_green_btn"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.18, 0.56, 0.30, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.10, 0.38, 0.19, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="Style_orange_btn"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.86, 0.44, 0.12, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.58, 0.26, 0.05, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="Style_gold_btn"]
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+bg_color = Color(0.76, 0.52, 0.08, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.48, 0.32, 0.04, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
 [node name="Customer_Dialogue" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -64,38 +112,39 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -460.0
-offset_top = -275.0
-offset_right = 460.0
-offset_bottom = 275.0
+offset_left = -500.0
+offset_top = -305.0
+offset_right = 500.0
+offset_bottom = 305.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("Style_card")
 
 [node name="VBox" type="VBoxContainer" parent="MainCard"]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 10
 
 [node name="HeaderRow" type="HBoxContainer" parent="MainCard/VBox"]
 layout_mode = 2
+theme_override_constants/separation = 12
 
 [node name="Title" type="Label" parent="MainCard/VBox/HeaderRow"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.45, 0.19, 0.08, 1)
-theme_override_font_sizes/font_size = 24
-text = "KARINDERYA CUSTOMER SERVICE & ORDERS"
+theme_override_font_sizes/font_size = 23
+text = "CUSTOMER ORDERS & QUICK SERVICE"
 
 [node name="LblReputation" type="Label" parent="MainCard/VBox/HeaderRow"]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 0.42, 0.06, 1)
-theme_override_font_sizes/font_size = 18
+theme_override_font_sizes/font_size = 17
 text = "Reputation: 70.0 / 100   ★"
 
 [node name="BtnClose" type="Button" parent="MainCard/VBox/HeaderRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(92, 42)
+custom_minimum_size = Vector2(90, 42)
 layout_mode = 2
 text = "Close"
 
@@ -103,7 +152,7 @@ text = "Close"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.32, 0.24, 0.16, 1)
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "Queue: 0/5   |   Tables: 0/4   |   Active Orders: 0   |   Served Today: 0"
 
 [node name="CustomerBox" type="PanelContainer" parent="MainCard/VBox"]
@@ -122,7 +171,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.38, 0.16, 0.06, 1)
-theme_override_font_sizes/font_size = 22
+theme_override_font_sizes/font_size = 21
 text = "Mang Ben"
 
 [node name="LblArchetype" type="Label" parent="MainCard/VBox/CustomerBox/CustVBox/NameRow"]
@@ -136,7 +185,7 @@ text = "Neighborhood Regular  •  State: Ordering"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.20, 0.14, 0.10, 1)
-theme_override_font_sizes/font_size = 17
+theme_override_font_sizes/font_size = 16
 text = "\"Pabili po ng Chicken Adobo at kanin!\""
 autowrap_mode = 3
 
@@ -144,9 +193,14 @@ autowrap_mode = 3
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.14, 0.36, 0.20, 1)
-theme_override_font_sizes/font_size = 16
-text = "ORD-0001 (Dine-In) — 1x Chicken Adobo, 1x Steamed White Rice"
+theme_override_font_sizes/font_size = 15
+text = "ORD-0001 (Dine-In) — Total: ₱100.00"
 autowrap_mode = 3
+
+[node name="OrderItemsBox" type="VBoxContainer" parent="MainCard/VBox/CustomerBox/CustVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
 
 [node name="PatienceRow" type="HBoxContainer" parent="MainCard/VBox/CustomerBox/CustVBox"]
 layout_mode = 2
@@ -154,44 +208,66 @@ layout_mode = 2
 [node name="PatienceLabel" type="Label" parent="MainCard/VBox/CustomerBox/CustVBox/PatienceRow"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.25, 0.15, 1)
-text = "Customer Patience:"
+text = "Patience:"
 
 [node name="BarPatience" type="ProgressBar" parent="MainCard/VBox/CustomerBox/CustVBox/PatienceRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 22)
+custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 size_flags_horizontal = 3
 value = 88.0
 
 [node name="ActionRow" type="HBoxContainer" parent="MainCard/VBox"]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 10
 
 [node name="BtnCookOrder" type="Button" parent="MainCard/VBox/ActionRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(180, 48)
+custom_minimum_size = Vector2(170, 52)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Cook in Kitchen"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("Style_orange_btn")
+theme_override_styles/hover = SubResource("Style_orange_btn")
+theme_override_styles/pressed = SubResource("Style_orange_btn")
+text = "Cook Missing Dish"
 
 [node name="BtnServeDish" type="Button" parent="MainCard/VBox/ActionRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(180, 48)
+custom_minimum_size = Vector2(180, 52)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Serve Cooked Order"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("Style_green_btn")
+theme_override_styles/hover = SubResource("Style_green_btn")
+theme_override_styles/pressed = SubResource("Style_green_btn")
+text = "✓ Serve Order Now"
+
+[node name="BtnCollectPayment" type="Button" parent="MainCard/VBox/ActionRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("Style_gold_btn")
+theme_override_styles/hover = SubResource("Style_gold_btn")
+theme_override_styles/pressed = SubResource("Style_gold_btn")
+text = "₱ Collect Payment"
 
 [node name="BtnNextCustomer" type="Button" parent="MainCard/VBox/ActionRow"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(160, 48)
+custom_minimum_size = Vector2(130, 52)
 layout_mode = 2
-text = "Next Customer"
+text = "Next ▸"
 
 [node name="OrdersHeader" type="Label" parent="MainCard/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.45, 0.22, 0.08, 1)
-theme_override_font_sizes/font_size = 16
-text = "ACTIVE KITCHEN & SERVICE ORDERS"
+theme_override_font_sizes/font_size = 15
+text = "ALL ACTIVE ORDERS (Tap any order to select)"
 
 [node name="OrdersScroll" type="ScrollContainer" parent="MainCard/VBox"]
 layout_mode = 2

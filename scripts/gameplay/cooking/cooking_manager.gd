@@ -122,6 +122,8 @@ func perform_action(action_code: String) -> Dictionary:
 			if b != null:
 				b.vessel_placed = true
 				b.active_vessel_type = active_vessel_type
+				if b.get_heat() == 0:
+					stove.set_selected_burner_heat(int(active_recipe.get("target_heat", 3)))
 			AudioManager.play_ui_tap()
 		"POUR_LIQUID", "POUR_SAUCE", "ADD_AROMATICS", "ADD_SEASONING", "ADD_INGREDIENT":
 			if not vessel_placed:
@@ -247,6 +249,60 @@ func get_expected_next_step() -> String:
 	if current_step_index >= 0 and current_step_index < seq.size():
 		return String(seq[current_step_index])
 	return ""
+
+
+## Guided 4-stage helper so players can cook effortlessly without memorizing 12 separate buttons.
+## Stage 0: No active recipe
+## Stage 1: Prep ingredients (Wash + Chop + Portion + Measure)
+## Stage 2: Put vessel on stove, set ideal heat & add ingredients
+## Stage 3: Cook & stir until Properly Cooked
+## Stage 4: Ready to Plate & Serve
+func get_guided_stage() -> int:
+	if active_recipe.is_empty():
+		return 0
+	if prep.get_prep_accuracy() < 0.99 and not ingredients_in_vessel:
+		return 1
+	if not vessel_placed or not ingredients_in_vessel:
+		return 2
+	if timer.get_done_state() == CookingTimer.DoneState.RAW or timer.get_done_state() == CookingTimer.DoneState.UNDERCOOKED:
+		return 3
+	return 4
+
+
+func perform_guided_step() -> Dictionary:
+	var stage: int = get_guided_stage()
+	match stage:
+		1:
+			for act: String in ["WASH", "CHOP", "PREP_MEAT", "MEASURE"]:
+				perform_action(act)
+			sequence_errors = 0
+			return {"ok": true, "stage": 1, "message": "All ingredients washed, chopped & measured!"}
+		2:
+			if not vessel_placed:
+				perform_action("PLACE_VESSEL")
+			var target_heat: int = int(active_recipe.get("target_heat", 3))
+			stove.set_selected_burner_heat(target_heat)
+			var res: Dictionary = perform_action("ADD_INGREDIENT")
+			if not bool(res.get("ok", false)):
+				return res
+			var method_code: String = String(active_recipe.get("cooking_method", "simmer")).to_upper()
+			if method_code not in ["FRY", "BOIL", "SIMMER"]:
+				method_code = "SIMMER"
+			perform_action(method_code)
+			sequence_errors = 0
+			return {"ok": true, "stage": 2, "message": "Pot on stove at ideal heat — sizzling!"}
+		3:
+			var target_heat: int = int(active_recipe.get("target_heat", 3))
+			stove.set_selected_burner_heat(target_heat)
+			perform_action("STIR")
+			sequence_errors = 0
+			var remaining: float = maxf(0.5, (timer.target_duration_sec * 0.95) - timer.elapsed_sec)
+			simulate_cook_seconds(remaining)
+			return {"ok": true, "stage": 3, "message": "Perfectly cooked! Tap Plate & Serve."}
+		4:
+			return finish_and_plate(true, true)
+		_:
+			return {"ok": false, "error": "NO_ACTIVE_RECIPE"}
 
 
 func serialize_state() -> Dictionary:
